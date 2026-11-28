@@ -1,5 +1,5 @@
 {
- "run_id": "7fdf0b37e8e8",
+ "run_id": "92c3f8b46b66",
  "sources": {
   "act-sf": {
    "error": null,
@@ -15,13 +15,13 @@
   },
   "allevents-el-cerrito": {
    "error": null,
-   "kept": 35,
-   "new": 1,
+   "kept": 36,
+   "new": 2,
    "out_of_window": 1,
    "outside_region": 0,
    "pages": null,
    "pending_links": null,
-   "raw": 36,
+   "raw": 37,
    "status": "ok",
    "warnings": null
   },
@@ -64,137 +64,137 @@
   "back-room-berkeley": {
    "error": null,
    "kept": 24,
-   "new": 1,
+   "new": 0,
    "out_of_window": 0,
    "outside_region": 0,
    "pages": [
     {
-     "bytes": 206278,
+     "bytes": 206281,
      "events": 12,
-     "fetched_at": "2026-11-28T21:06:37+00:00",
+     "fetched_at": "2026-11-28T22:44:10+00:00",
      "final_url": "https://collections.humanitix.com/the-back-room-calendar",
      "links": 12,
-     "sha256": "6287adc026c974166700d63ce96c60c513d79915e6dd7484bb1c38ca1b8b9492",
+     "sha256": "ac2ca14dfa9c3600779aed87f4d1cd67f71289a5a4fdb0e9597f1363e3089716",
      "status": "extracted",
      "url": "https://collections.humanitix.com/the-back-room-calendar"
     },
     {
-     "bytes": 241166,
+     "bytes": 241169,
      "events": 1,
-     "fetched_at": "2026-11-28T21:06:38+00:00",
+     "fetched_at": "2026-11-28T22:44:11+00:00",
      "final_url": "https://events.humanitix.com/a-tribute-to-fred-astaire?hxchl=hex-col",
      "links": 23,
-     "sha256": "c48cb18f90a94d8c08eebaa78d0d88e7c69ad40ad825ae041b7936d99ce328b1",
+     "sha256": "77a8aefc81b8836c2f43137ac4f05191d09f2894fef49d9be37d6cba143b0481",
      "status": "extracted",
      "url": "https://events.humanitix.com/a-tribute-to-fred-astaire?hxchl=hex-col"
     },
     {
-     "bytes": 240751,
+     "bytes": 240755,
      "events": 1,
-     "fetched_at": "2026-11-28T21:06:40+00:00",
+     "fetched_at": "2026-11-28T22:44:12+00:00",
      "final_url": "https://events.humanitix.com/don-t-look-now?hxchl=hex-col",
      "links": 23,
-     "sha256": "6a512d8eb3bb1edb807a37a615e13a25d839b5c878c2e1f72c501d13469c62f2",
+     "sha256": "f0b1f225ade232d4e273f9cb1efd0d4cfc37e56c4a24aae0c1680e46514e213f",
      "status": "extracted",
      "url": "https://events.humanitix.com/don-t-look-now?hxchl=hex-col"
     },
     {
-     "bytes": 244575,
+     "bytes": 244578,
      "events": 1,
-     "fetched_at": "2026-11-28T21:06:41+00:00",
+     "fetched_at": "2026-11-28T22:44:13+00:00",
      "final_url": "https://events.humanitix.com/howelldevine-dec12?hxchl=hex-col",
      "links": 23,
-     "sha256": "68f23536dfcb7a134162021ee74c28a7300c871c15e99581d7576659d732c08e",
+     "sha256": "3a13f1fc7b351c3534401120ebb52317db5c5d04bc614957ceb1ed021c169c0c",
      "status": "extracted",
      "url": "https://events.humanitix.com/howelldevine-dec12?hxchl=hex-col"
     },
     {
-     "bytes": 244240,
+     "bytes": 244243,
      "events": 1,
-     "fetched_at": "2026-11-28T21:06:42+00:00",
+     "fetched_at": "2026-11-28T22:44:14+00:00",
      "final_url": "https://events.humanitix.com/jack-west?hxchl=hex-col",
      "links": 23,
-     "sha256": "3ef920f6bfad56a75cb0df1fa7aa9e06750fdf51eb5ae531ce1ef51d88f327ea",
+     "sha256": "497bcaecad4089d18f3a6cb9d2dc6739e3b77efefb5e0fa08e78f02d26a93efd",
      "status": "extracted",
      "url": "https://events.humanitix.com/jack-west?hxchl=hex-col"
     },
     {
-     "bytes": 248926,
+     "bytes": 248929,
      "events": 1,
-     "fetched_at": "2026-11-28T21:06:43+00:00",
+     "fetched_at": "2026-11-28T22:44:15+00:00",
      "final_url": "https://events.humanitix.com/jim-campilongo-trio-dec16?hxchl=hex-col",
      "links": 23,
-     "sha256": "3f6090675c13c18e9089bfc9dae360bef6e3df2e99c869b6dafc006d0c08ea67",
+     "sha256": "ce334038ac70c5a26241dc16a37cd19abb3d54af243c318f177bd5dd24845b50",
      "status": "extracted",
      "url": "https://events.humanitix.com/jim-campilongo-trio-dec16?hxchl=hex-col"
     },
     {
-     "bytes": 240907,
+     "bytes": 240910,
      "events": 1,
-     "fetched_at": "2026-11-28T21:06:45+00:00",
+     "fetched_at": "2026-11-28T22:44:16+00:00",
      "final_url": "https://events.humanitix.com/kyran-daniel-dec11?hxchl=hex-col",
      "links": 23,
-     "sha256": "f32fa180c74c224cdfb5dfd06195b25b40c8da14894cd49390229135de128a1e",
+     "sha256": "f506214c5c60da0cb8748818710794460ad5edbb05d0ad2fa4b28120d2dd6b61",
      "status": "extracted",
      "url": "https://events.humanitix.com/kyran-daniel-dec11?hxchl=hex-col"
     },
     {
-     "bytes": 241586,
+     "bytes": 241590,
      "events": 1,
-     "fetched_at": "2026-11-28T21:06:47+00:00",
+     "fetched_at": "2026-11-28T22:44:17+00:00",
      "final_url": "https://events.humanitix.com/macy-blackman-and-the-mighty-fines-sept26?hxchl=hex-col",
      "links": 23,
-     "sha256": "f34bac5748498d3759d466f7453ffa0a75c25bde3178b643fc0f788646b2b00b",
+     "sha256": "5fa7dc910793a33a69b2118d16d1d85746091dfa5d00ad7914e81a77b15ab4a2",
      "status": "extracted",
      "url": "https://events.humanitix.com/macy-blackman-and-the-mighty-fines-sept26?hxchl=hex-col"
     },
     {
-     "bytes": 242999,
+     "bytes": 243002,
      "events": 1,
-     "fetched_at": "2026-11-28T21:06:48+00:00",
+     "fetched_at": "2026-11-28T22:44:18+00:00",
      "final_url": "https://events.humanitix.com/sams-corner-dec6?hxchl=hex-col",
      "links": 23,
-     "sha256": "fd81572031e875b8815ee062aa2e9671072a1b6551c8ee87484d0840351f7d8a",
+     "sha256": "66a965ee0e2963bfd51c36fe65f05b8f53e53e26fbcc99662f088e82fbdd087d",
      "status": "extracted",
      "url": "https://events.humanitix.com/sams-corner-dec6?hxchl=hex-col"
     },
     {
-     "bytes": 246184,
+     "bytes": 246187,
      "events": 1,
-     "fetched_at": "2026-11-28T21:06:49+00:00",
+     "fetched_at": "2026-11-28T22:44:19+00:00",
      "final_url": "https://events.humanitix.com/scott-amendola-trio-9pmshow?hxchl=hex-col",
      "links": 23,
-     "sha256": "03b2e0da45ee3a5305b13722f39d78cc5910566af34ea85a6af68cf5ab296113",
+     "sha256": "e9fd54d9b9d5948dde3a8a715beae460f59dc438cc7c4d97a3c16bfd20d52903",
      "status": "extracted",
      "url": "https://events.humanitix.com/scott-amendola-trio-9pmshow?hxchl=hex-col"
     },
     {
-     "bytes": 246003,
+     "bytes": 246007,
      "events": 1,
-     "fetched_at": "2026-11-28T21:06:50+00:00",
+     "fetched_at": "2026-11-28T22:44:20+00:00",
      "final_url": "https://events.humanitix.com/scott-amendola-trio?hxchl=hex-col",
      "links": 23,
-     "sha256": "36205ed039c675f3f14fd291fb8df26b5af6f1677bccd8f74f23e8ef92763171",
+     "sha256": "95504e501aa73253c8ad69962d4098718fa6f3511122525eb4b70e2843bebe85",
      "status": "extracted",
      "url": "https://events.humanitix.com/scott-amendola-trio?hxchl=hex-col"
     },
     {
-     "bytes": 243939,
+     "bytes": 243942,
      "events": 1,
-     "fetched_at": "2026-11-28T21:06:51+00:00",
+     "fetched_at": "2026-11-28T22:44:21+00:00",
      "final_url": "https://events.humanitix.com/sticky-thistles-and-ghost-pine?hxchl=hex-col",
      "links": 23,
-     "sha256": "3d0c8912dbdbb4ab3e5b35051854d03bf3782d00ee3113f6f678ed7caaf60b2a",
+     "sha256": "acf675971933a9e440bfd59455023d0c3e3adb65587f49ef15d712af20081894",
      "status": "extracted",
      "url": "https://events.humanitix.com/sticky-thistles-and-ghost-pine?hxchl=hex-col"
     },
     {
-     "bytes": 244260,
+     "bytes": 244264,
      "events": 1,
-     "fetched_at": "2026-11-28T21:06:52+00:00",
+     "fetched_at": "2026-11-28T22:44:22+00:00",
      "final_url": "https://events.humanitix.com/the-greg-abate-quartet?hxchl=hex-col",
      "links": 23,
-     "sha256": "1d88f7fe643f68f9c5d0edd1d6ea31acc848e91f4210f9aa138f87eb7e665290",
+     "sha256": "9d445ac97dd86857d90fdf6a711e866ff054d95c3b2046de25bbb548ea358efe",
      "status": "extracted",
      "url": "https://events.humanitix.com/the-greg-abate-quartet?hxchl=hex-col"
     }
@@ -219,7 +219,7 @@
   "berkeley-rep": {
    "error": null,
    "kept": 6,
-   "new": 1,
+   "new": 0,
    "out_of_window": 0,
    "outside_region": 0,
    "pages": null,
@@ -255,14 +255,14 @@
   "bluegrass-signal": {
    "error": null,
    "kept": 38,
-   "new": 1,
+   "new": 0,
    "out_of_window": 49,
    "outside_region": 0,
    "pages": [
     {
      "bytes": 62836,
      "events": 87,
-     "fetched_at": "2026-11-28T21:06:54+00:00",
+     "fetched_at": "2026-11-28T22:44:20+00:00",
      "final_url": "https://www.bgsignal.com/concerts--festivals.html",
      "links": 0,
      "sha256": "a35d682af4705db8a394826999bffbf689dc07dc510f33c9e8d6e29071c368de",
@@ -288,16 +288,18 @@
    "warnings": null
   },
   "broadway-sf": {
-   "error": "bot challenge (HTTP 403)",
-   "kept": 0,
+   "error": null,
+   "kept": 41,
    "new": 0,
-   "out_of_window": 0,
+   "out_of_window": 5,
    "outside_region": 0,
    "pages": null,
    "pending_links": null,
-   "raw": 0,
-   "status": "blocked",
-   "warnings": null
+   "raw": 46,
+   "status": "ok",
+   "warnings": [
+    "no items match 'div[data-testid=\"showCard\"]' on https://us.atgtickets.com/whats-on/san-francisco/?page=3"
+   ]
   },
   "cafe-du-nord": {
    "error": null,
@@ -325,9 +327,9 @@
   },
   "california-bluegrass-association": {
    "error": null,
-   "kept": 318,
+   "kept": 319,
    "new": 0,
-   "out_of_window": 4,
+   "out_of_window": 3,
    "outside_region": 147,
    "pages": null,
    "pending_links": null,
@@ -343,12 +345,12 @@
    "outside_region": 0,
    "pages": [
     {
-     "bytes": 772053,
+     "bytes": 772047,
      "events": 46,
-     "fetched_at": "2026-11-28T21:07:00+00:00",
+     "fetched_at": "2026-11-28T22:44:23+00:00",
      "final_url": "https://sites.google.com/site/davbrown2/oldtimesf",
      "links": 0,
-     "sha256": "6be504481b0e85798b119688826d7914ccf540a20df69a959cdb1312ff61d921",
+     "sha256": "7ce24a1e2be551b42b2fcfec29b44fc6e62a8babbc6dcce65a36db70ce7a218c",
      "status": "extracted",
      "url": "https://sites.google.com/site/davbrown2/oldtimesf"
     }
@@ -361,7 +363,7 @@
   "dice-sf": {
    "error": null,
    "kept": 52,
-   "new": 3,
+   "new": 0,
    "out_of_window": 0,
    "outside_region": 0,
    "pages": null,
@@ -407,15 +409,15 @@
    "warnings": null
   },
   "fifth-street-farms-site": {
-   "error": null,
-   "kept": 4,
+   "error": "bot challenge (HTTP 403)",
+   "kept": 0,
    "new": 0,
    "out_of_window": 0,
    "outside_region": 0,
    "pages": null,
    "pending_links": null,
-   "raw": 4,
-   "status": "ok",
+   "raw": 0,
+   "status": "blocked",
    "warnings": null
   },
   "fifth-street-tickets-tt": {
@@ -428,50 +430,50 @@
     {
      "bytes": 51601,
      "events": 4,
-     "fetched_at": "2026-11-28T21:07:06+00:00",
+     "fetched_at": "2026-11-28T22:44:24+00:00",
      "final_url": "https://www.tickettailor.com/events/fifthstreetfarms",
      "links": 5,
-     "sha256": "11a9d52c886af06b3d1a71ca9b9dbdd2e62deb3dca108111e34147bc29ffcfd5",
+     "sha256": "b6c9377cfec502069a772ba1b1a68eed7889933186c9eea5f4fec07100a8a7de",
      "status": "extracted",
      "url": "https://www.tickettailor.com/events/fifthstreetfarms"
     },
     {
      "bytes": 45693,
      "events": 3,
-     "fetched_at": "2026-11-28T21:07:06+00:00",
+     "fetched_at": "2026-11-28T22:44:24+00:00",
      "final_url": "https://www.tickettailor.com/events/fifthstreetfarms/2431227",
      "links": 2,
-     "sha256": "d9ac52410c15e20bf2ecc328ddd69b7aee7fc1532339feff54f0d9963094767f",
+     "sha256": "5a17b9e69a2d688c8b74ee1a349e8db8a22c34de56212ca8a988b0eda3708a1f",
      "status": "extracted",
      "url": "https://www.tickettailor.com/events/fifthstreetfarms/2431227"
     },
     {
      "bytes": 46707,
      "events": 3,
-     "fetched_at": "2026-11-28T21:07:07+00:00",
+     "fetched_at": "2026-11-28T22:44:25+00:00",
      "final_url": "https://www.tickettailor.com/events/fifthstreetfarms/2441591",
      "links": 2,
-     "sha256": "12c2832613ac2b86299913c7329489c6da4e5dc87bce0bfb09adf606d2a5ebf9",
+     "sha256": "e9d6764844b308c4f43d35fb4df7e7805f10cd3e894a09069084ef3632ce3bfb",
      "status": "extracted",
      "url": "https://www.tickettailor.com/events/fifthstreetfarms/2441591"
     },
     {
      "bytes": 45523,
      "events": 3,
-     "fetched_at": "2026-11-28T21:07:08+00:00",
+     "fetched_at": "2026-11-28T22:44:26+00:00",
      "final_url": "https://www.tickettailor.com/events/fifthstreetfarms/2466000",
      "links": 2,
-     "sha256": "1cf2f39e2ef552a7d87c2bed037be5083f1b01e48f75bf3d1f8ff1c130e4b046",
+     "sha256": "57a90fc26a948e5f101f37240b1afd66edc015a7bb1a8ffe03318cb0891b3713",
      "status": "extracted",
      "url": "https://www.tickettailor.com/events/fifthstreetfarms/2466000"
     },
     {
      "bytes": 43579,
      "events": 3,
-     "fetched_at": "2026-11-28T21:07:08+00:00",
+     "fetched_at": "2026-11-28T22:44:27+00:00",
      "final_url": "https://www.tickettailor.com/events/fifthstreetfarms/2480835",
      "links": 2,
-     "sha256": "7c8a18597d7b36367a7d97fe9ea1b24c9b391c184a31bdda94de517a6ba1632d",
+     "sha256": "e0c44944c2a7a3d3fd5d95b47c12f316519a12710bab0a07840a655463fa763d",
      "status": "extracted",
      "url": "https://www.tickettailor.com/events/fifthstreetfarms/2480835"
     }
@@ -539,7 +541,7 @@
     {
      "bytes": 88926,
      "events": 45,
-     "fetched_at": "2026-11-28T21:06:59+00:00",
+     "fetched_at": "2026-11-28T22:44:23+00:00",
      "final_url": "https://www.hickswithsticks.com/calendar/",
      "links": 0,
      "sha256": "69113f702f98dfc949833a83de907dcfcc89b8c17fb574dde740379580c265ce",
@@ -578,77 +580,77 @@
   },
   "jambase-bay": {
    "error": null,
-   "kept": 74,
-   "new": 0,
-   "out_of_window": 41,
-   "outside_region": 0,
+   "kept": 94,
+   "new": 17,
+   "out_of_window": 0,
+   "outside_region": 24,
    "pages": [
     {
-     "bytes": 484132,
+     "bytes": 486296,
      "events": 39,
-     "fetched_at": "2026-11-28T21:07:12+00:00",
+     "fetched_at": "2026-11-28T22:44:29+00:00",
      "final_url": "https://www.jambase.com/concerts/us/california/concerts-in-san-francisco-bay-area",
-     "links": 132,
-     "sha256": "3fb25532faf6138961f7350859a158647f95f9d09ca7caae40b5e382109077fe",
+     "links": 130,
+     "sha256": "ceaf45d7ac9a3d5de71145e48a1931118036f33ffe5a107ffe9c745dae7d4f79",
      "status": "extracted",
      "url": "https://www.jambase.com/concerts/us/california/concerts-in-san-francisco-bay-area"
     },
     {
-     "bytes": 218741,
-     "events": 0,
-     "fetched_at": "2026-11-28T21:07:13+00:00",
+     "bytes": 285547,
+     "events": 6,
+     "fetched_at": "2026-11-28T22:44:29+00:00",
      "final_url": "https://www.jambase.com/concerts/finder",
-     "links": 1,
-     "sha256": "1f71e8053b3b662687d3ffa0a6a5a7bbc89a48b94458fcdee440769c8bc2fee3",
-     "status": "fetched-no-events",
+     "links": 14,
+     "sha256": "884302e8c2e2c47362a8dd6b1052a23378d8bc23e2c5cd0d827f828196f15d07",
+     "status": "extracted",
      "url": "https://www.jambase.com/concerts/finder"
     },
     {
      "bytes": 305364,
      "events": 0,
-     "fetched_at": "2026-11-28T21:07:13+00:00",
+     "fetched_at": "2026-11-28T22:44:31+00:00",
      "final_url": "https://www.jambase.com/concerts/finder?type-filter=festival&location=San+Francisco+Bay+Area&lat=37.7562&lng=-122.4430&radius=300",
      "links": 2,
-     "sha256": "d3dc81e33691190bbe1ab0062eb7066d376b2656de9660231783a4958edf38d2",
+     "sha256": "40a3651aa68eac3305933d3212f35a3ad70dfdc65836516d1c9a4162a0bc726e",
      "status": "fetched-no-events",
      "url": "https://www.jambase.com/concerts/finder?type-filter=festival&location=San+Francisco+Bay+Area&lat=37.7562&lng=-122.4430&radius=300"
     },
     {
-     "bytes": 247912,
+     "bytes": 300972,
      "events": 0,
-     "fetched_at": "2026-11-28T21:07:14+00:00",
+     "fetched_at": "2026-11-28T22:44:32+00:00",
      "final_url": "https://www.jambase.com/concerts/us",
-     "links": 248,
-     "sha256": "27e0efbfe96a75676775168b1db81b9ed146c0365a20cabbae7437fa257f94b8",
+     "links": 285,
+     "sha256": "4187782ee8710f751de514552d6cf9e7a88316054a078a65bb252e374656284f",
      "status": "fetched-no-events",
      "url": "https://www.jambase.com/concerts/us"
     },
     {
-     "bytes": 444374,
-     "events": 40,
-     "fetched_at": "2026-11-28T21:07:15+00:00",
+     "bytes": 457693,
+     "events": 38,
+     "fetched_at": "2026-11-28T22:44:32+00:00",
      "final_url": "https://www.jambase.com/concerts/us/california",
-     "links": 92,
-     "sha256": "3d7d068a809e9dc66deef41924f9f33c0cfaa4c8bda19b68ec60be3b267fe6a3",
+     "links": 90,
+     "sha256": "e102bc281e120a18b6f32897d46eee4b13323c1ee79ca9f016801498c0b47c44",
      "status": "extracted",
      "url": "https://www.jambase.com/concerts/us/california"
     },
     {
-     "bytes": 414453,
-     "events": 36,
-     "fetched_at": "2026-11-28T21:07:16+00:00",
+     "bytes": 410404,
+     "events": 35,
+     "fetched_at": "2026-11-28T22:44:33+00:00",
      "final_url": "https://www.jambase.com/concerts/us/california/bluegrass-concerts-in-san-francisco-bay-area",
-     "links": 109,
-     "sha256": "dacbd7cb4a17f2d3de3143696a3f400fda3217add1ccd6d7f3ef1de8bcb92a24",
+     "links": 106,
+     "sha256": "f0431504b971bd53b7094fbaa5a0f11771853dd15b35776ba993ae2e01c32667",
      "status": "extracted",
      "url": "https://www.jambase.com/concerts/us/california/bluegrass-concerts-in-san-francisco-bay-area"
     }
    ],
-   "pending_links": 126,
-   "raw": 115,
+   "pending_links": 124,
+   "raw": 118,
    "status": "ok",
    "warnings": [
-    "truncated: 126 linked pages not fetched this run (page_limit 6)"
+    "truncated: 124 linked pages not fetched this run (page_limit 6)"
    ]
   },
   "kalx-entertainment-calendar": {
@@ -661,30 +663,30 @@
     {
      "bytes": 92454,
      "events": 0,
-     "fetched_at": "2026-11-28T21:06:57+00:00",
+     "fetched_at": "2026-11-28T22:44:22+00:00",
      "final_url": "https://kalx.berkeley.edu/events/weekly-entertainment-calendar/",
      "links": 2,
-     "sha256": "ba9bf2d7fe4c044b6e2ce5e1a9e3402e984a68b848260bcb388be114cfab3375",
+     "sha256": "5d71c7d76ed79e3bce9bd54f07d97d7f001d28e2890bb6103427d508420cac53",
      "status": "fetched-no-events",
      "url": "https://kalx.berkeley.edu/events/weekly-entertainment-calendar/"
     },
     {
      "bytes": 104432,
      "events": 161,
-     "fetched_at": "2026-11-28T21:06:57+00:00",
+     "fetched_at": "2026-11-28T22:44:22+00:00",
      "final_url": "https://kalx.berkeley.edu/event/events-november-23-29-2026/",
      "links": 1,
-     "sha256": "796f64cbf070f4d4b34dc2d0fdb45f349a7e102de588ad0640bf8fbcfbb57e83",
+     "sha256": "ebe97c4ece8907db7237dc6d334a2a85fc6210b14a8615aaa1cd13765a83d461",
      "status": "extracted",
      "url": "https://kalx.berkeley.edu/event/events-november-23-29-2026/"
     },
     {
      "bytes": 108122,
      "events": 212,
-     "fetched_at": "2026-11-28T21:06:58+00:00",
+     "fetched_at": "2026-11-28T22:44:23+00:00",
      "final_url": "https://kalx.berkeley.edu/event/events-november-30-december6-2026/",
      "links": 1,
-     "sha256": "4b2fceee8e5a10c5845bcfc994cdb88dc33d2232a6074674ed06eac4f6dc1939",
+     "sha256": "59a1044e9e23419cceb706b43d3e9b134ea494dc4f56301b6f920f3ffe383b16",
      "status": "extracted",
      "url": "https://kalx.berkeley.edu/event/events-november-30-december6-2026/"
     }
@@ -704,27 +706,27 @@
     {
      "bytes": 263302,
      "events": 0,
-     "fetched_at": "2026-11-28T21:07:00+00:00",
+     "fetched_at": "2026-11-28T22:44:24+00:00",
      "final_url": "https://www.kcturnerpresents.com/calendar",
      "links": 40,
-     "sha256": "75c3937b531c1696e127100833690680a7012a84c68dd3d38d43b291edd2e112",
+     "sha256": "7cf27deca78fe3ce57cfefb89624a53eda3779db183f4825714c1990fe38f5fe",
      "status": "fetched-no-events",
      "url": "https://www.kcturnerpresents.com/calendar"
     },
     {
      "bytes": 57839,
      "events": 1,
-     "fetched_at": "2026-11-28T21:07:01+00:00",
+     "fetched_at": "2026-11-28T22:44:25+00:00",
      "final_url": "https://kcturnerpresents.com/event/6503773/756780235/dragon-smoke-outdoor-venue-tented",
      "links": 2,
-     "sha256": "0a7d9d48364ab6e49bd64aef8e852be10180f1cf4608c0ec61ccb1c1b2f512e7",
+     "sha256": "c46d2b6da5312d0b5a3df9bded657a83c723ba875689d9d842c3f2fa0f226416",
      "status": "extracted",
      "url": "https://kcturnerpresents.com/event/6503773/756780235/dragon-smoke-outdoor-venue-tented"
     },
     {
      "bytes": 57568,
      "events": 1,
-     "fetched_at": "2026-11-28T21:07:01+00:00",
+     "fetched_at": "2026-11-28T22:44:25+00:00",
      "final_url": "https://kcturnerpresents.com/event/6508610/757287458/pokey-lafarge-sold-out",
      "links": 2,
      "sha256": "a692bf75489b161290660e4a79669636635f838e47ed25caea083b89421913ed",
@@ -734,7 +736,7 @@
     {
      "bytes": 57855,
      "events": 1,
-     "fetched_at": "2026-11-28T21:07:02+00:00",
+     "fetched_at": "2026-11-28T22:44:26+00:00",
      "final_url": "https://kcturnerpresents.com/event/6519854/758179852/roy-rogers-the-delta-rhythm-kings",
      "links": 2,
      "sha256": "baf8fa3946472b33a403dd84e3ae2c0cdf70d31fe11a2527d8ea45d88e7f1cc2",
@@ -744,7 +746,7 @@
     {
      "bytes": 57392,
      "events": 1,
-     "fetched_at": "2026-11-28T21:07:03+00:00",
+     "fetched_at": "2026-11-28T22:44:26+00:00",
      "final_url": "https://kcturnerpresents.com/event/6616675/767043188/late-for-the-train",
      "links": 2,
      "sha256": "005237d646d7a74e1f2c53e23a1e2e7200bc8c6a3300d38a7e0dec5da9976a3e",
@@ -754,7 +756,7 @@
     {
      "bytes": 57836,
      "events": 1,
-     "fetched_at": "2026-11-28T21:07:04+00:00",
+     "fetched_at": "2026-11-28T22:44:27+00:00",
      "final_url": "https://kcturnerpresents.com/event/6699282/776199332/crying-uncle-bluegrass-band",
      "links": 2,
      "sha256": "8408767ce4b26d28539c2f8a9966667ce898e89beef80efa2a8536a7cf8becd5",
@@ -764,7 +766,7 @@
     {
      "bytes": 57330,
      "events": 1,
-     "fetched_at": "2026-11-28T21:07:04+00:00",
+     "fetched_at": "2026-11-28T22:44:28+00:00",
      "final_url": "https://kcturnerpresents.com/event/6728785/779181496/satsang-band",
      "links": 2,
      "sha256": "db3e1f8acc04e78d1ffd51856613f683ceea11dfa928bb13dc72444896f2e197",
@@ -774,7 +776,7 @@
     {
      "bytes": 58347,
      "events": 1,
-     "fetched_at": "2026-11-28T21:07:05+00:00",
+     "fetched_at": "2026-11-28T22:44:29+00:00",
      "final_url": "https://kcturnerpresents.com/event/6732906/779699974/laurie-lewis-nina-gerber-don-henry-claudia-russell-words-music",
      "links": 2,
      "sha256": "b5daa09def9d89ce99584dd83b5bb6a35e7ed64c967e33cd6598825db5574bc2",
@@ -791,13 +793,13 @@
   },
   "keys-jazz-bistro": {
    "error": null,
-   "kept": 39,
+   "kept": 38,
    "new": 0,
    "out_of_window": 0,
    "outside_region": 0,
    "pages": null,
    "pending_links": null,
-   "raw": 39,
+   "raw": 38,
    "status": "ok",
    "warnings": null
   },
@@ -830,7 +832,7 @@
   "little-hill-lounge": {
    "error": null,
    "kept": 28,
-   "new": 1,
+   "new": 0,
    "out_of_window": 0,
    "outside_region": 0,
    "pages": null,
@@ -924,15 +926,15 @@
    "warnings": null
   },
   "old-first-concerts": {
-   "error": null,
-   "kept": 5,
+   "error": "bot challenge (HTTP 403)",
+   "kept": 0,
    "new": 0,
    "out_of_window": 0,
    "outside_region": 0,
    "pages": null,
    "pending_links": null,
-   "raw": 5,
-   "status": "ok",
+   "raw": 0,
+   "status": "blocked",
    "warnings": null
   },
   "otter-opry": {
@@ -956,7 +958,7 @@
    "pages": [
     {
      "error": "SSLError: HTTPSConnectionPool(host='www.outsound.org', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERI",
-     "fetched_at": "2026-11-28T21:07:02+00:00",
+     "fetched_at": "2026-11-28T22:44:24+00:00",
      "status": "failed",
      "url": "https://www.outsound.org/"
     }
@@ -990,20 +992,6 @@
    "status": "ok",
    "warnings": null
   },
-  "sf-ballet": {
-   "error": null,
-   "kept": 7,
-   "new": 0,
-   "out_of_window": 0,
-   "outside_region": 0,
-   "pages": null,
-   "pending_links": null,
-   "raw": 7,
-   "status": "ok",
-   "warnings": [
-    "no dates found: https://www.sfballet.org/productions/tiny-dances/"
-   ]
-  },
   "sf-folk-music-club": {
    "error": null,
    "kept": 106,
@@ -1016,22 +1004,10 @@
    "status": "ok",
    "warnings": null
   },
-  "sf-opera": {
-   "error": null,
-   "kept": 3,
-   "new": 1,
-   "out_of_window": 1,
-   "outside_region": 0,
-   "pages": null,
-   "pending_links": null,
-   "raw": 4,
-   "status": "ok",
-   "warnings": null
-  },
   "sf-playhouse": {
    "error": null,
    "kept": 5,
-   "new": 1,
+   "new": 0,
    "out_of_window": 1,
    "outside_region": 0,
    "pages": null,
@@ -1040,22 +1016,10 @@
    "status": "ok",
    "warnings": null
   },
-  "sfmoma": {
-   "error": null,
-   "kept": 3,
-   "new": 0,
-   "out_of_window": 1,
-   "outside_region": 0,
-   "pages": null,
-   "pending_links": null,
-   "raw": 4,
-   "status": "ok",
-   "warnings": null
-  },
   "shotgun-players": {
    "error": null,
    "kept": 3,
-   "new": 1,
+   "new": 0,
    "out_of_window": 0,
    "outside_region": 0,
    "pages": null,
@@ -1066,29 +1030,19 @@
     "no dates found: https://shotgunplayers.org/show/the-motion/"
    ]
   },
-  "smuin": {
+  "songkick-bay-area": {
    "error": null,
-   "kept": 5,
+   "kept": 100,
    "new": 0,
    "out_of_window": 0,
    "outside_region": 0,
    "pages": null,
    "pending_links": null,
-   "raw": 5,
+   "raw": 100,
    "status": "ok",
-   "warnings": null
-  },
-  "songkick-bay-area": {
-   "error": null,
-   "kept": 1157,
-   "new": 48,
-   "out_of_window": 91,
-   "outside_region": 0,
-   "pages": null,
-   "pending_links": null,
-   "raw": 1248,
-   "status": "ok",
-   "warnings": null
+   "warnings": [
+    "partial: Songkick served 2 pages, refused 23 (HTTP 406 on CDN misses); coverage improves across runs"
+   ]
   },
   "stanford-live": {
    "error": null,
@@ -1117,7 +1071,7 @@
   "sweetwater": {
    "error": null,
    "kept": 49,
-   "new": 0,
+   "new": 1,
    "out_of_window": 0,
    "outside_region": 0,
    "pages": null,
@@ -1163,19 +1117,16 @@
    "warnings": null
   },
   "the-marsh": {
-   "error": null,
-   "kept": 6,
-   "new": 2,
+   "error": "bot challenge (HTTP 403)",
+   "kept": 0,
+   "new": 0,
    "out_of_window": 0,
    "outside_region": 0,
    "pages": null,
    "pending_links": null,
-   "raw": 6,
-   "status": "ok",
-   "warnings": [
-    "no dates found: https://themarsh.org/shows_and_events/ellen-hoffmans-piano-bar/",
-    "no dates found: https://themarsh.org/shows_and_events/risings/"
-   ]
+   "raw": 0,
+   "status": "blocked",
+   "warnings": null
   },
   "throckmorton": {
    "error": null,
@@ -1204,7 +1155,7 @@
   "ybca": {
    "error": null,
    "kept": 22,
-   "new": 3,
+   "new": 0,
    "out_of_window": 0,
    "outside_region": 0,
    "pages": null,
@@ -1243,21 +1194,23 @@
   }
  },
  "summary": {
-  "inventory_total": 6002,
-  "inventory_upcoming": 3002,
-  "merged_sources": 14,
-  "new_events": 67,
-  "run_id": "7fdf0b37e8e8",
-  "seconds": 568.7,
-  "sources_due": 69,
+  "inventory_total": 6020,
+  "inventory_upcoming": 3020,
+  "merged_sources": 17,
+  "new_events": 23,
+  "run_id": "92c3f8b46b66",
+  "seconds": 482.2,
+  "sources_due": 65,
   "sources_failed": [
+   "fifth-street-farms-site",
    "down-home-music",
+   "old-first-concerts",
    "outsound",
-   "the-fillmore",
-   "broadway-sf"
+   "the-marsh",
+   "the-fillmore"
   ],
-  "sources_ok": 65,
-  "ts": "2026-11-28T21:06:37+00:00"
+  "sources_ok": 59,
+  "ts": "2026-11-28T22:44:10+00:00"
  },
- "ts": "2026-11-28T21:06:37+00:00"
+ "ts": "2026-11-28T22:44:10+00:00"
 }
