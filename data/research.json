@@ -1912,6 +1912,31 @@
    "Freight page not checked; time and price not confirmed."
   ]
  },
+ "ev_1812bada95d3": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Lazer Dim 700 | Winter Tour | Please note – there is a delivery delay set for 2 weeks prior to show.",
+    "url": "https://www.theindependentsf.com/tm-event/lazer-dim-700/"
+   }
+  ],
+  "fingerprint": "2de2f7244ce4",
+  "fit": 25,
+  "performers": [
+   {
+    "known_for": "Atlanta rapper (background knowledge)",
+    "name": "Lazer Dim 700",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Lazer Dim 700 at The Independent. (Background knowledge: a young Atlanta rapper in the current underground rage/experimental wave.) Contemporary hip-hop, not the golden-age or Bay Area underground lineage Erik favors.",
+  "researched_at": "2026-11-29T22:43:24+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_18267766d86a": {
   "evidence": [
    {
@@ -1930,6 +1955,36 @@
   ],
   "reason": "Tyler Hilton is a pop singer-songwriter and actor (background knowledge) playing Sweetwater in Mill Valley. Mainstream pop-rock, outside Erik's taste.",
   "researched_at": "2026-11-06T22:43:42+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_18472f9ce872": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Wishy | Wishy and The Umbrellas at The Independent at 2026-12-08T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43373320-wishy-at-independent"
+   }
+  ],
+  "fingerprint": "359505fa1cfb",
+  "fit": 20,
+  "performers": [
+   {
+    "known_for": "Indie pop band (background knowledge)",
+    "name": "Wishy",
+    "significance": "local"
+   },
+   {
+    "known_for": "SF jangle-pop band (background knowledge)",
+    "name": "The Umbrellas",
+    "significance": "local"
+   }
+  ],
+  "reason": "Wishy with The Umbrellas at The Independent. (Background knowledge: indie pop and jangle bands.) Pleasant indie rock, outside Erik's taste areas.",
+  "researched_at": "2026-11-29T22:43:24+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "low",
@@ -2655,6 +2710,42 @@
    "Collector applied a metal penalty; heaviness of the bill not confirmed."
   ]
  },
+ "ev_218bf09de19c": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Elijah Fox at Swedish American Hall | Elijah Fox Trio Tour ft Myles Martin and Solo Smith Live Nation presents Doors 7 PM · Show 8 PM Swedish American Hall · Upstairs 21+ Tickets $37.06 Tickets: https://www.ticketweb.com/event/elijah-fox-trio-tour-ft-swedish-american-hall-tickets/14314314?pl=cafedunord&REFID=clientsitewp https://cafedunord.com/shows/2026-12-03-elijah-fox",
+    "url": "https://cafedunord.com/shows/2026-12-03-elijah-fox"
+   }
+  ],
+  "fingerprint": "fe2aa527708c",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "Pianist (background knowledge, low confidence)",
+    "name": "Elijah Fox",
+    "significance": "local"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Myles Martin",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Solo Smith",
+    "significance": "none"
+   }
+  ],
+  "reason": "Elijah Fox Trio, with Myles Martin and Solo Smith, upstairs at Swedish American Hall ($37). (Background knowledge, low confidence: Elijah Fox is a young pianist working between jazz and contemporary R&B.) A piano trio in a small room is promising, but how adventurous it is is unclear.",
+  "researched_at": "2026-11-29T22:43:24+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Style of the trio not confirmed."
+  ]
+ },
  "ev_219628306c39": {
   "evidence": [
    {
@@ -3282,6 +3373,26 @@
    "Openers and ticket status unknown."
   ]
  },
+ "ev_295f3925986e": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Ghost Ship 10 Year Memorial | Thee Stork Club: Ghost Ship 10 Year Memorial",
+    "url": "https://kalx.berkeley.edu/event/events-november-30-december6-2026/"
+   }
+  ],
+  "fingerprint": "cd092bd0ce22",
+  "fit": 40,
+  "performers": [],
+  "reason": "A memorial show at Thee Stork Club marking ten years since the Ghost Ship fire in Oakland. It is likely a meaningful community gathering for Oakland's underground music scene, but the captured listing names no performers, so musical fit cannot be judged.",
+  "researched_at": "2026-11-29T22:43:24+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Lineup not named in the captured listing."
+  ]
+ },
  "ev_2962694511a7": {
   "evidence": [
    {
@@ -3451,6 +3562,42 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Dessert Boys appears to be a new collaboration; repertoire unknown.",
    "Ticket availability unchecked; show is tomorrow."
+  ]
+ },
+ "ev_2b06250af64d": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Dymaxion Trio: Ackley / Schmitt / Brandt | Bruce Ackley, soprano sax, clarinet; Pete Schmitt, bass; Dave Brandt, drums",
+    "url": "https://birdbeckett.com/event/dymaxion-trio_2027-02-05/"
+   }
+  ],
+  "fingerprint": "a652ce5d51c0",
+  "fit": 74,
+  "performers": [
+   {
+    "known_for": "Founding member of ROVA Saxophone Quartet (background knowledge)",
+    "name": "Bruce Ackley",
+    "significance": "major"
+   },
+   {
+    "known_for": "Bass (listing)",
+    "name": "Pete Schmitt",
+    "significance": "local"
+   },
+   {
+    "known_for": "Bay Area drummer (background knowledge, low confidence)",
+    "name": "Dave Brandt",
+    "significance": "local"
+   }
+  ],
+  "reason": "Dymaxion Trio is Bruce Ackley on soprano sax and clarinet with Pete Schmitt on bass and Dave Brandt on drums, at Bird & Beckett. (Background knowledge: Ackley is a founding member of the ROVA Saxophone Quartet, a pillar of Bay Area creative and free jazz since 1977.) A rare small-group setting for a major improviser in an intimate room.",
+  "researched_at": "2026-11-29T22:43:24+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Assumes this Bruce Ackley is the ROVA saxophonist (instrumentation fits)."
   ]
  },
  "ev_2b9bb50150ed": {
@@ -4040,6 +4187,38 @@
    "Not a performance; only of interest if he wants to play."
   ]
  },
+ "ev_31da1181f9de": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Idris Ackamoor & the Pyramids | Idris Ackamoor is an alto and tenor saxophonist, composer, pianist, percussionist, actor, tap dancer, and art administrator. He is the Founder and Artistic Director of The San Francisco performance company Idris Ackamoor and Cultural Odyssey , one of San Francisco oldest and most unique African American performing arts organizations founded in 1979. He is also the Founder/Artistic Director of the ",
+    "url": "https://birdbeckett.com/event/idris-ackamoor-the-pyramids/"
+   }
+  ],
+  "fingerprint": "4bdeb3e227d0",
+  "fit": 88,
+  "performers": [
+   {
+    "known_for": "Saxophonist, leader of The Pyramids, founder of Cultural Odyssey (listing text and background knowledge)",
+    "name": "Idris Ackamoor",
+    "significance": "foundational"
+   },
+   {
+    "known_for": "1970s spiritual jazz group, revived on Strut Records (background knowledge)",
+    "name": "The Pyramids",
+    "significance": "major"
+   }
+  ],
+  "reason": "Idris Ackamoor leads The Pyramids, the spiritual jazz group he founded in the early 1970s, in the tiny Bird & Beckett bookstore room. (Background knowledge: The Pyramids came out of Antioch College and Cecil Taylor's circle, made self-released Afrocentric records in the 70s, and returned in the 2010s with acclaimed Strut Records albums.) A foundational, adventurous jazz band in a 50-person room is exactly the kind of night the radar exists for.",
+  "researched_at": "2026-11-29T22:43:24+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "exceptional",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Lineup of the current Pyramids not listed.",
+   "Bird & Beckett shows can sell out; capacity is small."
+  ]
+ },
  "ev_3232941305e2": {
   "evidence": [
    {
@@ -4585,6 +4764,25 @@
   ],
   "reason": "O'Flynn is a UK electronic and house producer (background knowledge) playing a club night at The Independent. Outside Erik's taste.",
   "researched_at": "2026-11-19T22:44:10+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_36d89289f8ad": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Sonoma Town Bluegrass Jam | At the Sonoma Community Center 6:30 – 8:30pm on the 2nd and 4th Monday of each month. 276 E. Napa St. room 210, Sonoma All bluegrass instruments and levels are welcome to come and pick! (Formerly called the Reel Roadhouse jam.)",
+    "url": "https://californiabluegrass.org/event/sonoma-town-bluegrass-jam-formerly-the-reel-roadhouse-jamnew-time-and-place/2026-12-14/"
+   }
+  ],
+  "fingerprint": "c1afda9b1b74",
+  "fit": 20,
+  "performers": [],
+  "reason": "A twice-monthly open bluegrass jam at the Sonoma Community Center, all levels welcome. A pickers' jam, not a show, and an hour from Oakland.",
+  "researched_at": "2026-11-29T22:43:24+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "low",
@@ -5166,6 +5364,25 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Unclear whether Lau Noah and Adam Neely are one billing or two separate acts.",
    "Shimabukuro likely plays a separate hall or set; listing merges them."
+  ]
+ },
+ "ev_3d74466c2ed2": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Free Funk Glory Jams | The Starry Plough: Free Funk Glory Jams",
+    "url": "https://kalx.berkeley.edu/event/events-november-30-december6-2026/"
+   }
+  ],
+  "fingerprint": "5d14fa2172e9",
+  "fit": 20,
+  "performers": [],
+  "reason": "A free funk jam session at the Starry Plough. A jam night, not a featured performance.",
+  "researched_at": "2026-11-29T22:43:24+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_3e0803eba261": {
@@ -6438,6 +6655,33 @@
    "Night before Thanksgiving; may sell out."
   ]
  },
+ "ev_4e746ecb1a37": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Paul Steward (Matinée) – Santa Rosa | (no description captured)",
+    "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000EK3OHMA1"
+   }
+  ],
+  "fingerprint": "128621838bf0",
+  "fit": 35,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Paul Steward",
+    "significance": "none"
+   }
+  ],
+  "reason": "A matinee by Paul Steward at The Lost Church in Santa Rosa. The captured listing has no description and the performer is not someone recognized, so there is no basis yet to judge genre or fit.",
+  "researched_at": "2026-11-29T22:43:24+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No description captured; genre unknown.",
+   "Santa Rosa is about 1.5 hours from Oakland."
+  ]
+ },
  "ev_4e74821afc6c": {
   "evidence": [
    {
@@ -7322,6 +7566,26 @@
    "Band lineup not listed."
   ]
  },
+ "ev_57e04469ff50": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Barbary Coasters, Charlie Potatoes, The Sweet Hearts | Thee Stork Club: The Barbary Coasters, Charlie Potatoes, The Sweet Hearts",
+    "url": "https://kalx.berkeley.edu/event/events-november-30-december6-2026/"
+   }
+  ],
+  "fingerprint": "869d556d0c47",
+  "fit": 35,
+  "performers": [],
+  "reason": "The Barbary Coasters, Charlie Potatoes and The Sweet Hearts at Thee Stork Club. None of the bands are recognized and the listing gives no genre, so fit cannot be judged.",
+  "researched_at": "2026-11-29T22:43:24+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Genres not stated."
+  ]
+ },
  "ev_5811f4e5fea0": {
   "evidence": [
    {
@@ -7430,6 +7694,26 @@
   "uncertainties": [
    "Sidemen not named.",
    "Holiday program may lean accessible (inference)."
+  ]
+ },
+ "ev_58511a137c4a": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Irish Céili (\"KAY-LEE\") Dance with live band | The Starry Plough: Irish Céili (\"KAY-LEE\") Dance with live band",
+    "url": "https://kalx.berkeley.edu/event/events-november-30-december6-2026/"
+   }
+  ],
+  "fingerprint": "751121ae22eb",
+  "fit": 30,
+  "performers": [],
+  "reason": "An Irish ceili dance night with a live band at the Starry Plough in Berkeley. Traditional music, but this is a participatory social dance rather than a performance to go hear.",
+  "researched_at": "2026-11-29T22:43:24+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Band not named."
   ]
  },
  "ev_593622bb849c": {
@@ -8377,6 +8661,31 @@
    "'The Big Twang' assumed to be a Hardly Strictly 25th-anniversary book or film; not confirmed."
   ]
  },
+ "ev_5fcdf5dae57c": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: feeble little horse | feeble little horse at The Independent at 2026-12-09T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43288344-feeble-little-horse-at-independent"
+   }
+  ],
+  "fingerprint": "592ae9d13aa0",
+  "fit": 25,
+  "performers": [
+   {
+    "known_for": "Noise-pop indie band (background knowledge)",
+    "name": "feeble little horse",
+    "significance": "notable"
+   }
+  ],
+  "reason": "feeble little horse at The Independent. (Background knowledge: a Pittsburgh noise-pop indie band on Saddle Creek.) Well regarded indie rock, but outside Erik's taste areas.",
+  "researched_at": "2026-11-29T22:43:24+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_60745e16f19c": {
   "evidence": [
    {
@@ -8643,6 +8952,31 @@
    "Identification of Federale and El Radio Fantastique is from background knowledge."
   ]
  },
+ "ev_62c2c9a0eae9": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Emancipator, Shrimpnose, Lapa | Rickshaw Stop: Emancipator, Shrimpnose, Lapa",
+    "url": "https://kalx.berkeley.edu/event/events-november-30-december6-2026/"
+   }
+  ],
+  "fingerprint": "e1e799a98520",
+  "fit": 15,
+  "performers": [
+   {
+    "known_for": "Downtempo electronic producer (background knowledge)",
+    "name": "Emancipator",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Emancipator with Shrimpnose and Lapa at Rickshaw Stop. (Background knowledge: Emancipator is a downtempo electronic producer.) Electronic music, outside Erik's taste.",
+  "researched_at": "2026-11-29T22:43:24+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_632d4268583b": {
   "evidence": [
    {
@@ -8689,6 +9023,26 @@
    "Santa Cruz is about 75 miles from Oakland; SF date at The Chapel on 2027-01-10 (ev_77216bb9cb0c) per earlier research.",
    "Ticket status for 2027 unknown; prior Jan 2026 Kuumbwa date sold out (inference: buy early).",
    "Primary event page not reachable this run; date, venue and lineup taken from the radar's captured listing text."
+  ]
+ },
+ "ev_63b1c75e548f": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Two Rivers Cider Old Time Jam | Weekly old time jam at Two Rivers Cider in Sacramento's Hollywood Park neighborhood. All levels welcome. Occasional bluegrass songs are called. The jam is moving to a private home during the month of December and January. Interested attendees can email the jam host for the address in December and January. The time on Sunday night, is the same. Please contact us at nfbrilliant@gmail.com",
+    "url": "https://californiabluegrass.org/event/two-rivers-cider-old-time-jam/2027-01-10/"
+   }
+  ],
+  "fingerprint": "0f1b7b0ad397",
+  "fit": 20,
+  "performers": [],
+  "reason": "A weekly old-time jam normally at Two Rivers Cider in Sacramento, which the listing says moves to a private home in December and January (address by email). A participatory jam two hours away rather than a show.",
+  "researched_at": "2026-11-29T22:43:24+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Location in January is a private home; address only by email to the host."
   ]
  },
  "ev_641ca886e4d2": {
@@ -8740,6 +9094,27 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Queue date is 2027-03-19, unusually far out for a bar listing; the year may be mis-inferred."
+  ]
+ },
+ "ev_643d0bf4c95a": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Balkan New Years Eve | DOORS: 8:00 PM MUSIC: 8:30 PM New Year's Eve at Ashkenaz is traditionally a night of Balkan music and dancing in honor of the late Ashkenaz founder David Nadel and the music he first featured at his world dance venue. Balkan New Year's Eve at Ashkenaz is back! Come ring in the New Year with three high-energy live bands, dancing all night, midnight champagne, and an energetic family friendly party!",
+    "url": "https://tickets.venuepilot.com/e/balkan-new-years-eve-2026-12-31-ashkenaz-music-dance-community-center-berkeley-93b4a2"
+   }
+  ],
+  "fingerprint": "2ad6c0a131c0",
+  "fit": 48,
+  "performers": [],
+  "reason": "Ashkenaz's traditional Balkan New Year's Eve, three live bands and dancing, in honor of founder David Nadel. A long-running Berkeley folk-dance tradition and a lively way to ring in the year, though it is a dance party first and the bands are not named.",
+  "researched_at": "2026-11-29T22:43:24+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Bands not named in the captured listing.",
+   "Family-friendly dance party format."
   ]
  },
  "ev_64803ab3def8": {
@@ -10624,6 +10999,31 @@
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
+ "ev_7707aaf5ab21": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Buttertones, Alex Vile, Goldtooth | The Independent: The Buttertones, Alex Vile, Goldtooth",
+    "url": "https://kalx.berkeley.edu/event/events-november-30-december6-2026/"
+   }
+  ],
+  "fingerprint": "4f0e2d33966b",
+  "fit": 15,
+  "performers": [
+   {
+    "known_for": "LA surf/garage rock (background knowledge)",
+    "name": "The Buttertones",
+    "significance": "local"
+   }
+  ],
+  "reason": "The Buttertones with Alex Vile and Goldtooth at The Independent. (Background knowledge: The Buttertones are an LA surf and garage rock band.) Outside Erik's taste.",
+  "researched_at": "2026-11-29T22:43:24+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_77216bb9cb0c": {
   "evidence": [
    {
@@ -12351,6 +12751,37 @@
    "Price and whether any music is performed not confirmed"
   ]
  },
+ "ev_87c0f6b393dd": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: 1pm Jackson Saints, The Afflicted, 17 Reasons Why!, Fast Friends; 7pm Forty Feet Tall, Catnip, Town Bully, DJs Cherry Picker/Almost Barely/Blonde Ambition | Kilowatt: 1pm Jackson Saints, The Afflicted, 17 Reasons Why!, Fast Friends; 7pm Forty Feet Tall, Catnip, Town Bully, DJs Cherry Picker/Almost Barely/Blonde Ambition",
+    "url": "https://kalx.berkeley.edu/event/events-november-30-december6-2026/"
+   }
+  ],
+  "fingerprint": "0a139cc4cc92",
+  "fit": 15,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Forty Feet Tall",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Jackson Saints",
+    "significance": "none"
+   }
+  ],
+  "reason": "An all-day Kilowatt bill of punk and garage bands with DJs in the evening. Nothing here points to roots, jazz, classic hip-hop or theater.",
+  "researched_at": "2026-11-29T22:43:24+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Genres inferred from band names and venue, not stated."
+  ]
+ },
  "ev_889cf6fa91f3": {
   "evidence": [
    {
@@ -12425,6 +12856,36 @@
    "Primary venue page not fetched; date and time come from a reseller listing only",
    "Which guest vocalist appears on this date is unknown",
    "Whether this date is part of the 30th anniversary tour is not stated for Berkeley specifically"
+  ]
+ },
+ "ev_88af5e85f710": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: El Vez y Los Centuries Christmas Show/Rip Room | El Vez and Rip Room at Bottom of the Hill at 2026-12-13T20:00:00-0800",
+    "url": "https://dice.fm/event/6acd9a2368c7850001fb5272"
+   }
+  ],
+  "fingerprint": "bd45f31bcee1",
+  "fit": 38,
+  "performers": [
+   {
+    "known_for": "'The Mexican Elvis', ex-Zeros (background knowledge)",
+    "name": "El Vez",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Rip Room",
+    "significance": "none"
+   }
+  ],
+  "reason": "El Vez's Christmas show with Los Centuries at Bottom of the Hill, with Rip Room opening. (Background knowledge: El Vez is Robert Lopez, ex-Zeros punk, who has spent decades as the 'Mexican Elvis', a witty Chicano political take on Elvis and Christmas songs.) A cult act with real countercultural history, but at heart a parody and covers show.",
+  "researched_at": "2026-11-29T22:43:24+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_894916871173": {
@@ -15651,6 +16112,32 @@
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
+ "ev_ad49871651fd": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: HARBOUR | HARBOUR at Café du Nord at 2026-12-08",
+    "url": "https://www.songkick.com/concerts/43281289-harbour-at-cafe-du-nord"
+   }
+  ],
+  "fingerprint": "fce5b665f5c3",
+  "fit": 25,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "HARBOUR",
+    "significance": "none"
+   }
+  ],
+  "reason": "HARBOUR at Cafe du Nord. The listing has no description and several bands use this name, so the act and genre cannot be identified.",
+  "researched_at": "2026-11-29T22:43:24+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No description captured; band identity unclear."
+  ]
+ },
  "ev_adb9bc68837b": {
   "evidence": [
    {
@@ -17598,6 +18085,32 @@
    "Not sure which Jack West this is or what the Acoustic Spank Project sounds like (background knowledge is thin)."
   ]
  },
+ "ev_c266b8de56d1": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Bodhi Corbett Trio | Bodhi Corbett Trio @ The Deluxe, 1511 Haight St., SF 7pm $5",
+    "url": "https://www.hickswithsticks.com/calendar/"
+   }
+  ],
+  "fingerprint": "ca99097dd0bb",
+  "fit": 40,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Bodhi Corbett",
+    "significance": "none"
+   }
+  ],
+  "reason": "Bodhi Corbett Trio at The Deluxe on Haight St, 7pm, $5, listed on the Hicks with Sticks roots and country calendar. The performer is not recognized; the calendar suggests honky-tonk or roots, which could be a fun cheap night, but there is not enough to judge.",
+  "researched_at": "2026-11-29T22:43:24+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Genre inferred only from the calendar that lists it."
+  ]
+ },
  "ev_c30ac312a9bf": {
   "evidence": [
    {
@@ -17760,6 +18273,26 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Performers not listed.",
    "Series format from background knowledge."
+  ]
+ },
+ "ev_c5b0e222157e": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Holiday in the Bay: A Festive Evening of Local Songwriters | Buy Tickets on Humanitix - Holiday in the Bay: A Festive Evening of Local Songwriters hosted by The Back Room. The Back Room, 1984 Bonita Ave, Berkeley, CA 94704, USA. Thursday December 17th 2026. Find event information.",
+    "url": "https://events.humanitix.com/holiday-in-the-bay"
+   }
+  ],
+  "fingerprint": "bd28ca4618f7",
+  "fit": 40,
+  "performers": [],
+  "reason": "A holiday songwriter night hosted by The Back Room in Berkeley, but the captured listing names no performers. The Back Room is a good small listening room, so this could be pleasant, but there is nothing to judge fit on until the lineup is known.",
+  "researched_at": "2026-11-29T22:43:24+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Performers not named in the captured listing."
   ]
  },
  "ev_c65173ac3ba4": {
@@ -18363,6 +18896,25 @@
   "tier": "possible",
   "uncertainties": [
    "Primary event page not reachable this run; date, venue and lineup taken from the radar's captured listing text."
+  ]
+ },
+ "ev_cc50f5b62928": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Private Event | (no description captured)",
+    "url": "https://thechapelsf.com/private-events/"
+   }
+  ],
+  "fingerprint": "de3d2e045200",
+  "fit": 0,
+  "performers": [],
+  "reason": "A private event at The Chapel, not open to the public.",
+  "researched_at": "2026-11-29T22:43:24+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_cc7d95ac0d4b": {
@@ -19365,6 +19917,32 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "No genre or description in the listing."
+  ]
+ },
+ "ev_d81b326f94a0": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Dweezil Zappa | Dweezil Zappa at Castro Theatre at 2026-11-29T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43251490-dweezil-zappa-at-castro-theatre"
+   }
+  ],
+  "fingerprint": "9a699ec62d30",
+  "fit": 35,
+  "performers": [
+   {
+    "known_for": "Guitarist, plays Frank Zappa's music (background knowledge)",
+    "name": "Dweezil Zappa",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Dweezil Zappa at the Castro Theatre, tonight. (Background knowledge: he tours his father Frank Zappa's catalog, so this is essentially a high-skill legacy repertoire show.) Countercultural music, but a tribute-style evening in a big room rather than an original or intimate one.",
+  "researched_at": "2026-11-29T22:43:24+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Show date is today; may be sold out or past by the time this is read."
   ]
  },
  "ev_d8439806aac8": {
@@ -20584,6 +21162,32 @@
   "tier": "possible",
   "uncertainties": [
    "Band not identified."
+  ]
+ },
+ "ev_e33c49dcdb87": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Paul Taylor | Paul Taylor at Yoshi's at 2026-11-29T19:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43336842-paul-taylor-at-yoshis"
+   }
+  ],
+  "fingerprint": "b5eef9c61b5b",
+  "fit": 20,
+  "performers": [
+   {
+    "known_for": "Smooth jazz saxophonist (background knowledge)",
+    "name": "Paul Taylor",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Paul Taylor at Yoshi's Oakland, tonight. (Background knowledge: Paul Taylor is a smooth jazz saxophonist.) Smooth jazz is far from the adventurous improvised jazz Erik looks for.",
+  "researched_at": "2026-11-29T22:43:24+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Assumes this is the smooth jazz saxophonist of that name."
   ]
  },
  "ev_e382583dd4e1": {
@@ -21925,6 +22529,41 @@
   "uncertainties": [
    "Event has passed.",
    "Vulfpeck affiliation from general knowledge."
+  ]
+ },
+ "ev_f697319a7212": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: L'RAIN, ZAYALLCAPS, Cole Pulice | Rickshaw Stop: L'RAIN, ZAYALLCAPS, Cole Pulice",
+    "url": "https://kalx.berkeley.edu/event/events-november-30-december6-2026/"
+   }
+  ],
+  "fingerprint": "1b992b867fb5",
+  "fit": 52,
+  "performers": [
+   {
+    "known_for": "Taja Cheek's experimental art-pop project (background knowledge)",
+    "name": "L'Rain",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Oakland ambient saxophonist (background knowledge)",
+    "name": "Cole Pulice",
+    "significance": "local"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "ZAYALLCAPS",
+    "significance": "none"
+   }
+  ],
+  "reason": "L'Rain with ZAYALLCAPS and Cole Pulice at Rickshaw Stop. (Background knowledge: L'Rain is Taja Cheek's experimental, jazz-adjacent art-pop project on Mexican Summer; Cole Pulice is an Oakland saxophonist making ambient improvised music.) Adventurous and improvisatory, though more art-pop than jazz.",
+  "researched_at": "2026-11-29T22:43:24+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_f728dfbc0eb5": {
