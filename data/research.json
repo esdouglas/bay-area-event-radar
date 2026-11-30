@@ -747,6 +747,33 @@
    "Current lineup of the Avengers not checked."
   ]
  },
+ "ev_0901dbbab2d8": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Dec. 10: The High Water Line - The Deluxe, SF",
+    "url": "https://www.bgsignal.com/concerts--festivals.html"
+   }
+  ],
+  "fingerprint": "11b1a133c4cc",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "Listed on a bluegrass calendar; not otherwise identified",
+    "name": "The High Water Line",
+    "significance": "local"
+   }
+  ],
+  "reason": "The High Water Line play The Deluxe, a small Haight Street bar, on a date listed by the Bluegrass Signal calendar. Being on that calendar suggests a bluegrass or string-band act in a tiny room, but I can't place the band.",
+  "researched_at": "2026-11-30T22:42:53+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No description beyond band, venue and date; genre inferred from the listing calendar only.",
+   "Start time unknown."
+  ]
+ },
  "ev_097407cbb43f": {
   "evidence": [
    {
@@ -1202,6 +1229,31 @@
   "uncertainties": [
    "House concert: time, price and address by contact only.",
    "Amelia is presumably his daughter (inference from the shared surname and family album credits)."
+  ]
+ },
+ "ev_118c399a6361": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: It's the perfect way to wrap up your weekend with the finest bluegrass music around. Join Terry Brewer for \"Hooked On Bluegrass\" every Sunday night broadcasted live from California on thebluegrassjamboree.com",
+    "url": "https://californiabluegrass.org/event/hooked-on-bluegrass-with-terry-brewer/2027-01-03/"
+   }
+  ],
+  "fingerprint": "4aa49d088a35",
+  "fit": 5,
+  "performers": [
+   {
+    "known_for": "Bluegrass radio/webcast host",
+    "name": "Terry Brewer",
+    "significance": "local"
+   }
+  ],
+  "reason": "'Hooked On Bluegrass' is Terry Brewer's weekly Sunday-night webcast on thebluegrassjamboree.com, not a live show anyone can attend. Nothing for Erik to go to.",
+  "researched_at": "2026-11-30T22:42:53+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_118fc40028d4": {
@@ -2952,6 +3004,31 @@
    "Unclear whether this is the same Sangwoo profiled by KEXP"
   ]
  },
+ "ev_24c57f344789": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Moonalice at Sweetwater Music Hall on Dec 6, 2026",
+    "url": "https://sweetwatermusichall.org/event/moonalice-sunday-matinee-7/sweetwater-music-hall/mill-valley-california/"
+   }
+  ],
+  "fingerprint": "53f5ad88e27e",
+  "fit": 38,
+  "performers": [
+   {
+    "known_for": "Psychedelic/jam band led by Roger McNamee (background knowledge)",
+    "name": "Moonalice",
+    "significance": "local"
+   }
+  ],
+  "reason": "Moonalice, Roger McNamee's psychedelic jam band with roots in the Grateful Dead scene (background knowledge), plays its recurring Sunday matinee at Sweetwater in Mill Valley. Pleasant hippie-Americana, but a regular house gig rather than a special date.",
+  "researched_at": "2026-11-30T22:42:53+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_24ce08e28341": {
   "evidence": [
    {
@@ -3625,6 +3702,25 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "No listing text captured.",
    "Performer and format unknown."
+  ]
+ },
+ "ev_2b9c00e30585": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Make Out Room: Clutch the Pearls Drag Show",
+    "url": "https://kalx.berkeley.edu/event/events-november-30-december6-2026/"
+   }
+  ],
+  "fingerprint": "94711ff3c352",
+  "fit": 15,
+  "performers": [],
+  "reason": "Clutch the Pearls, a drag show at the Make Out Room. Not music or theater in the sense Erik tracks.",
+  "researched_at": "2026-11-30T22:42:53+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_2bd09dd1f5e6": {
@@ -6394,6 +6490,25 @@
    "Band lineup for this date not listed in the captured text."
   ]
  },
+ "ev_49cc038e5b69": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (no description; title 'Private Event' at The Chapel)",
+    "url": "https://thechapelsf.com/private-events/"
+   }
+  ],
+  "fingerprint": "07edba67468e",
+  "fit": 0,
+  "performers": [],
+  "reason": "A private event at The Chapel, not open to the public. Nothing to attend.",
+  "researched_at": "2026-11-30T22:42:53+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_49ee9b2a2593": {
   "evidence": [
    {
@@ -6449,6 +6564,38 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Current lineup not given.",
    "Duplicate of the Mar 5 show."
+  ]
+ },
+ "ev_4ae2629cb355": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (no description; title 'Richard Smith & Pat Bergeson – Santa Rosa' at The Lost Church)",
+    "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000DycPVMAZ"
+   }
+  ],
+  "fingerprint": "af0f68b40b26",
+  "fit": 52,
+  "performers": [
+   {
+    "known_for": "Fingerstyle guitarist in the Chet Atkins tradition (background knowledge)",
+    "name": "Richard Smith",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Nashville guitarist/harmonica player, Lyle Lovett and Chet Atkins associate (background knowledge)",
+    "name": "Pat Bergeson",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Fingerstyle guitar virtuoso Richard Smith, a Chet Atkins disciple, duets with Nashville guitarist and harmonica player Pat Bergeson (Lyle Lovett's band; background knowledge) at The Lost Church in Santa Rosa. Dazzling acoustic thumb-picking and swing in a tiny room, though it is a long drive from Oakland.",
+  "researched_at": "2026-11-30T22:42:53+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No listing description captured; billing confirmed only by title.",
+   "Santa Rosa, about 1.5 hours from Oakland."
   ]
  },
  "ev_4b3b984c2a8e": {
@@ -6627,6 +6774,32 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Identity of the series is inferred."
+  ]
+ },
+ "ev_4d6538f51990": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Make Out Room: Sam Burton (Captured Tracks)",
+    "url": "https://kalx.berkeley.edu/event/events-november-30-december6-2026/"
+   }
+  ],
+  "fingerprint": "ffdd528359f7",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "LA singer-songwriter, Captured Tracks; 70s-style folk/country (background knowledge)",
+    "name": "Sam Burton",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Sam Burton, an LA singer-songwriter on Captured Tracks, plays the Make Out Room. (Background knowledge: his records are lush, 70s-style folk/country songwriting in a Laurel Canyon vein.) Plausible gentle Americana in a small room, though more soft-rock songcraft than old-time or freak folk.",
+  "researched_at": "2026-11-30T22:42:53+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Support acts and start time unknown."
   ]
  },
  "ev_4d81558db942": {
@@ -8633,6 +8806,25 @@
    "That this is a duo is inferred from the two names in the KALX listing."
   ]
  },
+ "ev_5f3fe72555e6": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Starry Plough: Irish Session",
+    "url": "https://kalx.berkeley.edu/event/events-november-30-december6-2026/"
+   }
+  ],
+  "fingerprint": "40f9959fff7d",
+  "fit": 35,
+  "performers": [],
+  "reason": "The weekly Irish Session at The Starry Plough in Berkeley, a participatory pub session. Nice fiddle-tradition atmosphere and nearby, but a recurring jam rather than a show.",
+  "researched_at": "2026-11-30T22:42:53+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_5f59d1b05df4": {
   "evidence": [
    {
@@ -8841,6 +9033,31 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Herak/Bulatkin not identified; time and price not listed.",
    "Binney background is background knowledge."
+  ]
+ },
+ "ev_61bdf764793a": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: THE BOBBY LEES at The Independent at 2026-12-11T21:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43212285-bobby-lees-at-independent"
+   }
+  ],
+  "fingerprint": "68999eac1ecd",
+  "fit": 22,
+  "performers": [
+   {
+    "known_for": "Garage punk band (background knowledge)",
+    "name": "The Bobby Lees",
+    "significance": "notable"
+   }
+  ],
+  "reason": "The Bobby Lees, a raw garage-punk band from Woodstock NY once produced by Jon Spencer (background knowledge), play The Independent. Energetic but outside Erik's taste.",
+  "researched_at": "2026-11-30T22:42:53+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_6228bcc01e78": {
@@ -9237,6 +9454,56 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Listing merges two shows; which act plays which hall and time is unknown.",
    "Two SFJAZZ nights listed (Dec 4 and 5); both researched alike."
+  ]
+ },
+ "ev_667a0fedb77f": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Mom Jeans and Happy Diving at Bottom of the Hill at 2026-12-09T19:00:00-0800",
+    "url": "http://www.bottomofthehill.com/20261209.html"
+   }
+  ],
+  "fingerprint": "a790aaca19d3",
+  "fit": 12,
+  "performers": [
+   {
+    "known_for": "Emo/indie-punk band formed in Berkeley (background knowledge)",
+    "name": "Mom Jeans",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Bay Area fuzzy indie/punk band (background knowledge)",
+    "name": "Happy Diving",
+    "significance": "local"
+   }
+  ],
+  "reason": "Mom Jeans, a Bay Area-born emo/indie-punk band, headline Bottom of the Hill with Happy Diving (background knowledge). Loud guitar indie rock with no roots, jazz or hip-hop angle, so a poor fit for Erik.",
+  "researched_at": "2026-11-30T22:42:53+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_67231502fe04": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Jams are held at the Fret House 1pm to 3pm on: Saturday, March 14 Saturday, May 9th Then starting in July, 2026 every second Saturday of the month.",
+    "url": "https://californiabluegrass.org/event/the-fret-house-bluegrass-jam-sessions-2-0/2026-12-12/"
+   }
+  ],
+  "fingerprint": "4776b661ba4b",
+  "fit": 3,
+  "performers": [],
+  "reason": "A bluegrass jam at the Fret House in Covina, in Southern California. Out of the area for Erik.",
+  "researched_at": "2026-11-30T22:42:53+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Location is Covina (LA County), not the Bay Area."
   ]
  },
  "ev_675601ddc31e": {
@@ -10333,6 +10600,25 @@
    "Who shows up on a given Sunday is unknown."
   ]
  },
+ "ev_71b14ad339a7": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (no description; title 'Private Event' at The Chapel)",
+    "url": "https://thechapelsf.com/private-events/"
+   }
+  ],
+  "fingerprint": "4581bc648366",
+  "fit": 0,
+  "performers": [],
+  "reason": "A private event at The Chapel, not open to the public. Nothing to attend.",
+  "researched_at": "2026-11-30T22:42:53+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_71c883eda7a0": {
   "evidence": [
    {
@@ -10864,6 +11150,37 @@
   "tier": "low",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_75f055fe1bf3": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Hotel Utah: Midlife Riot, Paradise Inferno",
+    "url": "https://kalx.berkeley.edu/event/events-november-30-december6-2026/"
+   }
+  ],
+  "fingerprint": "71c6a7344172",
+  "fit": 20,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Midlife Riot",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Paradise Inferno",
+    "significance": "none"
+   }
+  ],
+  "reason": "Midlife Riot and Paradise Inferno at Hotel Utah, from the KALX calendar. I don't recognize either band and the listing gives no genre; the names suggest rock/punk rather than anything in Erik's lane.",
+  "researched_at": "2026-11-30T22:42:53+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No genre or description captured."
   ]
  },
  "ev_762e2f34e32e": {
@@ -12163,6 +12480,43 @@
    "Backing band not listed."
   ]
  },
+ "ev_808660370444": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: with genre - country, folk, classic country | ivy room presents | IVY ROOM PRESENTS SUNDAY NOVEMBER 17TH — ANDRÉS MIGUEL CERVANTES DOMINIQUE & THE DIAMONDS SATÁN ES REAL — DOORS 6PM / SHOW 6:30 PM ADVANCE TICKETS AVAILABLE / $20 DOOR — IVY ROOM 860 San Pablo Ave, Albany • 21+ ANDRÉS MIGUEL CERVANTES — Andrés Miguel Cervantes is a folk/ country singer songwriter based in San Francisco and San Diego",
+    "url": "https://tickets.venuepilot.com/e/andres-miguel-cervantes-dominique-the-diamonds-satan-es-real-cbd4b1"
+   }
+  ],
+  "fingerprint": "07a45dd31f95",
+  "fit": 40,
+  "performers": [
+   {
+    "known_for": "Folk/country singer-songwriter per listing; not otherwise identified",
+    "name": "Andrés Miguel Cervantes",
+    "significance": "local"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Dominique & the Diamonds",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Satán Es Real",
+    "significance": "none"
+   }
+  ],
+  "reason": "Folk/country singer-songwriter Andrés Miguel Cervantes (SF and San Diego) heads a $20 Ivy Room bill with Dominique & the Diamonds and Satán Es Real. None of the acts are known to me and the listing gives only a genre tag, so roots fit is plausible but unverified.",
+  "researched_at": "2026-11-30T22:42:53+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Listing text says 'SUNDAY NOVEMBER 17TH' while the event date is 2027-01-17; the date may be mis-parsed or stale.",
+   "No information on the two support acts; need sound samples or a fuller bio to judge."
+  ]
+ },
  "ev_812e792ae273": {
   "evidence": [
    {
@@ -13039,6 +13393,31 @@
    "Cali Cutups not identified; start time and price not in the listing."
   ]
  },
+ "ev_89b3abaf5a33": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Fred Barchetta at The Chapel at 2026-12-16T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43526180-fred-barchetta-at-chapel"
+   }
+  ],
+  "fingerprint": "8307f7119225",
+  "fit": 3,
+  "performers": [
+   {
+    "known_for": "Rush tribute band",
+    "name": "Fred Barchetta",
+    "significance": "none"
+   }
+  ],
+  "reason": "Fred Barchetta is a Rush tribute act at The Chapel. Tribute shows are a hard pass for Erik.",
+  "researched_at": "2026-11-30T22:42:53+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_89f3ee29b029": {
   "evidence": [
    {
@@ -13132,6 +13511,25 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Format (duo or with band) not stated."
+  ]
+ },
+ "ev_8a1735273587": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Weekly old time jam at Two Rivers Cider in Sacramento's Hollywood Park neighborhood. All levels welcome. Occasional bluegrass songs are called. The jam is moving to a private home during the month of December and January. Interested attendees can email the jam host for the address in December and January. The time on Sunday night, is the same. Please contact us at nfbrilliant@gmail.com",
+    "url": "https://californiabluegrass.org/event/two-rivers-cider-old-time-jam/2027-01-17/"
+   }
+  ],
+  "fingerprint": "316007da43d1",
+  "fit": 15,
+  "performers": [],
+  "reason": "Weekly all-levels old-time jam normally at Two Rivers Cider in Sacramento, moved to a private home for December and January. A participatory jam two hours away with the address by email only.",
+  "researched_at": "2026-11-30T22:42:53+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_8a1756c741a7": {
@@ -13592,6 +13990,32 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "No genre or band description in the listing."
+  ]
+ },
+ "ev_9097f982e64f": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: El Vez y Los Centuries Christmas Show @ Sweetwater Music Hall, 19 Corte Madera, Mill Valley 8pm $35.01",
+    "url": "https://sweetwatermusichall.org/event/el-vez-christmas-show/sweetwater-music-hall/mill-valley-california/"
+   }
+  ],
+  "fingerprint": "3bc228323ad3",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "Robert Lopez's satirical Chicano Elvis persona, ex-Zeros (background knowledge)",
+    "name": "El Vez",
+    "significance": "notable"
+   }
+  ],
+  "reason": "El Vez, the 'Mexican Elvis' (Robert Lopez, ex-Zeros; background knowledge), brings his long-running Chicano-punk Christmas revue with Los Centuries to Sweetwater in Mill Valley ($35). Technically an Elvis homage but really a witty, countercultural cult show; fun for a holiday night if they want a party.",
+  "researched_at": "2026-11-30T22:42:53+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Ticket price $35.01 per listing; Mill Valley is a drive from Oakland."
   ]
  },
  "ev_90bf874e3242": {
@@ -14156,6 +14580,26 @@
    "YOYOKA's role not stated in captured text."
   ]
  },
+ "ev_974c1b0bb8c6": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Kilowatt: 1pm KILONOVA, Meridiana, Of What Remains; 7pm TRONA, Georgette, Titty Milk Facial",
+    "url": "https://kalx.berkeley.edu/event/events-november-30-december6-2026/"
+   }
+  ],
+  "fingerprint": "d40b7613ed07",
+  "fit": 10,
+  "performers": [],
+  "reason": "Two metal/heavy bills at Kilowatt (1pm KILONOVA, Meridiana, Of What Remains; 7pm TRONA, Georgette, Titty Milk Facial). Outside Erik's taste.",
+  "researched_at": "2026-11-30T22:42:53+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Genre inferred from band names and venue."
+  ]
+ },
  "ev_98058694367b": {
   "evidence": [
    {
@@ -14241,6 +14685,31 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "No performers named."
+  ]
+ },
+ "ev_9a5606646030": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Independent: Fireworks, Stateside, Holy Blade",
+    "url": "https://kalx.berkeley.edu/event/events-november-30-december6-2026/"
+   }
+  ],
+  "fingerprint": "ef5e11a85c2d",
+  "fit": 15,
+  "performers": [
+   {
+    "known_for": "Detroit pop-punk band (background knowledge)",
+    "name": "Fireworks",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Fireworks, a Detroit pop-punk band (background knowledge), with Stateside and Holy Blade at The Independent. Pop-punk is not his lane.",
+  "researched_at": "2026-11-30T22:42:53+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_9a6402a7a048": {
@@ -14851,6 +15320,42 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Performers are not named anywhere in the captured text."
+  ]
+ },
+ "ev_a1e7e0a99f9d": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Hotel Utah: Rolling Blackout, Lost Ethos, Watching Us",
+    "url": "https://kalx.berkeley.edu/event/events-november-30-december6-2026/"
+   }
+  ],
+  "fingerprint": "5b72287eabb8",
+  "fit": 15,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Rolling Blackout",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Lost Ethos",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Watching Us",
+    "significance": "none"
+   }
+  ],
+  "reason": "Rolling Blackout, Lost Ethos and Watching Us at Hotel Utah, from the KALX calendar. None are known to me (not to be confused with Rolling Blackouts Coastal Fever), and the bill reads as local rock.",
+  "researched_at": "2026-11-30T22:42:53+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No genre or description captured."
   ]
  },
  "ev_a2360c1639f0": {
@@ -15621,6 +16126,53 @@
    "Rounder affiliation from search snippets."
   ]
  },
+ "ev_a77b39a8f84b": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: with w/ Vicki Randle, Deszon Claiborne, Victor Little and Adam Klipple | ivy room presents | IVY ROOM PRESENTS SUNDAY DECEMBER 27TH — WILL BERNARD AND FREELANCE SUBVERSIVES FEATURING: Will Bernard guitar Victor Little bass Deszon Claiborne drums Vicki Randle percussion and voice Adam Klipple keyboards Will Bernard is returning to the Bay Area to promote his newly released record \"Whereabouts\". He ",
+    "url": "https://tickets.venuepilot.com/e/will-bernard-and-the-freelance-subversives-2026-12-27-ivy-room-albany-d5b954"
+   }
+  ],
+  "fingerprint": "f048d748e3eb",
+  "fit": 60,
+  "performers": [
+   {
+    "known_for": "Jazz/funk guitarist; T.J. Kirk co-founder, Grammy-nominated leader (background knowledge)",
+    "name": "Will Bernard",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Percussionist/vocalist, long-time Tonight Show band member (background knowledge)",
+    "name": "Vicki Randle",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Bay Area jazz drummer (background knowledge)",
+    "name": "Deszon Claiborne",
+    "significance": "local"
+   },
+   {
+    "known_for": "Bay Area bassist (background knowledge)",
+    "name": "Victor Little",
+    "significance": "local"
+   },
+   {
+    "known_for": "Keyboardist (background knowledge)",
+    "name": "Adam Klipple",
+    "significance": "local"
+   }
+  ],
+  "reason": "Guitarist Will Bernard, a Bay Area jazz-funk stalwart (T.J. Kirk with Charlie Hunter, his own Grammy-nominated records; background knowledge), returns to promote his new record 'Whereabouts' with a strong local band including percussionist Vicki Randle. A seasoned, groove-forward instrumental jazz night in the small Ivy Room; more funky than free, but very good musicianship up close.",
+  "researched_at": "2026-11-30T22:42:53+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Rules engine tagged this 'musical' (theater); it is a jazz concert, not a musical.",
+   "Style of the new record not checked; may lean funk/groove rather than open improvisation."
+  ]
+ },
  "ev_a78a8f4565a5": {
   "evidence": [
    {
@@ -16156,6 +16708,31 @@
   ],
   "reason": "Troy Ramey, the heartland singer-songwriter known from The Voice (four-chair turn) and the Love Island All-Stars soundtrack, plays a songs-and-stories set with his band at Kuumbwa in Santa Cruz on Feb 27. Reality-TV-launched contemporary Americana in a jazz club an hour and a half away; not his kind of roots.",
   "researched_at": "2026-11-24T22:43:45+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_ae32a1474529": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: feeble little horse at The Independent at 2026-12-10T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43218737-feeble-little-horse-at-independent"
+   }
+  ],
+  "fingerprint": "eeef20b73237",
+  "fit": 20,
+  "performers": [
+   {
+    "known_for": "Pittsburgh noise-pop band, Saddle Creek (background knowledge)",
+    "name": "feeble little horse",
+    "significance": "notable"
+   }
+  ],
+  "reason": "feeble little horse, a Pittsburgh noise-pop/indie rock band on Saddle Creek (background knowledge), headline The Independent. Well-liked indie rock but outside his roots, jazz, hip-hop and theater interests.",
+  "researched_at": "2026-11-30T22:42:53+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "low",
@@ -18295,6 +18872,31 @@
    "Performers not named in the captured listing."
   ]
  },
+ "ev_c5dbefec1451": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Swervedriver at The Independent at 2026-12-13T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43212327-swervedriver-at-independent"
+   }
+  ],
+  "fingerprint": "ec0d048f1702",
+  "fit": 28,
+  "performers": [
+   {
+    "known_for": "UK shoegaze band, Creation Records (background knowledge)",
+    "name": "Swervedriver",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Swervedriver, the 90s UK shoegaze band, play their album 'Raise' for its 35th anniversary at The Independent (background knowledge). A respected cult rock act, but outside his roots, jazz and hip-hop interests.",
+  "researched_at": "2026-11-30T22:42:53+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_c65173ac3ba4": {
   "evidence": [
    {
@@ -19372,6 +19974,32 @@
    "Thurman's broader credits not verified in this pass"
   ]
  },
+ "ev_d08c7eb8e50e": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Pianist/vocalist Eric Shifrin performs with a variety of friends on the 2nd Friday every other month (i.e. Jan, March, May, July, September, November). $20 cover charge; byob Students $10 For a reservation, call the bookshop at 415-586-3733",
+    "url": "https://birdbeckett.com/event/eric-the-in-crowd_2027-01-08/"
+   }
+  ],
+  "fingerprint": "ef7e8a21ba50",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "Pianist/vocalist; hosts bimonthly series per listing",
+    "name": "Eric Shifrin",
+    "significance": "local"
+   }
+  ],
+  "reason": "Pianist/vocalist Eric Shifrin's bimonthly 'Eric & the In Crowd' night at Bird & Beckett, the Glen Park bookshop jazz room ($20, BYOB, $10 students). A warm, intimate neighborhood jazz evening; Shifrin is not someone I know, so expect standards-leaning vocal jazz rather than adventurous improv.",
+  "researched_at": "2026-11-30T22:42:53+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Guest lineup ('a variety of friends') not named."
+  ]
+ },
  "ev_d1235863041d": {
   "evidence": [
    {
@@ -20404,6 +21032,43 @@
    "Date and 3 pm start come from the batch listing only; the tix.com page shows no date",
    "Lineup for this date unknown",
    "Otter Opry's exact location in Monterey not confirmed"
+  ]
+ },
+ "ev_dc4d4dc29064": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Thee Stork Club: Sarah Coolidge, Freight Train Lady, Suver",
+    "url": "https://kalx.berkeley.edu/event/events-november-30-december6-2026/"
+   }
+  ],
+  "fingerprint": "d42c2f8d5f30",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Sarah Coolidge",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified; name suggests folk",
+    "name": "Freight Train Lady",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Suver",
+    "significance": "none"
+   }
+  ],
+  "reason": "Sarah Coolidge, Freight Train Lady and Suver at Thee Stork Club in Oakland, close to home. I can't place these acts; 'Freight Train Lady' hints at an Elizabeth Cotten-style folk act, which would suit him, but the listing gives no genre.",
+  "researched_at": "2026-11-30T22:42:53+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No genre or description captured; folk reading of the bill is a guess from a band name.",
+   "Start time unknown."
   ]
  },
  "ev_dc553ee52604": {
