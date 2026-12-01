@@ -2125,6 +2125,38 @@
    "Backing band not named."
   ]
  },
+ "ev_19630c47773e": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Keeping folks up past 10 pm in SF is no easy feat, but Key's owner Simon Rowe has been showcasing the best of the Bay Area's organ trios in his late night Saturday sets. His 'Transcendent Trio', formed for a \"Jazz on the Patio\" residency during the pandemic will feature the dynamic Dave Macnab-Guitar",
+    "url": "https://keysjazzbistro.com/event/late-set-simon-rowe-organ-trio-79/"
+   }
+  ],
+  "fingerprint": "1c72085720b5",
+  "fit": 38,
+  "performers": [
+   {
+    "known_for": "Keys Jazz Bistro owner and organist",
+    "name": "Simon Rowe",
+    "significance": "local"
+   },
+   {
+    "known_for": "Bay Area guitarist",
+    "name": "Dave Macnab",
+    "significance": "local"
+   }
+  ],
+  "reason": "Keys Jazz Bistro owner Simon Rowe leads his Hammond organ trio, with Dave Macnab on guitar, in the weekly 10:30 pm Saturday late set (2026-12-19, $20 per the captured listing). A solid, intimate house residency of organ-trio blues and bebop, but a recurring weekly slot rather than an adventurous or special date.",
+  "researched_at": "2026-12-01T22:44:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Drummer not named in the truncated listing.",
+   "Recurring weekly residency; any Saturday is equivalent."
+  ]
+ },
  "ev_197ea854c2eb": {
   "evidence": [
    {
@@ -3253,6 +3285,38 @@
    "Recurring weekly event."
   ]
  },
+ "ev_27570a96e2af": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Keeping folks up past 10 pm in SF is no easy feat, but Key's owner Simon Rowe has been showcasing the best of the Bay Area's organ trios in his late night Saturday sets. His 'Transcendent Trio', formed for a \"Jazz on the Patio\" residency during the pandemic will feature the dynamic Dave Macnab-Guitar",
+    "url": "https://keysjazzbistro.com/event/late-set-simon-rowe-organ-trio-78/"
+   }
+  ],
+  "fingerprint": "cd6fd70ccc17",
+  "fit": 38,
+  "performers": [
+   {
+    "known_for": "Keys Jazz Bistro owner and organist",
+    "name": "Simon Rowe",
+    "significance": "local"
+   },
+   {
+    "known_for": "Bay Area guitarist",
+    "name": "Dave Macnab",
+    "significance": "local"
+   }
+  ],
+  "reason": "Keys Jazz Bistro owner Simon Rowe leads his Hammond organ trio, with Dave Macnab on guitar, in the weekly 10:30 pm Saturday late set (2026-12-12, $20 per the captured listing). A solid, intimate house residency of organ-trio blues and bebop, but a recurring weekly slot rather than an adventurous or special date.",
+  "researched_at": "2026-12-01T22:44:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Drummer not named in the truncated listing.",
+   "Recurring weekly residency; any Saturday is equivalent."
+  ]
+ },
  "ev_275eb9d7f620": {
   "evidence": [
    {
@@ -3853,6 +3917,38 @@
   "tier": "possible",
   "uncertainties": [
    "Start time and price unconfirmed."
+  ]
+ },
+ "ev_2d57fc8ea49d": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: details tba",
+    "url": "https://birdbeckett.com/event/saxophone-master-class-with-the-joe-warner-trio/"
+   }
+  ],
+  "fingerprint": "e261ae0adf04",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "Tenor saxophonist; Mingus Big Band (background knowledge)",
+    "name": "Craig Handy",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Bay Area piano trio",
+    "name": "Joe Warner Trio",
+    "significance": "local"
+   }
+  ],
+  "reason": "Saxophonist Craig Handy leads a saxophone masterclass with the Joe Warner Trio at Bird & Beckett on Sun Jan 3. (Background knowledge: Handy is a New York tenor player known for the Mingus Big Band and Roy Haynes groups.) A real chance to hear a major player up close, but the masterclass format may mean more teaching than playing.",
+  "researched_at": "2026-12-01T22:44:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Format unclear: class vs. performance.",
+   "Listing says 'details tba'."
   ]
  },
  "ev_2d842a042936": {
@@ -5977,6 +6073,32 @@
    "Participatory dance format; time and price not listed."
   ]
  },
+ "ev_437a5f87a310": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Sandra Bernhard at Castro Theatre at 2026-12-03T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43213198-sandra-bernhard-at-castro-theatre"
+   }
+  ],
+  "fingerprint": "14a51fa0ef5d",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Comedian, actress, cabaret performer (background knowledge)",
+    "name": "Sandra Bernhard",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Sandra Bernhard, the comedian, actress and cabaret singer, plays the Castro Theatre on Dec 3. A cabaret-comedy evening with music; comedy is a poor fit for Erik, though it could appeal as a celebrity night out.",
+  "researched_at": "2026-12-01T22:44:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Show format not described."
+  ]
+ },
  "ev_43cb5127d7c0": {
   "evidence": [
    {
@@ -6227,6 +6349,34 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "No listing text captured; billing and style unknown.",
    "Identity of the co-billed performers unknown."
+  ]
+ },
+ "ev_46a01c32810e": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Molly Tuttle at The Guild Theatre on Dec 31, 2026",
+    "url": "https://www.jambase.com/show/molly-tuttle-the-guild-theatre-20261231"
+   }
+  ],
+  "fingerprint": "1caafc33e10c",
+  "fit": 78,
+  "performers": [
+   {
+    "known_for": "Two-time Grammy Best Bluegrass Album winner; Golden Highway (background knowledge)",
+    "name": "Molly Tuttle",
+    "significance": "major"
+   }
+  ],
+  "reason": "Molly Tuttle, the Bay Area-raised two-time Grammy-winning bluegrass guitarist and singer, plays the Guild Theatre in Menlo Park on New Year's Eve. A NYE hometown show in a mid-size room is a fine way to see her, but the radar also has her Guild 'Family & Friends' holiday show on Dec 22 (ev_f625e114b316, rated 86), which is the more special date; he needs only one.",
+  "researched_at": "2026-12-01T22:44:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Whether Dec 31 is a separate show from the Dec 22 Guild date or a duplicate listing is unconfirmed.",
+   "NYE pricing and sell-out risk unknown.",
+   "Bio details are background knowledge."
   ]
  },
  "ev_46a325042b09": {
@@ -7684,6 +7834,27 @@
    "Lineup unknown; could be a polished production show rather than top-tier trad players.",
    "Santa Cruz, about 90 minutes from Oakland.",
    "Date, venue and lineup not confirmed against a fetched primary page this run."
+  ]
+ },
+ "ev_5704f72349d4": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). The collector captured no description text.",
+    "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000DsH4PMAV"
+   }
+  ],
+  "fingerprint": "112b0f8496d8",
+  "fit": 35,
+  "performers": [],
+  "reason": "An event titled You're Going to Die at The Lost Church in San Francisco on Dec 10. It may be the long-running SF series mixing music, readings and performance about mortality (inference); no description or performers were captured.",
+  "researched_at": "2026-12-01T22:44:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Identity of the series is inferred.",
+   "No performers named."
   ]
  },
  "ev_575b273a4f4f": {
@@ -9197,49 +9368,39 @@
  "ev_632d4268583b": {
   "evidence": [
    {
-    "finding": "Primary page could not be fetched this run (fetch permission timed out); captured listing: first brought together by Brooklyn's old-time community in 2017; Brown is a banjo player with three albums on Jalopy Records, has performed across the US, Europe and Japan including NPR's Tiny Desk; Coleman is a master old-time fiddler.",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: First brought together by Brooklyn's tight-knit old-time music community in 2017, Nora Brown and Stephanie Coleman share a rich musical partnership. Brown is a banjo player and has released three albums on Brooklyn based Jalopy Records. She has performed across the US, Europe, and Japan including on NPR 's 'Tiny Desk Concert' and TED EDU . Coleman is a master old-time fiddler",
     "url": "https://www.kuumbwajazz.org/calendar/nora-brown-with-stephanie-coleman-2/"
-   },
-   {
-    "finding": "Songkick listing for Nora Brown at Kuumbwa Jazz Center (queue other_url; not opened this run).",
-    "url": "https://www.songkick.com/concerts/43464926-nora-brown-at-kuumbwa-jazz-center"
-   },
-   {
-    "finding": "Search result headline: Nora Brown and Stephanie Coleman, 'musicians brought together by old-time music community', touring as a duo.",
-    "url": "https://www.buckscountyherald.com/stories/nora-brown-stephanie-coleman-brother-brothers-musicians-brought-together-by-old-time-music-community-to-play-sellersville-theate,32540"
-   },
-   {
-    "finding": "Earlier listing, Wed Jan 7, 2026 at Kuumbwa, states 'SOLD OUT!'. Not the 2027 date.",
-    "url": "https://www.kuumbwajazz.org/calendar/nora-brown-with-stephanie-coleman"
-   },
-   {
-    "finding": "Brown focuses on eastern Kentucky and Tennessee banjo and unaccompanied Appalachian ballads; Alice Gerrard produced her first album; Cinnamon Tree (Jalopy, 2019) reached #7 on Billboard Bluegrass.",
-    "url": "https://www.passim.org/artists/nora-brown-stephanie-coleman/"
    }
   ],
-  "fingerprint": "6cce6b5fdc17",
+  "fingerprint": "d75aae43557d",
   "fit": 84,
   "performers": [
    {
-    "known_for": "Old-time banjo player and ballad singer; Jalopy Records; first album produced by Alice Gerrard; NPR Tiny Desk",
+    "known_for": "Old-time banjo player and ballad singer; Jalopy Records; NPR Tiny Desk",
     "name": "Nora Brown",
     "significance": "notable"
    },
    {
-    "known_for": "Master old-time fiddler, Brooklyn old-time scene; Lady of the Lake EP with Brown",
+    "known_for": "Master old-time fiddler from the Brooklyn old-time scene",
     "name": "Stephanie Coleman",
     "significance": "notable"
+   },
+   {
+    "known_for": "Not identified offline; added to the bill",
+    "name": "Hannah Lee Thompson",
+    "significance": "none"
    }
   ],
-  "reason": "Banjo player and ballad singer Nora Brown, one of the most acclaimed young old-time musicians, and Brooklyn master fiddler Stephanie Coleman play Kuumbwa Jazz in Santa Cruz on Mon Jan 11, 2027. Brown's first album was produced by Alice Gerrard and she has three albums on Jalopy Records plus an NPR Tiny Desk. Core Erik, but the same duo plays The Chapel in SF the night before (Jan 10), which is the easier show from Oakland; their last Kuumbwa date sold out.",
-  "researched_at": "2026-11-01T22:50:56+00:00",
-  "researcher": "Claude daily research task",
+  "reason": "Banjo player and ballad singer Nora Brown and Brooklyn master fiddler Stephanie Coleman play Kuumbwa Jazz in Santa Cruz on Mon Jan 11, 2027, now with Hannah Lee Thompson added to the bill. Brown has three albums on Jalopy Records and an NPR Tiny Desk, and is one of the most acclaimed young old-time players. Core Erik, but earlier research found the same duo at The Chapel in SF the night before (Jan 10), the easier trip from Oakland.",
+  "researched_at": "2026-12-01T22:44:04+00:00",
+  "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "strong",
   "uncertainties": [
-   "Santa Cruz is about 75 miles from Oakland; SF date at The Chapel on 2027-01-10 (ev_77216bb9cb0c) per earlier research.",
-   "Ticket status for 2027 unknown; prior Jan 2026 Kuumbwa date sold out (inference: buy early).",
-   "Primary event page not reachable this run; date, venue and lineup taken from the radar's captured listing text."
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Who Hannah Lee Thompson is was not established offline.",
+   "Santa Cruz is about 75 miles from Oakland; the Jan 10 SF Chapel date comes from earlier research (ev_77216bb9cb0c).",
+   "Their January 2026 Kuumbwa date sold out per earlier research; buy early."
   ]
  },
  "ev_63b1c75e548f": {
@@ -11380,6 +11541,37 @@
    "Their Jan 2026 Kuumbwa show sold out (inference: buy early)."
   ]
  },
+ "ev_77b202408001": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Jeremiah Chiu at The Lab at 2026-12-03T20:30:00-0800",
+    "url": "https://www.songkick.com/concerts/43415928-jeremiah-chiu-at-lab"
+   }
+  ],
+  "fingerprint": "14a8907f0835",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "Modular synthesist; International Anthem (background knowledge)",
+    "name": "Jeremiah Chiu",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Ambient modular musician (background knowledge)",
+    "name": "r beny",
+    "significance": "local"
+   }
+  ],
+  "reason": "Jeremiah Chiu plays The Lab in SF on Dec 3 with r beny. (Background knowledge: Chiu is a modular-synth player on Chicago's International Anthem label, the jazz-adjacent home of Jeff Parker and Makaya McCraven; r beny makes ambient modular music.) Adventurous and intimate, but synth-ambient rather than improvised jazz.",
+  "researched_at": "2026-12-01T22:44:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Artist details are background knowledge."
+  ]
+ },
  "ev_77d61cd5629a": {
   "evidence": [
    {
@@ -11622,11 +11814,11 @@
  "ev_7a813edd1f72": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: with genre - swing punk, indie, alternative | ivy room presents | IVY ROOM PRESENTS SATURDAY NOVEMBER 16TH DOUBLE RECORD RELEASE — VAN GOAT BIG SURPRISE — DOORS 7PM / SHOW 8 PM ADVANCE TICKETS AVAILABLE / $20 DOOR — IVY ROOM 860 San Pablo Ave, Albany • 21+ VAN GOAT — Van Goat's latest release \"Nobody Cares\" still sits squarely in their self prescribed genre of 'swing punk,' but is a more mature an (title: VAN GOAT + BIG SURPRISE + SPECIAL GUESTS)",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: with genre - swing punk, indie, alternative | ivy room presents",
     "url": "https://tickets.venuepilot.com/e/van-goat-big-surprise-special-guests-2027-01-16-ivy-room-albany-457fd5"
    }
   ],
-  "fingerprint": "28c77482ed87",
+  "fingerprint": "92cd40a63687",
   "fit": 30,
   "performers": [
    {
@@ -11638,16 +11830,22 @@
     "known_for": "Indie band; not identified",
     "name": "Big Surprise",
     "significance": "none"
+   },
+   {
+    "known_for": "Not identified; name suggests a country-flavored band",
+    "name": "Marty Robbins Ghost",
+    "significance": "none"
    }
   ],
-  "reason": "Van Goat and Big Surprise share a double record release at the Ivy Room in Albany. Van Goat describes itself as 'swing punk' and the bill is indie/alternative; the jazz and country keyword hits are incidental, so this is unlikely to be his kind of night.",
-  "researched_at": "2026-11-13T22:42:50+00:00",
+  "reason": "Van Goat and Big Surprise share a double record release at the Ivy Room in Albany, now with Marty Robbins Ghost added. Van Goat calls itself 'swing punk' and the bill is indie/alternative; the jazz and country keyword hits are incidental.",
+  "researched_at": "2026-12-01T22:44:04+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "low",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
-   "Listing text says 'Saturday November 16th' while the event is dated 16 Jan 2027; the date needs checking."
+   "Listing says 'Saturday November 16th' while the event is dated 16 Jan 2027; date needs checking.",
+   "Marty Robbins Ghost not identified."
   ]
  },
  "ev_7a85576a6024": {
@@ -12515,6 +12713,38 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Listing text says 'SUNDAY NOVEMBER 17TH' while the event date is 2027-01-17; the date may be mis-parsed or stale.",
    "No information on the two support acts; need sound samples or a fuller bio to judge."
+  ]
+ },
+ "ev_80ff8779e936": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Keeping folks up past 10 pm in SF is no easy feat, but Key's owner Simon Rowe has been showcasing the best of the Bay Area's organ trios in his late night Saturday sets. His 'Transcendent Trio', formed for a \"Jazz on the Patio\" residency during the pandemic will feature the dynamic Kai Lyons-Guitar",
+    "url": "https://keysjazzbistro.com/event/late-set-simon-rowe-organ-trio-76/"
+   }
+  ],
+  "fingerprint": "ca6c7b2bb853",
+  "fit": 38,
+  "performers": [
+   {
+    "known_for": "Keys Jazz Bistro owner and organist",
+    "name": "Simon Rowe",
+    "significance": "local"
+   },
+   {
+    "known_for": "Bay Area guitarist",
+    "name": "Kai Lyons",
+    "significance": "local"
+   }
+  ],
+  "reason": "Keys Jazz Bistro owner Simon Rowe leads his Hammond organ trio, with Kai Lyons on guitar, in the weekly 10:30 pm Saturday late set (2026-12-05, $20 per the captured listing). A solid, intimate house residency of organ-trio blues and bebop, but a recurring weekly slot rather than an adventurous or special date.",
+  "researched_at": "2026-12-01T22:44:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Drummer not named in the truncated listing.",
+   "Recurring weekly residency; any Saturday is equivalent."
   ]
  },
  "ev_812e792ae273": {
@@ -13620,6 +13850,32 @@
   "uncertainties": [
    "Caller name spelled Fisher in one source, Fischer in another.",
    "Eventbrite date not confirmed as Jan 15."
+  ]
+ },
+ "ev_8a58ad2905ce": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Since 2013, Iko YaYa has been playing the Louisiana-influenced music that gets folks on their the feet",
+    "url": "https://ranchonicasio.com/event/iko-yaya-5/"
+   }
+  ],
+  "fingerprint": "6a9700b5d0ef",
+  "fit": 28,
+  "performers": [
+   {
+    "known_for": "Bay Area Louisiana-style dance band",
+    "name": "Iko YaYa",
+    "significance": "local"
+   }
+  ],
+  "reason": "Iko YaYa, a Bay Area band playing Louisiana-style 'swamp 'n roll' since 2013, plays a dinner show at Rancho Nicasio. A fun dance band, but a local bar band far from Oakland and not a roots or jazz standout.",
+  "researched_at": "2026-12-01T22:44:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Start time not in the listing."
   ]
  },
  "ev_8ad0b85b2815": {
@@ -16976,6 +17232,32 @@
    "Godwaffle lineup for this date unknown"
   ]
  },
+ "ev_b0a705ffb0f0": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: We'll have a jam session of musicians of all levels playing. We're dedicated to preserving and playing authentic old-time fiddle tunes from many traditions",
+    "url": "https://californiabluegrass.org/event/california-state-old-time-fiddlers-association-jam/2027-03-14/"
+   }
+  ],
+  "fingerprint": "5b1fe7a05ae5",
+  "fit": 10,
+  "performers": [
+   {
+    "known_for": "Old-time fiddlers association jam",
+    "name": "CSOTFA District 5",
+    "significance": "none"
+   }
+  ],
+  "reason": "A monthly all-levels jam of the California State Old Time Fiddlers Association at Orangevale Grange Hall near Sacramento. A participatory jam rather than a performance, and two hours from Oakland.",
+  "researched_at": "2026-12-01T22:44:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Listing text mentions an August date; recurring 2nd-Sunday event."
+  ]
+ },
  "ev_b123eb7d18d7": {
   "evidence": [
    {
@@ -18631,6 +18913,32 @@
    "Genre unknown; heavy-bill guess is from names only."
   ]
  },
+ "ev_c1dcac895b17": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Guitarist Scott Foster performs with an ever evolving cast of collaborators on the 3rd Friday of every month. $20 cover charge; byob",
+    "url": "https://birdbeckett.com/event/scott-foster_2027-01-15/"
+   }
+  ],
+  "fingerprint": "f3d0c808a3c1",
+  "fit": 55,
+  "performers": [
+   {
+    "known_for": "Bay Area jazz guitarist",
+    "name": "Scott Foster",
+    "significance": "local"
+   }
+  ],
+  "reason": "Guitarist Scott Foster's monthly third-Friday combo at Bird & Beckett, with a rotating cast ($20, BYOB). Earlier research found warm straight-ahead jazz from veteran SF players; a good easy night out, not a must-see.",
+  "researched_at": "2026-12-01T22:44:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Collaborators for this date not named."
+  ]
+ },
  "ev_c216320155b5": {
   "evidence": [
    {
@@ -19038,6 +19346,38 @@
   "uncertainties": [
    "Date, time and personnel not confirmed from primary page.",
    "Unknown whether Pete Escovedo appears."
+  ]
+ },
+ "ev_c744cc314935": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Dec. 17: Deep Thicket Band; Scott Gates - The Lost Church, SF",
+    "url": "https://www.bgsignal.com/concerts--festivals.html"
+   }
+  ],
+  "fingerprint": "b0e13e2852b5",
+  "fit": 55,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Deep Thicket Band",
+    "significance": "none"
+   },
+   {
+    "known_for": "Bay Area bluegrass mandolinist (background knowledge)",
+    "name": "Scott Gates",
+    "significance": "local"
+   }
+  ],
+  "reason": "Deep Thicket Band and mandolinist Scott Gates play The Lost Church in SF on Dec 17, as listed by the Bluegrass Signal calendar. (Background knowledge: Gates is a young Bay Area bluegrass mandolinist who has played with AJ Lee & Blue Summit.) Good young bluegrass picking in a tiny room; I could not identify Deep Thicket Band.",
+  "researched_at": "2026-12-01T22:44:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Deep Thicket Band not identified.",
+   "Start time not in the listing."
   ]
  },
  "ev_c7801048f1f0": {
@@ -19595,6 +19935,33 @@
    "Date, venue and lineup not confirmed against a fetched primary page this run."
   ]
  },
+ "ev_cc9d6090d52d": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Willi Carlisle at The Independent at 2026-12-14T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43322954-willi-carlisle-at-independent"
+   }
+  ],
+  "fingerprint": "198c966810d7",
+  "fit": 82,
+  "performers": [
+   {
+    "known_for": "Ozarks folksinger, multi-instrumentalist and poet; Signature Sounds (background knowledge)",
+    "name": "Willi Carlisle",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Willi Carlisle, the Arkansas folksinger, banjo and fiddle player and poet, plays The Independent in San Francisco on Mon Dec 14. (Background knowledge: his Signature Sounds records Peculiar, Missouri and Critterland mix old-time ballads, square-dance tunes and wild countercultural storytelling, very much in the outsider-folk spirit Erik likes.) This is the easy way to catch him: SF the night before his Felton Music Hall date (ev_c47ed8e57f3c).",
+  "researched_at": "2026-12-01T22:44:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Opener not listed.",
+   "Career details are background knowledge."
+  ]
+ },
  "ev_cdc8a7bfe767": {
   "evidence": [
    {
@@ -20133,6 +20500,32 @@
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
+ "ev_d27e6f074d82": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Los Train Wreck's All Star Jam @ El Rio, 3158 Mission St., SF 8pm tip jar",
+    "url": "https://www.hickswithsticks.com/calendar/"
+   }
+  ],
+  "fingerprint": "f9469bc5908e",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Not identified; listed on a country calendar",
+    "name": "Los Train Wreck",
+    "significance": "none"
+   }
+  ],
+  "reason": "Los Train Wreck's All Star Jam, a tip-jar Wednesday night at El Rio in SF, listed on the Hicks with Sticks country calendar. A local jam night; I do not recognize Los Train Wreck.",
+  "researched_at": "2026-12-01T22:44:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Band not identified; jam format."
+  ]
+ },
  "ev_d2deb1edb433": {
   "evidence": [
    {
@@ -20523,9 +20916,14 @@
     "url": "https://kalx.berkeley.edu/event/events-november-30-december6-2026/"
    }
   ],
-  "fingerprint": "68d30ae36850",
+  "fingerprint": "6b6f04cfcc53",
   "fit": 30,
   "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Slappers Only!",
+    "significance": "none"
+   },
    {
     "known_for": "Not identified",
     "name": "Simonoto",
@@ -20537,14 +20935,15 @@
     "significance": "none"
    }
   ],
-  "reason": "Simonoto and Will Believe play Little Hill Lounge in Berkeley on Friday 4 December. Neither act is identified and the listing gives no description.",
-  "researched_at": "2026-11-26T22:43:28+00:00",
+  "reason": "Slappers Only!, Simonoto and Will Believe play Little Hill Lounge in El Cerrito on Friday Dec 4. None of the three acts is one I can identify and the listing gives no genre or description.",
+  "researched_at": "2026-12-01T22:44:04+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "unknown",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
-   "No genre or description in the listing."
+   "No genre or description in the listing.",
+   "Slappers Only! appears in the title only."
   ]
  },
  "ev_d81b326f94a0": {
@@ -20911,6 +21310,38 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Openers not listed."
+  ]
+ },
+ "ev_dacec7df012e": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Keeping folks up past 10 pm in SF is no easy feat, but Key's owner Simon Rowe has been showcasing the best of the Bay Area's organ trios in his late night Saturday sets. His 'Transcendent Trio', formed for a \"Jazz on the Patio\" residency during the pandemic will feature the dynamic Kai Lyons-Guitar",
+    "url": "https://keysjazzbistro.com/event/late-set-simon-rowe-organ-trio-77/"
+   }
+  ],
+  "fingerprint": "92091f4c306b",
+  "fit": 38,
+  "performers": [
+   {
+    "known_for": "Keys Jazz Bistro owner and organist",
+    "name": "Simon Rowe",
+    "significance": "local"
+   },
+   {
+    "known_for": "Bay Area guitarist",
+    "name": "Kai Lyons",
+    "significance": "local"
+   }
+  ],
+  "reason": "Keys Jazz Bistro owner Simon Rowe leads his Hammond organ trio, with Kai Lyons on guitar, in the weekly 10:30 pm Saturday late set (2026-12-26, $20 per the captured listing). A solid, intimate house residency of organ-trio blues and bebop, but a recurring weekly slot rather than an adventurous or special date.",
+  "researched_at": "2026-12-01T22:44:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Drummer not named in the truncated listing.",
+   "Recurring weekly residency; any Saturday is equivalent."
   ]
  },
  "ev_db01029096d1": {
@@ -21427,6 +21858,31 @@
    "Saúl Sierra and the guests not confidently identified (background knowledge)."
   ]
  },
+ "ev_de97c315b829": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Since their beginning in 2001, Rudy Colombini & The Unauthorized Rolling Stones have brought the excitement, energy, and all the hits of a live Rolling Stones show",
+    "url": "https://ranchonicasio.com/event/the-unauthorized-rolling-stone/"
+   }
+  ],
+  "fingerprint": "583ed4269676",
+  "fit": 6,
+  "performers": [
+   {
+    "known_for": "Rolling Stones tribute band",
+    "name": "The Unauthorized Rolling Stones",
+    "significance": "none"
+   }
+  ],
+  "reason": "Rudy Colombini & The Unauthorized Rolling Stones, a Rolling Stones tribute act, at Rancho Nicasio. Tribute show; skip.",
+  "researched_at": "2026-12-01T22:44:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_debe98f53e2a": {
   "evidence": [
    {
@@ -21697,6 +22153,32 @@
    "Headliner not named."
   ]
  },
+ "ev_e1bc65351e70": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Ramones X at The Chapel at 2026-12-20T20:30:00-0800",
+    "url": "https://www.songkick.com/concerts/43433168-ramones-x-at-chapel"
+   }
+  ],
+  "fingerprint": "fbb7a04920a4",
+  "fit": 8,
+  "performers": [
+   {
+    "known_for": "Apparent Ramones tribute (inference)",
+    "name": "Ramones X",
+    "significance": "none"
+   }
+  ],
+  "reason": "Ramones X at The Chapel; by its name a Ramones tribute act (inference). Skip.",
+  "researched_at": "2026-12-01T22:44:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Tribute status inferred from the name."
+  ]
+ },
  "ev_e1d224c17c04": {
   "evidence": [
    {
@@ -21802,6 +22284,34 @@
   "tier": "low",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_e274806571f9": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Broken Compass Bluegrass is leading the way in the contemporary bluegrass revival, combining tradition with innovation in a way that appeals to both longtime fans and new listeners alike. Their live performances are characterized by tight harmonies, truly impressive solos",
+    "url": "https://ranchonicasio.com/event/broken-compass-bluegrass-3/"
+   }
+  ],
+  "fingerprint": "9d47e7ae8a7c",
+  "fit": 55,
+  "performers": [
+   {
+    "known_for": "Young Santa Cruz bluegrass band (background knowledge)",
+    "name": "Broken Compass Bluegrass",
+    "significance": "local"
+   }
+  ],
+  "reason": "Broken Compass Bluegrass, a young Santa Cruz bluegrass band of hot pickers, plays Rancho Nicasio in West Marin on Sun Jan 24. (Background knowledge: they are one of the rising young California bluegrass bands on the festival circuit.) Real bluegrass with strong instrumental chops, but a long drive to Nicasio for a band that will likely play closer again.",
+  "researched_at": "2026-12-01T22:44:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Band identity and reputation are background knowledge.",
+   "Start time not in the listing (stored as midnight).",
+   "Rules 'theater_core: revival, play' hit is a false positive from the bluegrass blurb."
   ]
  },
  "ev_e30b499c5ea4": {
@@ -22062,6 +22572,27 @@
    "Grammy and Woody Guthrie claims from general knowledge, not a fetched page."
   ]
  },
+ "ev_e621fc7fb032": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). The collector captured no description text.",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "7805485e05c6",
+  "fit": 28,
+  "performers": [],
+  "reason": "A Celtic Christmas in Santa Rosa on Dec 3, at 50 Mark West Springs Rd. No performers or description were captured; a seasonal Celtic show far from Oakland.",
+  "researched_at": "2026-12-01T22:44:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Performers unknown.",
+   "Heuristic extraction from the SFFMC calendar; venue name not captured."
+  ]
+ },
  "ev_e6affe8ab12a": {
   "evidence": [
    {
@@ -22080,6 +22611,33 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Only of interest if he plays bluegrass himself, which is not known."
+  ]
+ },
+ "ev_e700aedd2eb9": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Isaiah Sharkey at Yoshi's at 2026-12-02T19:30:00-0800",
+    "url": "https://www.songkick.com/concerts/43303007-isaiah-sharkey-at-yoshis"
+   }
+  ],
+  "fingerprint": "472798174cd4",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "Chicago guitarist; D'Angelo and John Mayer sideman (background knowledge)",
+    "name": "Isaiah Sharkey",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Chicago guitarist and singer Isaiah Sharkey plays Yoshi's Oakland on Wed Dec 2. (Background knowledge: he played in D'Angelo's band and with John Mayer, and leads a soul-jazz guitar group.) Virtuosic and soulful in a close-to-home club, but closer to R&B/smooth jazz than the adventurous improvising Erik seeks.",
+  "researched_at": "2026-12-01T22:44:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Career details are background knowledge.",
+   "His 3 Dec Kuumbwa date was listed as cancelled (ev_bd3369ed65e6); this date should be checked too."
   ]
  },
  "ev_e71e25f84768": {
@@ -22616,6 +23174,38 @@
    "Band lineup not stated."
   ]
  },
+ "ev_ef975d2a3069": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: ZOE FITZGERALD CARTER & BAND THE PAM & JERI SHOW (MEMBERS OF BLAME SALLY)",
+    "url": "https://tickets.venuepilot.com/e/zoe-fitzgerald-carter-band-the-pam-jeri-show-2027-02-21-ivy-room-albany-dc7403"
+   }
+  ],
+  "fingerprint": "425ca830b9ad",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "Bay Area singer-songwriter and author (background knowledge)",
+    "name": "Zoe FitzGerald Carter",
+    "significance": "local"
+   },
+   {
+    "known_for": "Members of Blame Sally, SF folk-pop band",
+    "name": "The Pam & Jeri Show",
+    "significance": "local"
+   }
+  ],
+  "reason": "Bay Area songwriter Zoe FitzGerald Carter and her band share an early Sunday show at the Ivy Room in Albany with The Pam & Jeri Show, a duo of Pam Delgado and Jeri Jones of Blame Sally. Literate local Americana and folk harmony singing close to home, pleasant rather than essential.",
+  "researched_at": "2026-12-01T22:44:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Names of the Blame Sally members are background knowledge.",
+   "Partially seated 6 pm show per listing."
+  ]
+ },
  "ev_ef97d77a3722": {
   "evidence": [
    {
@@ -22932,6 +23522,43 @@
   "tier": "possible",
   "uncertainties": [
    "Mother-daughter relationship and Cressman credits are background knowledge."
+  ]
+ },
+ "ev_f34f6996f792": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Matt Renzi, reeds; Joel Martin, _____; Brian Melvin, drums",
+    "url": "https://birdbeckett.com/event/brian-melvin_2027-02-12/"
+   }
+  ],
+  "fingerprint": "efa57be9f72f",
+  "fit": 58,
+  "performers": [
+   {
+    "known_for": "Drummer; recorded with Jaco Pastorius (background knowledge)",
+    "name": "Brian Melvin",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Reeds",
+    "name": "Matt Renzi",
+    "significance": "local"
+   },
+   {
+    "known_for": "Instrument blank in listing",
+    "name": "Joel Martin",
+    "significance": "none"
+   }
+  ],
+  "reason": "Drummer Brian Melvin leads a trio with reedist Matt Renzi and Joel Martin at Bird & Beckett on Fri Feb 12. (Background knowledge: Melvin recorded with Jaco Pastorius in the 1980s.) A veteran improvising drummer in an intimate bookshop room, worth a look.",
+  "researched_at": "2026-12-01T22:44:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Joel Martin's instrument is blank in the listing.",
+   "Melvin identification is background knowledge."
   ]
  },
  "ev_f39d01fb85e8": {
