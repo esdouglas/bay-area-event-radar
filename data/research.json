@@ -2074,6 +2074,42 @@
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
+ "ev_1863a7efbd01": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (no description; title only) Valley Taylor, Furnace Woods, Midcourse Correction",
+    "url": "https://littlehillelcerrito.com/events/"
+   }
+  ],
+  "fingerprint": "14235abbfd0f",
+  "fit": 35,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Valley Taylor",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Furnace Woods",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Midcourse Correction",
+    "significance": "none"
+   }
+  ],
+  "reason": "Valley Taylor, Furnace Woods and Midcourse Correction play Little Hill Lounge in El Cerrito on Sat Mar 6. A taste-aligned calendar listed it, but I do not recognize the acts and there is no description, so it is unresolved.",
+  "researched_at": "2026-12-02T22:44:13+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Genres unknown; no description captured."
+  ]
+ },
  "ev_18dfb9ff978a": {
   "evidence": [
    {
@@ -2712,6 +2748,32 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Quartet lineup not listed.",
    "The Tony being for The Wiz and 'We Exist!' being her protest-song album are background knowledge."
+  ]
+ },
+ "ev_2094878ac05f": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Labiahead at The Independent at 2026-12-15T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43419672-labiahead-at-independent"
+   }
+  ],
+  "fingerprint": "a93f1ba686d6",
+  "fit": 20,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Labiahead",
+    "significance": "none"
+   }
+  ],
+  "reason": "Labiahead plays the first of two nights at The Independent on Tue Dec 15. I do not recognize this act and the captured listing has no description, so genre and fit are unresolved.",
+  "researched_at": "2026-12-02T22:44:13+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Genre unknown; title only in captured text."
   ]
  },
  "ev_20c8da43ec33": {
@@ -3952,29 +4014,35 @@
   ]
  },
  "ev_2d842a042936": {
-  "event_verified_at": "2026-10-25T23:32:46.396304+00:00",
   "evidence": [
    {
-    "finding": "Presenter lists Showman & Coole on Friday February 12 in its next-year season following January 30; describes the duo's Lonesome Ace/Foggy Hogtown history and old-time/folk repertoire.",
-    "url": "https://otteropry.org/"
-   },
-   {
-    "finding": "Calendar explicitly places Lonesome Ace duo February 12 under the 2027 heading, Otter Opry, Monterey.",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Feb. 12 (3 pm): Lonesome Ace Stringband duo (John Showman & Chris Coole) - Otter Opry, Monterey",
     "url": "https://www.bgsignal.com/concerts--festivals.html"
    }
   ],
-  "fingerprint": "2015add1bfe2",
-  "fit": 92,
-  "imported_from": "main:data/research.json",
-  "lead_days_at_research": 110,
-  "primary_event_url": "https://otteropry.org/",
-  "reason": "Showman & Coole pair fiddle and clawhammer banjo across old-time, bluegrass and folk, including Dock Boggs and John Hartford repertoire. A particularly close musical fit, with time to plan the Monterey trip.",
-  "researched_at": "2026-10-25T23:32:46.396304+00:00",
-  "researcher": "ChatGPT interactive bootstrap",
+  "fingerprint": "314f6fe991e1",
+  "fit": 90,
+  "performers": [
+   {
+    "known_for": "Fiddler; Lonesome Ace Stringband, New Country Rehab (background knowledge)",
+    "name": "John Showman",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Clawhammer banjo and singer; Lonesome Ace Stringband (background knowledge)",
+    "name": "Chris Coole",
+    "significance": "notable"
+   }
+  ],
+  "reason": "John Showman and Chris Coole, the fiddle and clawhammer-banjo duo of Toronto's Lonesome Ace Stringband, play the Otter Opry in Monterey on Fri Feb 12 at 3pm. (Background knowledge: both came up in the Foggy Hogtown Boys, and their old-time and early-country repertoire draws on Dock Boggs and the Carter Family; Showman also fiddles with New Country Rehab.) Master-level old-time in a small listening room, listed by five sources including the old-time SF calendar; worth the Monterey trip.",
+  "researched_at": "2026-12-02T22:44:13+00:00",
+  "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "exceptional",
   "uncertainties": [
-   "Presenter currently says 3pm but also offers a pre-show dinner; confirm time before travel. Ticket checkout not inspected."
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Afternoon start on a Friday per listing; check it fits his schedule.",
+   "Whether the full trio or only the duo appears; listing says duo."
   ]
  },
  "ev_2d96d87856a4": {
@@ -4111,6 +4179,32 @@
   "tier": "possible",
   "uncertainties": [
    "Date is past (Oct 29)."
+  ]
+ },
+ "ev_2f444754d26b": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The 85s at Sweetwater Music Hall on Dec 11, 2026",
+    "url": "https://sweetwatermusichall.org/event/4th-annual-hometown-holiday-bash-with-the-85s/sweetwater-music-hall/mill-valley-california/"
+   }
+  ],
+  "fingerprint": "90069e781b45",
+  "fit": 20,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "The 85s",
+    "significance": "none"
+   }
+  ],
+  "reason": "The 85s host their fourth annual hometown holiday bash at Sweetwater Music Hall in Mill Valley on Fri Dec 11. I do not recognize the band and the listing says nothing about style; a hometown holiday party band is more likely a covers act than a fit.",
+  "researched_at": "2026-12-02T22:44:13+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Genre unknown; possibly a party or cover band."
   ]
  },
  "ev_2f4e443442f0": {
@@ -4541,6 +4635,26 @@
    "Style of the trio not described."
   ]
  },
+ "ev_32faf72319c5": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: December 5th MAPP: We Are Roots in Motion THIS IS A FREE EVENT Saturday, December 5, 2026 | 7:00 p.m. to 10:00 p.m. WE ARE ROOTS IN MOTION: Celebrating Our Migrant Roots Through Art This Saturday, join us for our final Mission Arts & Performance Project (MAPP) of 2026, an evening celebrating the beauty of our migrant roots, the strength of togetherness, and the transformative power of collective c",
+    "url": "https://redpoppyarthouse.org/event/december-5th-mapp/"
+   }
+  ],
+  "fingerprint": "a55d46d928ac",
+  "fit": 22,
+  "performers": [],
+  "reason": "A free multi-arts community evening at Red Poppy Art House on Sat Dec 5, the final Mission Arts & Performance Project of 2026, themed on migrant roots. The 'roots' match is metaphorical; no performers are named, so there is nothing tying it to his music.",
+  "researched_at": "2026-12-02T22:44:13+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No performers named in the captured listing."
+  ]
+ },
  "ev_330428f6ab7b": {
   "evidence": [
    {
@@ -4569,6 +4683,52 @@
   "tier": "low",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_344790ebe54a": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Bottom of the Hill: Spencer Noble, Nina Durango, Arcade 9, MC Stefan Aronsen and / BlckSpkz",
+    "url": "http://www.bottomofthehill.com/20261206.html"
+   }
+  ],
+  "fingerprint": "eaa02455e2c4",
+  "fit": 25,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Spencer Noble",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Nina Durango",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Arcade 9",
+    "significance": "none"
+   },
+   {
+    "known_for": "Billed as MC; not identified",
+    "name": "Stefan Aronsen",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "BlckSpkz",
+    "significance": "none"
+   }
+  ],
+  "reason": "A five-act bill at Bottom of the Hill on Sun Dec 6: Spencer Noble, Nina Durango, Arcade 9, MC Stefan Aronsen and BlckSpkz. I do not recognize any of these names, and the rules flagged a pop-punk tag, so the 'MC' match is unlikely to mean classic hip-hop.",
+  "researched_at": "2026-12-02T22:44:13+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Genres of each act unknown; listing text is names only."
   ]
  },
  "ev_348dac3c4cc4": {
@@ -4936,6 +5096,31 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Venue town not stated in the listing."
+  ]
+ },
+ "ev_36cddb0263d0": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: It's the perfect way to wrap up your weekend with the finest bluegrass music around. Join Terry Brewer for \"Hooked On Bluegrass\" every Sunday night broadcasted live from California on thebluegrassjamboree.com",
+    "url": "https://californiabluegrass.org/event/hooked-on-bluegrass-with-terry-brewer/2027-01-10/"
+   }
+  ],
+  "fingerprint": "11e22f7562e1",
+  "fit": 5,
+  "performers": [
+   {
+    "known_for": "Bluegrass radio host (listing)",
+    "name": "Terry Brewer",
+    "significance": "local"
+   }
+  ],
+  "reason": "Hooked On Bluegrass with Terry Brewer is a Sunday-night online radio broadcast, not a live show he can attend.",
+  "researched_at": "2026-12-02T22:44:13+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_36d78eefa434": {
@@ -5575,6 +5760,38 @@
   "tier": "low",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_3dbe0a762b3a": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Water Tower is a Los Angeles-based bluegrass, old-time, and punk rock band founded by multi-instrumentalist & vocalist Kenny Feinstein . Pioneers in founding their own genre known as \"Punk Rock Bluegrass\", they are the first bluegrass band to play the Vans Warped Tour. While their lineup has evolved over time, Water Tower has maintained an ongoing reputation as a force to be reckoned with, with a",
+    "url": "https://www.kuumbwajazz.org/calendar/water-tower-3/"
+   }
+  ],
+  "fingerprint": "5d77bd5d5629",
+  "fit": 58,
+  "performers": [
+   {
+    "known_for": "LA punk-rock bluegrass band (listing)",
+    "name": "Water Tower",
+    "significance": "local"
+   },
+   {
+    "known_for": "Founder, multi-instrumentalist and vocalist (listing)",
+    "name": "Kenny Feinstein",
+    "significance": "local"
+   }
+  ],
+  "reason": "Water Tower, Kenny Feinstein's Los Angeles punk-bluegrass band, plays Kuumbwa Jazz in Santa Cruz on Fri Feb 12. The listing bills them as bluegrass, old-time and punk rock, the first bluegrass band on the Vans Warped Tour. (Background knowledge: the band grew out of the Water Tower Bucket Boys, a rowdy string band of the late 2000s.) High-energy roots in a lovely seated room, but a 90-minute drive and more punk spirit than deep tradition.",
+  "researched_at": "2026-12-02T22:44:13+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Rules 'theater_core: play' match is spurious; this is a concert.",
+   "Current lineup beyond Feinstein not stated."
   ]
  },
  "ev_3e0803eba261": {
@@ -8589,6 +8806,32 @@
    "Band and repertoire unknown."
   ]
  },
+ "ev_5ca03923f72d": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Mother Hips at Great American Music Hall at 2026-12-20T13:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43407935-mother-hips-at-great-american-music-hall"
+   }
+  ],
+  "fingerprint": "9bf768cfbb2e",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "California rock/Americana band, Tim Bluhm and Greg Loiacono (background knowledge)",
+    "name": "The Mother Hips",
+    "significance": "notable"
+   }
+  ],
+  "reason": "The Mother Hips play their annual holiday acoustic matinee at the Great American Music Hall on Sun Dec 20 at 1pm. (Background knowledge: Tim Bluhm and Greg Loiacono's long-running California band mixes country-rock, Americana and harmonies, with a loyal Bay Area following.) A relaxed daytime acoustic show in a beautiful room; Americana-adjacent rather than old-time or deep roots.",
+  "researched_at": "2026-12-02T22:44:13+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Listing text is a single line; set length and guests unknown."
+  ]
+ },
  "ev_5d01694156f2": {
   "evidence": [
    {
@@ -8700,6 +8943,43 @@
    "T Patrick Farmer and Willie G could not be identified.",
    "Wikipedia gives two different birthplaces (New Orleans and Baton Rouge).",
    "Fillmore Slim's documented past as a pimp may matter to some listeners."
+  ]
+ },
+ "ev_5dd074decdd7": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (no description; title only) BFF.FM presents: System Exclusive (Record Release), Squiggle and Julian Never",
+    "url": "https://dice.fm/event/6ad68834d7bd9b0001bf21d8"
+   }
+  ],
+  "fingerprint": "5f102bf4eb1e",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Headliner, record release; not identified",
+    "name": "System Exclusive",
+    "significance": "none"
+   },
+   {
+    "known_for": "Support; not identified",
+    "name": "Squiggle",
+    "significance": "none"
+   },
+   {
+    "known_for": "Support; not identified",
+    "name": "Julian Never",
+    "significance": "none"
+   }
+  ],
+  "reason": "A BFF.FM-presented bill at Kilowatt on Wed Dec 9: a record release by System Exclusive with Squiggle and Julian Never. BFF.FM is (background knowledge) San Francisco community radio, but I do not recognize these acts and the listing has no description, so the genre is unresolved.",
+  "researched_at": "2026-12-02T22:44:13+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Genre unknown; likely indie or electronic given the presenter, which would make it a poor fit.",
+   "Rules 'legacy: exclusive' match is spurious."
   ]
  },
  "ev_5dd3704d3736": {
@@ -13268,6 +13548,31 @@
    "Listing price $40 per captured page data."
   ]
  },
+ "ev_875814777f4f": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: An almost-monthly series of talks by Walker Brents III (9 or 10 talks a year for more than two decades) on various topics in poetry, mythology, folklore, philosophy, etc. Although primarily a live stream viewable on our YouTube channel and Facebook page, it's also fine if you slip into the darkened shop to listen in person.",
+    "url": "https://birdbeckett.com/event/walker-talks_2027-01-21/"
+   }
+  ],
+  "fingerprint": "0b90364c8d3d",
+  "fit": 8,
+  "performers": [
+   {
+    "known_for": "Lecturer (listing)",
+    "name": "Walker Brents III",
+    "significance": "local"
+   }
+  ],
+  "reason": "Walker Brents III's almost-monthly talk on poetry, mythology and folklore at Bird & Beckett on Thu Jan 21, mainly a livestream. A lecture, not a performance.",
+  "researched_at": "2026-12-02T22:44:13+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_8776af6dd60c": {
   "evidence": [
    {
@@ -14943,6 +15248,25 @@
    "No performers named."
   ]
  },
+ "ev_9a3b8b843ef9": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: At the Sonoma Community Center 6:30 – 8:30pm on the 2nd and 4th Monday of each month. 276 E. Napa St. room 210, Sonoma All bluegrass instruments and levels are welcome to come and pick! (Formerly called the Reel Roadhouse jam.)",
+    "url": "https://californiabluegrass.org/event/sonoma-town-bluegrass-jam-formerly-the-reel-roadhouse-jamnew-time-and-place/2026-12-28/"
+   }
+  ],
+  "fingerprint": "6eba1c2b67e9",
+  "fit": 15,
+  "performers": [],
+  "reason": "The Sonoma Town Bluegrass Jam at the Sonoma Community Center on Mon Dec 28, an all-levels picking jam. Participatory and far from Oakland.",
+  "researched_at": "2026-12-02T22:44:13+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_9a5606646030": {
   "evidence": [
    {
@@ -15113,6 +15437,25 @@
   "performers": [],
   "reason": "The Garage Jam, an open bluegrass circle in Petaluma on the first and third Mondays. A participatory pickers' jam, not a show.",
   "researched_at": "2026-11-16T22:43:00+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_9afa42a6bdff": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (no description; title only) Private Event",
+    "url": "https://thechapelsf.com/private-events/"
+   }
+  ],
+  "fingerprint": "7631d486cea9",
+  "fit": 0,
+  "performers": [],
+  "reason": "A private event at The Chapel on Tue Dec 15, not open to the public.",
+  "researched_at": "2026-12-02T22:44:13+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "low",
@@ -16946,6 +17289,37 @@
    "No description captured; band identity unclear."
   ]
  },
+ "ev_ad90ab91351b": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Ivan Camblor (Pellejo Seco), tres; Carlos Caro, congas; Juan Ceballos, flute; Yadier Noa, bass; Sandor Moss, timbal Cuban & traditional salsa, Musica Tipica, and folkloric music $25 cover charge; byob Students $10 For a reservation, call the bookshop at 415-586-3733",
+    "url": "https://birdbeckett.com/event/sandor-y-su-mecanica_2027-01-16/"
+   }
+  ],
+  "fingerprint": "46367843171a",
+  "fit": 46,
+  "performers": [
+   {
+    "known_for": "Timbales, leader (listing)",
+    "name": "Sandor Moss",
+    "significance": "local"
+   },
+   {
+    "known_for": "Tres; Pellejo Seco (listing)",
+    "name": "Ivan Camblor",
+    "significance": "local"
+   }
+  ],
+  "reason": "Sandor y su Mecanica plays Cuban traditional salsa, musica tipica and folkloric music at Bird & Beckett on Sat Jan 16 ($25, BYOB), with Ivan Camblor (Pellejo Seco) on tres. A traditional music played by a tight five-piece in a tiny bookshop room; outside his core roots and jazz but in the spirit of unusual traditional nights.",
+  "researched_at": "2026-12-02T22:44:13+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "How deep into son and folkloric repertoire the set goes."
+  ]
+ },
  "ev_adb9bc68837b": {
   "evidence": [
    {
@@ -17556,6 +17930,56 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "No genre or bio text captured.",
    "Tonight's show; likely past by the time Erik reads this."
+  ]
+ },
+ "ev_b3707fdda0b4": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The long-running East Bay Bluegrassers Jam continues on Wednesday evenings in El Cerrito . All ages and skill levels are welcome. The jam is held every Wednesday, 6-8pm, on the second floor of Rockin' Robbie's Music Store (formerly The Music Works) at 11231 San Pablo Ave, El Cerrito, CA. (Three blocks from the El Cerrito Del Norte BART Station.) Entrance is to the right of the store and up one fli",
+    "url": "https://californiabluegrass.org/event/wednesday-east-bay-bluegrassers-jam/2027-01-20/"
+   }
+  ],
+  "fingerprint": "89fcdfde3854",
+  "fit": 20,
+  "performers": [],
+  "reason": "The weekly East Bay Bluegrassers jam upstairs at Rockin' Robbie's in El Cerrito, Wed Jan 20, 6 to 8pm. An all-levels participatory jam, useful only if he wants to play.",
+  "researched_at": "2026-12-02T22:44:13+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_b39a32ff1459": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Larry Campbell and Teresa Williams at Sweetwater Music Hall on Dec 13, 2026",
+    "url": "https://sweetwatermusichall.org/event/larry-campbell-teresa-williams/sweetwater-music-hall/mill-valley-california/"
+   }
+  ],
+  "fingerprint": "6b8ed4771caf",
+  "fit": 78,
+  "performers": [
+   {
+    "known_for": "Multi-instrumentalist, Bob Dylan band, Levon Helm's Midnight Ramble (background knowledge)",
+    "name": "Larry Campbell",
+    "significance": "major"
+   },
+   {
+    "known_for": "Singer, Midnight Ramble, duo partner (background knowledge)",
+    "name": "Teresa Williams",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Larry Campbell and Teresa Williams play Sweetwater Music Hall in Mill Valley on Sun Dec 13. (Background knowledge: Campbell is the multi-instrumentalist who played fiddle, mandolin and steel in Bob Dylan's band and produced Levon Helm's Midnight Rambles, and Williams is a Tennessee-raised singer; their duo records mix old-time country, gospel and blues.) Deep roots and Woodstock lineage in an intimate room.",
+  "researched_at": "2026-12-02T22:44:13+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Band or duo format not stated."
   ]
  },
  "ev_b3a7dad114f7": {
@@ -19380,6 +19804,36 @@
    "Start time not in the listing."
   ]
  },
+ "ev_c74c10588850": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Come join Robin Fischer and Rowan McCallister and their talented friends every fourth Saturday at the friendliest pub in Oakland! Old Time tunes, drinks, and food – kid friendly too.",
+    "url": "https://californiabluegrass.org/event/bearcat-stringband-and-friends-at-catos-alehouse/2027-03-27/"
+   }
+  ],
+  "fingerprint": "f531e9d80018",
+  "fit": 55,
+  "performers": [
+   {
+    "known_for": "Bearcat Stringband (listing)",
+    "name": "Robin Fischer",
+    "significance": "local"
+   },
+   {
+    "known_for": "Bearcat Stringband (listing)",
+    "name": "Rowan McCallister",
+    "significance": "local"
+   }
+  ],
+  "reason": "Bearcat Stringband and friends hold their fourth-Saturday old-time session at Cato's Alehouse in Oakland on Sat Mar 27. Robin Fischer and Rowan McCallister lead old-time tunes in a friendly pub close to home; a relaxed session rather than a concert.",
+  "researched_at": "2026-12-02T22:44:13+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_c7801048f1f0": {
   "evidence": [
    {
@@ -19507,6 +19961,32 @@
    "This listing does not itself say Farewell Tour; that comes from a separate Kuumbwa listing in the repo.",
    "Set time unknown (listed as midnight).",
    "SFJAZZ Center is a large hall, not an intimate room."
+  ]
+ },
+ "ev_c82eea1bc156": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Labiahead at The Independent at 2026-12-16T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43432380-labiahead-at-independent"
+   }
+  ],
+  "fingerprint": "d5d9ecc56c9e",
+  "fit": 20,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Labiahead",
+    "significance": "none"
+   }
+  ],
+  "reason": "Labiahead's second night at The Independent on Wed Dec 16. I do not recognize this act and the captured listing has no description, so genre and fit are unresolved.",
+  "researched_at": "2026-12-02T22:44:13+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Genre unknown; title only in captured text."
   ]
  },
  "ev_c8406dab41fe": {
@@ -19701,6 +20181,26 @@
    "Program content (whether this is a new commissioned work, band size, whether Akinmusire plays live) is not in the listing; inferred from the names only.",
    "Zellerbach Hall is a roughly 2,000-seat hall, so not an intimate setting.",
    "Two dates listed (Dec 4 and Dec 5); either night likely the same program."
+  ]
+ },
+ "ev_c9552778ed8e": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (no description; title only) Unreal MAGIC: A Night Of Mind Bending Illusions – San Francisco",
+    "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000DsIi1MAF"
+   }
+  ],
+  "fingerprint": "c7f9f200a580",
+  "fit": 8,
+  "performers": [],
+  "reason": "Unreal MAGIC is a magic and illusion show at The Lost Church in San Francisco on Fri Dec 11. Not music or theater in his sense; skip.",
+  "researched_at": "2026-12-02T22:44:13+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No description captured; title only."
   ]
  },
  "ev_c985af4b74ea": {
@@ -20251,8 +20751,8 @@
     "url": "https://birdbeckett.com/event/duncan-james_2026-12-26/"
    }
   ],
-  "fingerprint": "32fcaddacfef",
-  "fit": 40,
+  "fingerprint": "a599b87c5355",
+  "fit": 38,
   "performers": [
    {
     "known_for": "Bay Area jazz pianist",
@@ -20270,14 +20770,13 @@
     "significance": "local"
    }
   ],
-  "reason": "A Duncan James memorial quartet set at Bird & Beckett in Glen Park on Sat Dec 26, with Larry Chinn on piano, Carla Kaufman on bass and Bob Blankenship on drums ($20, BYOB). A warm local straight-ahead tribute in a lovely small room, but not the adventurous improvising he looks for.",
-  "researched_at": "2026-11-24T22:43:45+00:00",
+  "reason": "A Duncan James memorial trio at Bird & Beckett on Sat Dec 26 with Larry Chinn on piano, Carla Kaufman on bass and Bob Blankenship on drums ($20, BYOB). A warm local straight-ahead tribute in a lovely small room, but not the adventurous improvising he looks for.",
+  "researched_at": "2026-12-02T22:44:13+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "low",
   "uncertainties": [
-   "Date, venue and lineup not checked against a live page (offline run).",
-   "Who Duncan James was, and the fourth quartet member, not stated in the listing."
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_cfadd1749599": {
@@ -21553,6 +22052,43 @@
    "Sacramento; moves to a private home in Dec and Jan."
   ]
  },
+ "ev_dc7e064c6abe": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Bayou Boogie West -Bay Area Cajun & Zydeco Festival | Steve Riley, Horace Trahan, the Aux Cajunals and more | Ashkenaz | https://www.ericandsuzy.com/calendar.html",
+    "url": "https://sites.google.com/site/davbrown2/oldtimesf"
+   }
+  ],
+  "fingerprint": "da85bfeb4878",
+  "fit": 72,
+  "performers": [
+   {
+    "known_for": "Cajun accordionist and fiddler, Mamou Playboys (background knowledge)",
+    "name": "Steve Riley",
+    "significance": "major"
+   },
+   {
+    "known_for": "Louisiana Cajun/zydeco accordionist (background knowledge)",
+    "name": "Horace Trahan",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Bay Area Cajun band (background knowledge)",
+    "name": "Aux Cajunals",
+    "significance": "local"
+   }
+  ],
+  "reason": "Bayou Boogie West, a Cajun and zydeco festival at Ashkenaz in Berkeley around Fri Jan 15, with Steve Riley, Horace Trahan, the Aux Cajunals and more. (Background knowledge: Steve Riley leads the Mamou Playboys, one of the defining Cajun bands since the late 1980s, and Horace Trahan is a Louisiana accordionist straddling Cajun and zydeco.) A Louisiana fiddle-and-accordion tradition with real masters in a dance hall a few minutes from home.",
+  "researched_at": "2026-12-02T22:44:13+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Exact festival dates and which day each act plays not confirmed; captured listing came via a secondary calendar.",
+   "Dance-heavy event; more party than listening room."
+  ]
+ },
  "ev_dcfb36d82ddf": {
   "evidence": [
    {
@@ -21858,6 +22394,33 @@
    "Saúl Sierra and the guests not confidently identified (background knowledge)."
   ]
  },
+ "ev_de8dbb8f40b3": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Pianist and composer Isaiah J. Thompson is originally from West Orange, New Jersey. He began studying with pianist Alla Epelbaum at The Calderone School of Music and Bob Mikula from an early age, and soon after enrolled in Jazz House Kids and NJPAC Jazz For Teens. Thompson later was admitted to The Juilliard School where he graduated with both his Bachelor's and Master's of Music degrees, and went",
+    "url": "https://www.kuumbwajazz.org/calendar/isaiah-j-thompson-a-guaraldi-holiday/"
+   }
+  ],
+  "fingerprint": "400b9a5c20e2",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "Juilliard-trained jazz pianist and composer (listing)",
+    "name": "Isaiah J. Thompson",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Pianist Isaiah J. Thompson plays a Vince Guaraldi holiday program at Kuumbwa Jazz in Santa Cruz on Tue Dec 8. The listing notes Juilliard training; (background knowledge) he is a rising mainstream player who has worked with Christian McBride's circle. A strong player, but a themed Charlie Brown Christmas set in Santa Cruz is more seasonal than adventurous.",
+  "researched_at": "2026-12-02T22:44:13+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Trio lineup not named.",
+   "Rules 'kids' penalty likely from Jazz House Kids bio text, not the audience."
+  ]
+ },
  "ev_de97c315b829": {
   "evidence": [
    {
@@ -22105,6 +22668,32 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Venue in Santa Cruz, outside the core Bay Area.",
    "Quintet members not named in the captured text."
+  ]
+ },
+ "ev_e07b78e2cb3a": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Internationally known award-winning recording artist & multi-instrumentalist",
+    "url": "https://yoshis.com/events/buy-tickets/demola-the-violinist-6/detail"
+   }
+  ],
+  "fingerprint": "ba2d04eb6701",
+  "fit": 28,
+  "performers": [
+   {
+    "known_for": "Violinist and multi-instrumentalist (listing)",
+    "name": "Demola the Violinist",
+    "significance": "none"
+   }
+  ],
+  "reason": "Demola the Violinist plays Yoshi's Oakland on Fri Dec 4, billed as an internationally known, award-winning recording artist and multi-instrumentalist. I cannot place the style from memory, and a Yoshi's dinner-club violin act is more often pop or smooth crossover than fiddle tradition or improvised jazz.",
+  "researched_at": "2026-12-02T22:44:13+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Style of music not stated in the listing."
   ]
  },
  "ev_e0d190ff8b5e": {
@@ -22877,6 +23466,38 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Which SFJAZZ room (Joe Henderson Lab vs Miner) is not stated.",
    "Showtimes and ticket price unknown."
+  ]
+ },
+ "ev_eacbda2aafae": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: with Hosted by Jasper Manning | Doors: 7PM Jam 7-8PM Showcase Performance 8-9PM Jam 9-11PM The Berkeley Bluegrass Barn Jam returns yet again to the Ashkenaz stage hosted by Jasper Manning who is an acclaimed local bluegrass musician. This week will feature band Blue Blossom. Blue Blossom is characterized by their exceptional musicianship and deep roots in the California acoustic music scene, the g",
+    "url": "https://tickets.venuepilot.com/e/the-berkeley-bluegrass-barn-jam-2026-12-22-ashkenaz-music-dance-community-center-berkeley-118294"
+   }
+  ],
+  "fingerprint": "a963112a898c",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "Jam host; local bluegrass musician (listing)",
+    "name": "Jasper Manning",
+    "significance": "local"
+   },
+   {
+    "known_for": "Showcase band; not identified beyond listing",
+    "name": "Blue Blossom",
+    "significance": "none"
+   }
+  ],
+  "reason": "The Berkeley Bluegrass Barn Jam at Ashkenaz on Tue Dec 22, hosted by Jasper Manning, with a Blue Blossom showcase set from 8 to 9pm between open jams. A community bluegrass night close to home, good if he wants to bring an instrument and pick, rather than a headline concert.",
+  "researched_at": "2026-12-02T22:44:13+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "I do not know Blue Blossom beyond the listing's praise.",
+   "Price not in captured text."
   ]
  },
  "ev_eb0de3a7d07b": {
@@ -24705,6 +25326,32 @@
   "uncertainties": [
    "Bird & Beckett page not fetched; date, 7:30 pm time and price unconfirmed against primary source.",
    "No independent bio found for Chris Trinidad or for Naima Shalhoub in this pass."
+  ]
+ },
+ "ev_febd5a942792": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Circle Jerks at Castro Theatre at 2026-12-06T19:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43426160-circle-jerks-at-castro-theatre"
+   }
+  ],
+  "fingerprint": "e48375ba7a1e",
+  "fit": 32,
+  "performers": [
+   {
+    "known_for": "LA hardcore punk band (background knowledge)",
+    "name": "Circle Jerks",
+    "significance": "major"
+   }
+  ],
+  "reason": "The Circle Jerks play the Castro Theatre on Sun Dec 6, paired with Repo Man (background knowledge: the 1984 cult film whose soundtrack features the band). A fun countercultural night, but hardcore punk is outside his taste.",
+  "researched_at": "2026-12-02T22:44:13+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Whether this is a screening plus set; format inferred from title."
   ]
  },
  "ev_ff519a10b99d": {
