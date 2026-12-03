@@ -480,6 +480,26 @@
    "Ji Youn Lee's background not researched"
   ]
  },
+ "ev_056fabf1ffba": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"Little Hill Lounge: Tuesday Bluesday\"",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "8252c46cde7e",
+  "fit": 30,
+  "performers": [],
+  "reason": "'Tuesday Bluesday' at Little Hill Lounge in El Cerrito on 8 Dec appears to be a recurring blues night. No performers are named, so there is no way to tell whether it is a jam or a featured act.",
+  "researched_at": "2026-12-03T22:43:39+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No performers named; needs the venue calendar."
+  ]
+ },
  "ev_0578d30345e1": {
   "evidence": [
    {
@@ -1259,11 +1279,11 @@
  "ev_118fc40028d4": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: Horse Feathers at Sweetwater Music Hall at 2026-12-07",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"Horse Feathers at Sweetwater Music Hall at 2026-12-07\"",
     "url": "https://sweetwatermusichall.org/event/horse-feathers-with-the-hackles/sweetwater-music-hall/mill-valley-california/"
    }
   ],
-  "fingerprint": "4c5b9097e2b8",
+  "fingerprint": "ff1279679d62",
   "fit": 50,
   "performers": [
    {
@@ -1277,13 +1297,14 @@
     "significance": "local"
    }
   ],
-  "reason": "Horse Feathers is Justin Ringle's Portland chamber-folk project with fiddle and cello textures, long on Kill Rock Stars (background knowledge), with The Hackles opening. Gentle, well-crafted indie folk in an intimate room; tangential to his old-time and outsider-folk core.",
-  "researched_at": "2026-11-25T22:43:24+00:00",
+  "reason": "Horse Feathers is Justin Ringle's Portland chamber-folk project with fiddle and cello textures, long on Kill Rock Stars (background knowledge), at Sweetwater in Mill Valley on 7 Dec with The Hackles. Gentle, well-crafted indie folk in an intimate room; tangential to his old-time and outsider-folk core.",
+  "researched_at": "2026-12-03T22:43:39+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "possible",
   "uncertainties": [
-   "Date, venue and lineup not checked against a live page (offline run)."
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Mill Valley is a long Monday-night trip from Oakland."
   ]
  },
  "ev_1206a6de9280": {
@@ -1587,6 +1608,33 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Band lineup not listed.",
    "Whether he also plays other nights is unknown."
+  ]
+ },
+ "ev_151756aebd43": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"SF Jazz Center: Adam Shulman Trio plays 'A Charlie Brown Christmas'\"",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "ed336b9cf013",
+  "fit": 35,
+  "performers": [
+   {
+    "known_for": "SF jazz pianist (background knowledge)",
+    "name": "Adam Shulman",
+    "significance": "local"
+   }
+  ],
+  "reason": "SF pianist Adam Shulman's trio plays Vince Guaraldi's 'A Charlie Brown Christmas' at SFJAZZ on 12 Dec (identification is background knowledge). Capable local players, but a seasonal tribute to a famous album, likely aimed at families.",
+  "researched_at": "2026-12-03T22:43:39+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Probably in the smaller Joe Henderson Lab or a family matinee; not stated.",
+   "Start time and price not given."
   ]
  },
  "ev_157ef0c35df6": {
@@ -2017,11 +2065,11 @@
  "ev_18472f9ce872": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: Wishy | Wishy and The Umbrellas at The Independent at 2026-12-08T20:00:00-0800",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"Wishy and The Umbrellas at The Independent at 2026-12-08T20:00:00-0800\"",
     "url": "https://www.songkick.com/concerts/43373320-wishy-at-independent"
    }
   ],
-  "fingerprint": "359505fa1cfb",
+  "fingerprint": "71015372cb78",
   "fit": 20,
   "performers": [
    {
@@ -2035,8 +2083,8 @@
     "significance": "local"
    }
   ],
-  "reason": "Wishy with The Umbrellas at The Independent. (Background knowledge: indie pop and jangle bands.) Pleasant indie rock, outside Erik's taste areas.",
-  "researched_at": "2026-11-29T22:43:24+00:00",
+  "reason": "Wishy with The Umbrellas at The Independent on 8 Dec (background knowledge: indie pop and SF jangle-pop bands). Pleasant indie rock, outside Erik's taste areas.",
+  "researched_at": "2026-12-03T22:43:39+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "low",
@@ -3350,12 +3398,12 @@
  "ev_27570a96e2af": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: Keeping folks up past 10 pm in SF is no easy feat, but Key's owner Simon Rowe has been showcasing the best of the Bay Area's organ trios in his late night Saturday sets. His 'Transcendent Trio', formed for a \"Jazz on the Patio\" residency during the pandemic will feature the dynamic Dave Macnab-Guitar",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"Keeping folks up past 10 pm in SF is no easy feat, but Key's owner Simon Rowe has been showcasing the best of the Bay Area's organ trios in his late night Saturday sets. His 'Transcendent Trio', formed for a \"Jazz on the Patio\" residency during the pandemic will feature the dynamic Dave Macnab-Guitar, the[...]\"",
     "url": "https://keysjazzbistro.com/event/late-set-simon-rowe-organ-trio-78/"
    }
   ],
-  "fingerprint": "cd6fd70ccc17",
-  "fit": 38,
+  "fingerprint": "1b503b9a6dc1",
+  "fit": 40,
   "performers": [
    {
     "known_for": "Keys Jazz Bistro owner and organist",
@@ -3366,17 +3414,26 @@
     "known_for": "Bay Area guitarist",
     "name": "Dave Macnab",
     "significance": "local"
+   },
+   {
+    "known_for": "Oakland jazz/soul vocalist (background knowledge)",
+    "name": "Jackie Gage",
+    "significance": "local"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Ritmo y Voz",
+    "significance": "none"
    }
   ],
-  "reason": "Keys Jazz Bistro owner Simon Rowe leads his Hammond organ trio, with Dave Macnab on guitar, in the weekly 10:30 pm Saturday late set (2026-12-12, $20 per the captured listing). A solid, intimate house residency of organ-trio blues and bebop, but a recurring weekly slot rather than an adventurous or special date.",
-  "researched_at": "2026-12-01T22:44:04+00:00",
+  "reason": "Keys Jazz Bistro owner Simon Rowe leads his Hammond organ trio, with Dave Macnab on guitar, in the 10:30 pm Saturday late set on 12 Dec ($20 per the captured listing). A solid, intimate house residency of organ-trio grooves, but a recurring weekly slot rather than an adventurous or special date. The KALX calendar lumps Ritmo y Voz and Jackie Gage (an Oakland jazz and soul vocalist, background knowledge) into this entry; they are probably separate shows elsewhere that night.",
+  "researched_at": "2026-12-03T22:43:39+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "low",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
-   "Drummer not named in the truncated listing.",
-   "Recurring weekly residency; any Saturday is equivalent."
+   "The combined title may merge three separate KALX listings; Ritmo y Voz and Jackie Gage are probably not on this bill."
   ]
  },
  "ev_275eb9d7f620": {
@@ -5250,6 +5307,39 @@
    "One of three nights (Dec 4-6)."
   ]
  },
+ "ev_37644078de84": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"The Lost Church: The Human Condition with Willy Tea Taylor & Chris Jones\"",
+    "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000EcTTxMAN"
+   }
+  ],
+  "fingerprint": "8304bbc50b2d",
+  "fit": 58,
+  "performers": [
+   {
+    "known_for": "Oakdale CA songwriter, Good Luck Thrift Store Outfit (background knowledge)",
+    "name": "Willy Tea Taylor",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Of Wolf Jett (per listing)",
+    "name": "Chris Jones",
+    "significance": "none"
+   }
+  ],
+  "reason": "Willy Tea Taylor, the Oakdale, California songwriter of Good Luck Thrift Store Outfit known for his four-string guitar and plainspoken rural songs (background knowledge), plays The Lost Church in SF on 12 Dec with Chris Jones of Wolf Jett. A cult Americana figure in a tiny room, warmer and more traditional than most indie-folk bills.",
+  "researched_at": "2026-12-03T22:43:39+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Chris Jones and Wolf Jett not identified with confidence.",
+   "'The Human Condition' may be a series name or tour title.",
+   "Start time and price not given."
+  ]
+ },
  "ev_37842b5d5bbe": {
   "evidence": [
    {
@@ -6314,6 +6404,49 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Show format not described."
+  ]
+ },
+ "ev_43a0f6d0124b": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"The Jazz School: Hanukkah Klezmer Party with Veretski Pass\"",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "8c347c7610cd",
+  "fit": 76,
+  "performers": [
+   {
+    "known_for": "Carpathian/Bessarabian klezmer trio (background knowledge)",
+    "name": "Veretski Pass",
+    "significance": "major"
+   },
+   {
+    "known_for": "Klezmer violinist (background knowledge)",
+    "name": "Cookie Segelstein",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Bassist, Brave Old World (background knowledge)",
+    "name": "Stuart Brotman",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Cimbalom/accordion, klezmer scholar (background knowledge)",
+    "name": "Joshua Horowitz",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Veretski Pass, the trio of violinist Cookie Segelstein, cimbalom and accordion player Joshua Horowitz and bassist Stuart Brotman (Brave Old World, Kaila Flexer collaborator), plays a Hanukkah klezmer party at the California Jazz Conservatory in Berkeley on 11 Dec (background knowledge for all identifications). They are among the most respected players of old Carpathian and Bessarabian Jewish dance music, a deep fiddle tradition in a small room close to home. Expect a festive, possibly dance-friendly crowd.",
+  "researched_at": "2026-12-03T22:43:39+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Whether all three members appear is not stated.",
+   "Start time and price not given.",
+   "May include dance instruction or a family-oriented format."
   ]
  },
  "ev_43cb5127d7c0": {
@@ -7734,6 +7867,32 @@
    "Venue location unresolved by the collector."
   ]
  },
+ "ev_540f8405d84d": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"Guitarist Vocalist multi-instrumentalist Christian Eck providing entertainment in the direction of his mental wanderings. Genres are his toys and the audience is invited to play along. Hailing from the Chicago blues and rhythm scene expect soulful renditions of classics alongside unexpected twists. Come join us for music and a late night hang in the[...]\"",
+    "url": "https://keysjazzbistro.com/event/christian-eck/"
+   }
+  ],
+  "fingerprint": "8d3f76f09030",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Guitarist/vocalist from Chicago blues scene (per listing)",
+    "name": "Christian Eck",
+    "significance": "none"
+   }
+  ],
+  "reason": "Christian Eck, a guitarist and singer from the Chicago blues scene, plays the 10:30 pm late set at Keys Jazz Bistro on 11 Dec ($20). The listing promises genre-hopping soulful renditions of classics, which reads as a covers-leaning bar set; the 'play' theater signal is a false match.",
+  "researched_at": "2026-12-03T22:43:39+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "I do not recognize the performer; judged from the listing text only."
+  ]
+ },
  "ev_54b662dca924": {
   "evidence": [
    {
@@ -8275,6 +8434,33 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Band not named."
+  ]
+ },
+ "ev_5901a434fd23": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"The Sound Room: Jazz Mafia Holiday Heist\"",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "fadd7dfc5a5b",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "Adam Theis's SF jazz/hip-hop collective (background knowledge)",
+    "name": "Jazz Mafia",
+    "significance": "local"
+   }
+  ],
+  "reason": "Jazz Mafia, Adam Theis's long-running SF collective known for genre-blending brass, strings and hip-hop projects (background knowledge), plays a holiday show at The Sound Room in Oakland on 12 Dec. A fun, close-to-home night with real players, though a seasonal party set is likely lighter than their bigger projects.",
+  "researched_at": "2026-12-03T22:43:39+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Lineup size and repertoire not stated; may be a holiday-themed set.",
+   "Start time and price not given."
   ]
  },
  "ev_593622bb849c": {
@@ -9307,26 +9493,33 @@
  "ev_5fcdf5dae57c": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: feeble little horse | feeble little horse at The Independent at 2026-12-09T20:00:00-0800",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"feeble little horse at The Independent at 2026-12-09T20:00:00-0800\"",
     "url": "https://www.songkick.com/concerts/43288344-feeble-little-horse-at-independent"
    }
   ],
-  "fingerprint": "592ae9d13aa0",
-  "fit": 25,
+  "fingerprint": "ab24cd15a57c",
+  "fit": 22,
   "performers": [
    {
-    "known_for": "Noise-pop indie band (background knowledge)",
+    "known_for": "Pittsburgh noise-pop band, Saddle Creek (background knowledge)",
     "name": "feeble little horse",
     "significance": "notable"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Mop",
+    "significance": "none"
    }
   ],
-  "reason": "feeble little horse at The Independent. (Background knowledge: a Pittsburgh noise-pop indie band on Saddle Creek.) Well regarded indie rock, but outside Erik's taste areas.",
-  "researched_at": "2026-11-29T22:43:24+00:00",
+  "reason": "feeble little horse, a Pittsburgh noise-pop band on Saddle Creek (background knowledge), headline The Independent on 9 Dec with Mop. Well-regarded indie rock, but outside Erik's roots, jazz, hip-hop and theater interests.",
+  "researched_at": "2026-12-03T22:43:39+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "low",
   "uncertainties": [
-   "Date, venue and lineup not checked against a live page (offline run)."
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Mop not identified.",
+   "A second night is listed on 10 Dec."
   ]
  },
  "ev_60745e16f19c": {
@@ -9489,26 +9682,32 @@
  "ev_61bdf764793a": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: THE BOBBY LEES at The Independent at 2026-12-11T21:00:00-0800",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"THE BOBBY LEES at The Independent at 2026-12-11T21:00:00-0800\"",
     "url": "https://www.songkick.com/concerts/43212285-bobby-lees-at-independent"
    }
   ],
-  "fingerprint": "68999eac1ecd",
+  "fingerprint": "6b65cf65ad4e",
   "fit": 22,
   "performers": [
    {
-    "known_for": "Garage punk band (background knowledge)",
+    "known_for": "Garage-punk band (background knowledge)",
     "name": "The Bobby Lees",
     "significance": "notable"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Muttlee",
+    "significance": "none"
    }
   ],
-  "reason": "The Bobby Lees, a raw garage-punk band from Woodstock NY once produced by Jon Spencer (background knowledge), play The Independent. Energetic but outside Erik's taste.",
-  "researched_at": "2026-11-30T22:42:53+00:00",
+  "reason": "The Bobby Lees, a raw garage-punk band from Woodstock NY once produced by Jon Spencer (background knowledge), play The Independent on 11 Dec with Muttlee. Energetic but outside Erik's taste.",
+  "researched_at": "2026-12-03T22:43:39+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "low",
   "uncertainties": [
-   "Date, venue and lineup not checked against a live page (offline run)."
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Muttlee not identified."
   ]
  },
  "ev_6228bcc01e78": {
@@ -9900,11 +10099,11 @@
  "ev_667a0fedb77f": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: Mom Jeans and Happy Diving at Bottom of the Hill at 2026-12-09T19:00:00-0800",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"Mom Jeans and Happy Diving at Bottom of the Hill at 2026-12-09T19:00:00-0800\"",
     "url": "http://www.bottomofthehill.com/20261209.html"
    }
   ],
-  "fingerprint": "a790aaca19d3",
+  "fingerprint": "53abfb4c9cc2",
   "fit": 12,
   "performers": [
    {
@@ -9918,8 +10117,8 @@
     "significance": "local"
    }
   ],
-  "reason": "Mom Jeans, a Bay Area-born emo/indie-punk band, headline Bottom of the Hill with Happy Diving (background knowledge). Loud guitar indie rock with no roots, jazz or hip-hop angle, so a poor fit for Erik.",
-  "researched_at": "2026-11-30T22:42:53+00:00",
+  "reason": "Mom Jeans, a Berkeley-born emo/indie-punk band, headline Bottom of the Hill on 9 Dec with Happy Diving (background knowledge). Loud guitar indie rock with no roots, jazz or hip-hop angle.",
+  "researched_at": "2026-12-03T22:43:39+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "low",
@@ -10544,6 +10743,53 @@
   "uncertainties": [
    "Current lineup unknown.",
    "Reels-and-jigs description is background knowledge."
+  ]
+ },
+ "ev_6cfd70e73897": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"Center for New Music: Soiled Doilies, Tom Djll, Kanoko Nishi, Dominic Cramp, Bonus Beast\"",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "a659ad8664e0",
+  "fit": 48,
+  "performers": [
+   {
+    "known_for": "Bay Area trumpet/electronics improviser (background knowledge)",
+    "name": "Tom Djll",
+    "significance": "local"
+   },
+   {
+    "known_for": "Koto improviser (background knowledge)",
+    "name": "Kanoko Nishi",
+    "significance": "local"
+   },
+   {
+    "known_for": "Electronics improviser (background knowledge)",
+    "name": "Dominic Cramp",
+    "significance": "local"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Soiled Doilies",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Bonus Beast",
+    "significance": "none"
+   }
+  ],
+  "reason": "A free-improv and experimental bill at Center for New Music on 12 Dec with trumpeter and electronics improviser Tom Djll, koto player Kanoko Nishi and electronics player Dominic Cramp (background knowledge), plus Soiled Doilies and Bonus Beast, whom I cannot identify. Core Bay Area out-music in a tiny room, more abstract and noise-leaning than jazz.",
+  "researched_at": "2026-12-03T22:43:39+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Soiled Doilies and Bonus Beast not identified.",
+   "Start time and price not given."
   ]
  },
  "ev_6d3ab50b7f24": {
@@ -12524,6 +12770,33 @@
    "Performers not recognized; lineup differs between title and listing text."
   ]
  },
+ "ev_7cbfca0b761b": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"Center for New Music: Harjo & Fire at the Plantation House\"",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "df9159f45ff9",
+  "fit": 35,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Harjo & Fire",
+    "significance": "none"
+   }
+  ],
+  "reason": "'Harjo & Fire at the Plantation House' is listed at Center for New Music in SF on 10 Dec. I cannot identify the performers or the format (it may be a theater or performance piece rather than a concert), and the listing gives only the title.",
+  "researched_at": "2026-12-03T22:43:39+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Performers, genre and format unknown; needs the Center for New Music event page.",
+   "Start time not given."
+  ]
+ },
  "ev_7d02cd932a5c": {
   "evidence": [
    {
@@ -13428,39 +13701,37 @@
  "ev_85f7a4f3dd7e": {
   "evidence": [
    {
-    "finding": "Fetch failed (permission request timed out); queue item states: 4th annual show, music by Michael James Tapscott playing americana and more, tickets $10, Dec 11, 2026, 8:00 PM.",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"4th annual show!; music by Michael James Tapscott playing americana and more; tickets $10\"",
     "url": "https://littlehillelcerrito.com/events/"
-   },
-   {
-    "finding": "Bandcamp: Bay Area musician based in El Cerrito, recording since 2004 under Odawas, More Animals of the Arctic, Royal Geography Society, China the band, Pacific Walker and his own name; releases include Goodbye, Marlene (Donovan Quinn and Michael James Tapscott).",
-    "url": "https://michaeljtapscott.bandcamp.com"
-   },
-   {
-    "finding": "Odawas: Michael Tapscott and Isaac Edwards, formed in Bloomington, Indiana in 2003; most albums on Jagjaguwar (The Aether Eater, Raven and the White Night, The Blue Depths); psychedelic and ambient rock; now in the San Francisco area.",
-    "url": "https://en.wikipedia.org/wiki/Odawas_(band)"
-   },
-   {
-    "finding": "Royal Oakie Records 10th anniversary festival (Oct 2022, Balboa Theatre) featured Whiskerman, Tan Cologne, Michael James Tapscott and others.",
-    "url": "https://sf.funcheap.com/royal-oakie-10th-anniversary-music-festival/"
    }
   ],
-  "fingerprint": "9396d29cd45c",
+  "fingerprint": "edef22c7b4f0",
   "fit": 58,
   "performers": [
    {
-    "known_for": "Leader of Jagjaguwar psych-folk band Odawas; collaborator of Donovan Quinn; Royal Oakie Records circle",
+    "known_for": "Odawas (Jagjaguwar); collaborator of Donovan Quinn; Royal Oakie Records circle (background knowledge)",
     "name": "Michael James Tapscott",
     "significance": "local"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Kind Word",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "July",
+    "significance": "none"
    }
   ],
-  "reason": "Michael James Tapscott, the El Cerrito songwriter behind Jagjaguwar psych-folk band Odawas, hosts his 4th annual Royal Oakie Holiday Revue at tiny Little Hill Lounge for $10. Tapscott has recorded with Donovan Quinn of freak-folk band the Skygreen Leopards and plays in the Royal Oakie Records circle, so this sits close to the outsider and psychedelic folk lineage he likes. It is a casual neighborhood holiday show a few minutes from Oakland, low-stakes but a good fit for the price.",
-  "researched_at": "2026-11-03T22:49:40+00:00",
-  "researcher": "Claude daily research task",
+  "reason": "Michael James Tapscott, the El Cerrito songwriter behind Jagjaguwar psych-folk band Odawas, hosts his 4th annual Royal Oakie Holiday Revue at tiny Little Hill Lounge on 11 Dec for $10. He has recorded with Donovan Quinn of freak-folk band the Skygreen Leopards (background knowledge), so this sits close to the outsider and psychedelic folk lineage Erik likes. A casual neighborhood holiday show minutes from Oakland; Kind Word and July are guests I cannot identify.",
+  "researched_at": "2026-12-03T22:43:39+00:00",
+  "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "possible",
   "uncertainties": [
-   "Other performers on the revue are not listed",
-   "That Donovan Quinn is the Skygreen Leopards member is inference from name and search results, not confirmed on a fetched page"
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Kind Word and July not identified."
   ]
  },
  "ev_86b8feff18ee": {
@@ -14627,6 +14898,26 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Recurring twice-monthly event."
+  ]
+ },
+ "ev_91174d98d7fc": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"Hotel Utah: Open Bluegrass Jam\"",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "99c4f2571df2",
+  "fit": 22,
+  "performers": [],
+  "reason": "An open bluegrass jam at Hotel Utah in SF on 8 Dec. A participatory pickers' jam rather than a show, so worth it only if Erik wants to play.",
+  "researched_at": "2026-12-03T22:43:39+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Recurring jam; no featured players listed."
   ]
  },
  "ev_9135afa7892a": {
@@ -17266,27 +17557,32 @@
  "ev_ad49871651fd": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: HARBOUR | HARBOUR at Café du Nord at 2026-12-08",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"HARBOUR at Café du Nord at 2026-12-08\"",
     "url": "https://www.songkick.com/concerts/43281289-harbour-at-cafe-du-nord"
    }
   ],
-  "fingerprint": "fce5b665f5c3",
+  "fingerprint": "64d7e0876b33",
   "fit": 25,
   "performers": [
    {
     "known_for": "Not identified",
     "name": "HARBOUR",
     "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "The Silkies",
+    "significance": "none"
    }
   ],
-  "reason": "HARBOUR at Cafe du Nord. The listing has no description and several bands use this name, so the act and genre cannot be identified.",
-  "researched_at": "2026-11-29T22:43:24+00:00",
+  "reason": "HARBOUR with The Silkies at Cafe du Nord on 8 Dec. The listing has no description and several bands use these names, so the acts and genre cannot be identified.",
+  "researched_at": "2026-12-03T22:43:39+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "unknown",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
-   "No description captured; band identity unclear."
+   "Neither act identified; needs the event page."
   ]
  },
  "ev_ad90ab91351b": {
@@ -17348,26 +17644,32 @@
  "ev_ae32a1474529": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: feeble little horse at The Independent at 2026-12-10T20:00:00-0800",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"feeble little horse at The Independent at 2026-12-10T20:00:00-0800\"",
     "url": "https://www.songkick.com/concerts/43218737-feeble-little-horse-at-independent"
    }
   ],
-  "fingerprint": "eeef20b73237",
+  "fingerprint": "8dd95ea95409",
   "fit": 20,
   "performers": [
    {
     "known_for": "Pittsburgh noise-pop band, Saddle Creek (background knowledge)",
     "name": "feeble little horse",
     "significance": "notable"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Mop",
+    "significance": "none"
    }
   ],
-  "reason": "feeble little horse, a Pittsburgh noise-pop/indie rock band on Saddle Creek (background knowledge), headline The Independent. Well-liked indie rock but outside his roots, jazz, hip-hop and theater interests.",
-  "researched_at": "2026-11-30T22:42:53+00:00",
+  "reason": "feeble little horse, a Pittsburgh noise-pop band on Saddle Creek (background knowledge), play a second night at The Independent on 10 Dec with Mop. Well-liked indie rock but outside his interests.",
+  "researched_at": "2026-12-03T22:43:39+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "low",
   "uncertainties": [
-   "Date, venue and lineup not checked against a live page (offline run)."
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Mop not identified."
   ]
  },
  "ev_aeb0fd4739f2": {
@@ -17689,6 +17991,48 @@
    "No description or instrumentation."
   ]
  },
+ "ev_b195556be6ce": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"Center for New Music: Dimuzio/Goldberg/Ochs/Amendola\"",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "5a2df99ee82c",
+  "fit": 74,
+  "performers": [
+   {
+    "known_for": "ROVA Saxophone Quartet founder, saxophonist (background knowledge)",
+    "name": "Larry Ochs",
+    "significance": "major"
+   },
+   {
+    "known_for": "Clarinetist, New Klezmer Trio, Tin Hat (background knowledge)",
+    "name": "Ben Goldberg",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Drummer, Nels Cline Singers, Charlie Hunter (background knowledge)",
+    "name": "Scott Amendola",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Electronics and sound artist (background knowledge)",
+    "name": "Thomas Dimuzio",
+    "significance": "local"
+   }
+  ],
+  "reason": "A Bay Area creative-improv summit at Center for New Music on 11 Dec: Larry Ochs (ROVA Saxophone Quartet founder), clarinetist Ben Goldberg (New Klezmer Trio, Tin Hat), drummer Scott Amendola (Nels Cline, Charlie Hunter) and electronics player Thomas Dimuzio (identifications are background knowledge). These are foundational figures of the West Coast free-jazz scene in a 50-seat room, exactly the adventurous, intimate improvised jazz he likes. Expect open, sometimes noisy improvisation rather than tunes.",
+  "researched_at": "2026-12-03T22:43:39+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Performer identifications are inferred from surnames in the title (background knowledge).",
+   "Start time and price not given."
+  ]
+ },
  "ev_b1c2d55e87c9": {
   "evidence": [
    {
@@ -17712,6 +18056,25 @@
   "tier": "possible",
   "uncertainties": [
    "The repertoire for the night is a costume concept and may be covers."
+  ]
+ },
+ "ev_b1d652a86104": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"Hillside Club: Tango Practica\"",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "797c6cabe3f3",
+  "fit": 8,
+  "performers": [],
+  "reason": "A tango practica at the Hillside Club in Berkeley on 13 Dec. A social dance practice session, not a performance.",
+  "researched_at": "2026-12-03T22:43:39+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_b2201fc5559d": {
@@ -18615,6 +18978,37 @@
    "Ticket price not captured."
   ]
  },
+ "ev_ba554a115dcd": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"Bottom of the Hill: Makeout Reef, Lovers Peak\"",
+    "url": "https://dice.fm/event/6ab60b3deffe8e00019ac6b6"
+   }
+  ],
+  "fingerprint": "97b168ce7062",
+  "fit": 20,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Makeout Reef",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Lovers Peak",
+    "significance": "none"
+   }
+  ],
+  "reason": "Makeout Reef and Lovers Peak play Bottom of the Hill on 8 Dec. I do not recognize either act and the listing has no description; the room and names suggest indie rock rather than roots, jazz or hip-hop.",
+  "researched_at": "2026-12-03T22:43:39+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Neither act identified."
+  ]
+ },
  "ev_ba87f6c1c0ae": {
   "evidence": [
    {
@@ -18757,27 +19151,32 @@
  "ev_bc7481cecbad": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: \"Matt Hansen\" at Great American Music Hall, 2026-12-13; description: Matt Hansen at Great American Music Hall at 2026-12-13T20:00:00-0800",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"Matt Hansen at Great American Music Hall at 2026-12-13T20:00:00-0800\"",
     "url": "https://www.songkick.com/concerts/43237991-matt-hansen-at-great-american-music-hall"
    }
   ],
-  "fingerprint": "0e12b48e7e38",
+  "fingerprint": "44091390e486",
   "fit": 20,
   "performers": [
    {
-    "known_for": "pop singer-songwriter (background knowledge)",
+    "known_for": "Pop singer-songwriter (background knowledge)",
     "name": "Matt Hansen",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Ashley Singh",
     "significance": "none"
    }
   ],
-  "reason": "Matt Hansen headlines Great American Music Hall. Background knowledge: he is a young pop singer-songwriter who broke through on social media, not a roots or folk act in his lane.",
-  "researched_at": "2026-11-22T22:43:07+00:00",
+  "reason": "Matt Hansen headlines Great American Music Hall on 13 Dec with Ashley Singh. Background knowledge: he is a young pop singer-songwriter who broke through on social media, not a roots or folk act.",
+  "researched_at": "2026-12-03T22:43:39+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "low",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
-   "Genre identification is background knowledge."
+   "Ashley Singh not identified."
   ]
  },
  "ev_bc9a22762009": {
@@ -21788,27 +22187,32 @@
  "ev_da8645bbde86": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: Buck Meek at The Chapel at 2026-12-07T20:00:00-0800",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"Buck Meek at The Chapel at 2026-12-07T20:00:00-0800\"",
     "url": "https://www.songkick.com/concerts/43067051-buck-meek-at-chapel"
    }
   ],
-  "fingerprint": "aa740caf6775",
+  "fingerprint": "a34b02866e54",
   "fit": 60,
   "performers": [
    {
     "known_for": "Big Thief guitarist, solo country-folk songwriter (background knowledge)",
     "name": "Buck Meek",
     "significance": "notable"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Kisser",
+    "significance": "none"
    }
   ],
-  "reason": "Buck Meek is the guitarist of Big Thief whose solo records lean into warm, twangy country-folk songwriting (background knowledge). A good roots-adjacent night at The Chapel, though contemporary indie-folk rather than the traditional or freak-folk core.",
-  "researched_at": "2026-11-25T22:43:24+00:00",
+  "reason": "Buck Meek, Big Thief's guitarist, whose solo records lean into warm, twangy country-folk songwriting (background knowledge), plays The Chapel on 7 Dec with Kisser opening. A good roots-adjacent night, though contemporary indie-folk rather than the traditional or freak-folk core.",
+  "researched_at": "2026-12-03T22:43:39+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "possible",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
-   "Openers not listed."
+   "Kisser not identified."
   ]
  },
  "ev_dacec7df012e": {
@@ -24105,6 +24509,26 @@
    "Mill Valley is a longer trip from Oakland."
   ]
  },
+ "ev_f24ca9824581": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"Hillside Club: Hoot! Community Music Night\"",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "fbe385cbd96a",
+  "fit": 25,
+  "performers": [],
+  "reason": "Hoot! Community Music Night at the Hillside Club in Berkeley on 8 Dec reads as a community sing-along or open-mic style evening. Pleasant and folk-flavored, but participatory rather than a show worth planning around.",
+  "researched_at": "2026-12-03T22:43:39+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Format inferred from the title; no performers named."
+  ]
+ },
  "ev_f28970a1544d": {
   "evidence": [
    {
@@ -24698,6 +25122,27 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Identity of Josh Zee and the guests not confirmed.",
    "Guest lineup not listed."
+  ]
+ },
+ "ev_f7fb989e756b": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"Center for New Music: Goodbye 55: The Final Party At 55\"",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "f9e81d2d38c6",
+  "fit": 45,
+  "performers": [],
+  "reason": "'Goodbye 55: The Final Party At 55' at Center for New Music on 13 Dec looks like a farewell to the venue's longtime home at 55 Taylor Street (background knowledge; the listing does not say). It could be a meaningful send-off with many scene regulars, but no performers are listed.",
+  "researched_at": "2026-12-03T22:43:39+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No performers listed; needs the event page.",
+   "Interpretation as a venue farewell is inferred from the title."
   ]
  },
  "ev_f832cb15ac80": {
