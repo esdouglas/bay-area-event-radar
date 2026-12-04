@@ -1,8 +1,118 @@
 {
- "backlog": 1114,
+ "backlog": 1106,
  "count": 40,
- "generated_at": "2026-12-03T22:46:42+00:00",
+ "generated_at": "2026-12-04T21:35:00+00:00",
  "items": [
+  {
+   "city": "Berkeley",
+   "date": "2026-12-18",
+   "description": "Buy Tickets on Humanitix - Black Olive Jazz: The Women...Plus One... hosted by The Back Room. The Back Room, 1984 Bonita Ave, Berkeley, CA 94704, USA. Friday December 18th 2026. Find event information.",
+   "fingerprint": "d3ed9b501da0",
+   "id": "ev_78d514b293d7",
+   "other_urls": [],
+   "rules_score": 71.0,
+   "rules_tier": "strong",
+   "start": "2026-12-18T19:30:00-08:00",
+   "title": "Black Olive Jazz: The Women...Plus One...",
+   "url": "https://events.humanitix.com/black-olive-jazz-the-women-plus-one",
+   "venue": "The Back Room",
+   "why_rules": [
+    "jazz_core: jazz (+18)",
+    "intimate room: The Back Room (+14)",
+    "booking signal: The Back Room (+8)",
+    "listed by a taste-aligned calendar (+8)"
+   ]
+  },
+  {
+   "city": "Santa Cruz",
+   "date": "2027-04-29",
+   "description": "A pianist, keyboardist, producer, sound designer, and influencer, Julian \"J3PO\" Pollack perfectly embodies the energy and talent of the younger generation on the West Coast; blending the fresh sounds of electronic music, soul, and hip-hop with jazz fusion and beyond. He has recorded and performed alongside Herbie Hancock, Chris Botti, Terence Blanchard, Marcus Miller, rapper Talib Kweli, David San",
+   "fingerprint": "8bf3e93b26c0",
+   "id": "ev_c05b7e4575e4",
+   "other_urls": [],
+   "rules_score": 90.5,
+   "rules_tier": "strong",
+   "start": "2027-04-29T19:00:00-07:00",
+   "title": "Julian \"J3PO\" Pollack Trio",
+   "url": "https://www.kuumbwajazz.org/calendar/julian-j3po-pollack-trio/",
+   "venue": "Kuumbwa Jazz",
+   "why_rules": [
+    "seed artist: Talib Kweli (+10)",
+    "jazz_core: jazz (+18)",
+    "hiphop_classic: hip hop, hip-hop (+15)",
+    "intimacy: trio (+5)"
+   ]
+  },
+  {
+   "city": "Berkeley",
+   "date": "2027-01-23",
+   "description": "Violin, viola da gamba, harpsichord music from 17-century France",
+   "fingerprint": "2e5f45b4473c",
+   "id": "ev_6c48ae12a392",
+   "other_urls": [
+    "https://www.tickettailor.com/events/fifthstreetfarms",
+    "https://www.tickettailor.com/events/fifthstreetfarms",
+    "https://buytickets.at/fifthstreetfarms/2480835"
+   ],
+   "rules_score": 64.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-23T19:00:00-08:00",
+   "title": "Les Echos: David Miller, Frederic Rosselet, Derek Tam--17th-century French chamber music",
+   "url": "https://www.tickettailor.com/events/fifthstreetfarms/2480835",
+   "venue": "Fifth Street Farms",
+   "why_rules": [
+    "intimate room: Fifth Street Farms (+14)",
+    "booking signal: Fifth Street Farms (+8)",
+    "listed by a taste-aligned calendar (+10)",
+    "5 independent sources (+12)"
+   ]
+  },
+  {
+   "city": "Berkeley",
+   "date": "2026-12-22",
+   "description": "The Christmas Jug Band at The Freight at 2026-12-22T19:00:00-0800",
+   "fingerprint": "d14ca4286eab",
+   "id": "ev_04bb9419e49f",
+   "other_urls": [
+    "https://www.sffmc.org/community-folk-calendar/",
+    "https://allevents.in/berkeley/christmas-jug-bands-50th-sleigh-ride-at-the-freight-berkeley-tue-dec-22-with-shana-morrison/200031137846732"
+   ],
+   "rules_score": 64.0,
+   "rules_tier": "strong",
+   "start": "2026-12-22T19:00:00-08:00",
+   "title": "Christmas Jug Band's 50th Sleigh Ride\" at the Freight, Berkeley Tue, Dec 22 with Shana Morrison",
+   "url": "https://www.songkick.com/concerts/43533428-christmas-jug-band-at-freight",
+   "venue": "Freight & Salvage",
+   "why_rules": [
+    "intimate room: Freight & Salvage (+14)",
+    "booking signal: Freight & Salvage (+8)",
+    "listed by a taste-aligned calendar (+14)",
+    "3 independent sources (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2026-12-10",
+   "description": "Mom Jeans and Happy Diving at Bottom of the Hill at 2026-12-10T19:00:00-0800",
+   "fingerprint": "bd37bee092fb",
+   "id": "ev_83db4047d567",
+   "other_urls": [
+    "https://www.songkick.com/concerts/43521209-mom-jeans-at-bottom-of-the-hill",
+    "https://kalx.berkeley.edu/event/events-december-7-13-2026/",
+    "https://dice.fm/event/6af672f21bcff30001be3f8b"
+   ],
+   "rules_score": 61.0,
+   "rules_tier": "strong",
+   "start": "2026-12-10T19:00:00-08:00",
+   "title": "Mom Jeans, Happy Diving",
+   "url": "http://www.bottomofthehill.com/20261210.html",
+   "venue": "Bottom of the Hill",
+   "why_rules": [
+    "intimate room: Bottom of the Hill (+14)",
+    "listed by a taste-aligned calendar (+12)",
+    "4 independent sources (+12)"
+   ]
+  },
   {
    "city": "San Francisco",
    "date": "2026-12-09",
@@ -48,28 +158,6 @@
    ]
   },
   {
-   "city": "San Francisco",
-   "date": "2026-12-10",
-   "description": "Mom Jeans and Happy Diving at Bottom of the Hill at 2026-12-10T19:00:00-0800",
-   "fingerprint": "bd37bee092fb",
-   "id": "ev_83db4047d567",
-   "other_urls": [
-    "https://www.songkick.com/concerts/43521209-mom-jeans-at-bottom-of-the-hill",
-    "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
-   ],
-   "rules_score": 57.0,
-   "rules_tier": "strong",
-   "start": "2026-12-10T19:00:00-08:00",
-   "title": "Mom Jeans, Happy Diving",
-   "url": "http://www.bottomofthehill.com/20261210.html",
-   "venue": "Bottom of the Hill",
-   "why_rules": [
-    "intimate room: Bottom of the Hill (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "3 independent sources (+8)"
-   ]
-  },
-  {
    "city": "Albany",
    "date": "2026-12-12",
    "description": "BASIC at Ivy Room on Dec 12, 2026",
@@ -92,6 +180,28 @@
    ]
   },
   {
+   "city": "San Francisco",
+   "date": "2026-12-27",
+   "description": "Crop Top and Mark Eitzel at Bottom of the Hill at 2026-12-27T16:00:00-0800",
+   "fingerprint": "d637fe2cd85f",
+   "id": "ev_a107ea61e5b2",
+   "other_urls": [
+    "https://www.songkick.com/concerts/43476622-crop-top-at-bottom-of-the-hill",
+    "http://www.bottomofthehill.com/20261227.html"
+   ],
+   "rules_score": 59.5,
+   "rules_tier": "inventory",
+   "start": "2026-12-27T16:00:00-08:00",
+   "title": "Secret Emchy Society / Devoted Fans / Funeral Cake / Sweetwater Black / Strange Cities / Sunday Artist / Mark Eitzel / Indianna Hale / Cowboy Beauty Queen",
+   "url": "https://dice.fm/event/6ad56d8015438100015b99a8",
+   "venue": "Bottom of the Hill",
+   "why_rules": [
+    "roots_adjacent: folk, americana, roots, country (+18)",
+    "intimate room: Bottom of the Hill (+14)",
+    "3 independent sources (+8)"
+   ]
+  },
+  {
    "city": "Berkeley",
    "date": "2026-12-30",
    "description": "with Zydeco, New Orleans Rhythm & Blues and Second Line Music | Doors: 6:30 Early Show: 7PM Louisiana Time Travelers: Tim Eschliman, Bruce Gordon, Ian Lamson and Luis Rodriguez plus special guest Lloyd Meadows ...playing a host of originals and essential Zydeco, New Orleans R&B, jump-blues and Mardi Gras music, formerly called the R&B&Z Band, the house band at Sonoma Speakeasy for many years of Tu",
@@ -109,24 +219,6 @@
     "roots_adjacent: blues (+10)",
     "theater_core: musical (+14)",
     "noise_genre: r&b (-22)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2026-12-03",
-   "description": "",
-   "fingerprint": "979b13827e1e",
-   "id": "ev_2b9bb50150ed",
-   "other_urls": [],
-   "rules_score": 45.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-03T00:00:00-08:00",
-   "title": "CANCELED Robert Goleman \"The Joy of Astonishment\" – SF",
-   "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000DQgk5MAD",
-   "venue": "The Lost Church",
-   "why_rules": [
-    "intimate room: The Lost Church (+14)",
-    "booking signal: The Lost Church (+8)"
    ]
   },
   {
@@ -494,25 +586,6 @@
   },
   {
    "city": "",
-   "date": "2026-12-13",
-   "description": "Black Cat: Courtney Knott, John Palowitch, Jonah Levine, Andy McCauley, Malachi Whitson",
-   "fingerprint": "6d892b66285c",
-   "id": "ev_d9a50406e0f3",
-   "other_urls": [],
-   "rules_score": 49.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-13T00:00:00-08:00",
-   "title": "Courtney Knott, John Palowitch, Jonah Levine, Andy McCauley, Malachi Whitson",
-   "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/",
-   "venue": "Black Cat SF",
-   "why_rules": [
-    "intimate room: Black Cat SF (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "",
    "date": "2026-12-07",
    "description": "The DeLuxe: DeLuxe Jazz Collective",
    "fingerprint": "dea1d62052c1",
@@ -545,6 +618,25 @@
    "venue": "The Jazz School",
    "why_rules": [
     "jazz_core: jazz (+18)",
+    "listed by a taste-aligned calendar (+12)",
+    "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2026-12-13",
+   "description": "Black Cat: Courtney Knott, John Palowitch, Jonah Levine, Andy McCauley, Malachi Whitson",
+   "fingerprint": "6d892b66285c",
+   "id": "ev_d9a50406e0f3",
+   "other_urls": [],
+   "rules_score": 49.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-13T00:00:00-08:00",
+   "title": "Courtney Knott, John Palowitch, Jonah Levine, Andy McCauley, Malachi Whitson",
+   "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/",
+   "venue": "Black Cat SF",
+   "why_rules": [
+    "intimate room: Black Cat SF (+14)",
     "listed by a taste-aligned calendar (+12)",
     "location unresolved (no penalty)"
    ]
@@ -626,6 +718,25 @@
    ]
   },
   {
+   "city": "",
+   "date": "2026-12-13",
+   "description": "The Jazz School: Adult Program Student Performances",
+   "fingerprint": "7d4f7b044061",
+   "id": "ev_05a9b869bf9d",
+   "other_urls": [],
+   "rules_score": 53.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-13T00:00:00-08:00",
+   "title": "Adult Program Student Performances",
+   "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/",
+   "venue": "The Jazz School",
+   "why_rules": [
+    "jazz_core: jazz (+18)",
+    "listed by a taste-aligned calendar (+12)",
+    "location unresolved (no penalty)"
+   ]
+  },
+  {
    "city": "Oakland",
    "date": "2026-12-07",
    "description": "The James Hunter Six at Yoshi's at 2026-12-07T19:30:00-0800",
@@ -645,25 +756,6 @@
    "why_rules": [
     "listed by a taste-aligned calendar (+12)",
     "4 independent sources (+12)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-13",
-   "description": "The Jazz School: Adult Program Student Performances",
-   "fingerprint": "7d4f7b044061",
-   "id": "ev_05a9b869bf9d",
-   "other_urls": [],
-   "rules_score": 53.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-13T00:00:00-08:00",
-   "title": "Adult Program Student Performances",
-   "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/",
-   "venue": "The Jazz School",
-   "why_rules": [
-    "jazz_core: jazz (+18)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
    ]
   },
   {
@@ -727,83 +819,6 @@
    "why_rules": [
     "listed by a taste-aligned calendar (+12)",
     "4 independent sources (+12)"
-   ]
-  },
-  {
-   "city": "El Cerrito",
-   "date": "2027-02-26",
-   "description": "",
-   "fingerprint": "7698807ec9ed",
-   "id": "ev_e31dad7c6176",
-   "other_urls": [],
-   "rules_score": 50.0,
-   "rules_tier": "inventory",
-   "start": "2027-02-26T20:00:00-08:00",
-   "title": "Pascal Zuta",
-   "url": "https://littlehillelcerrito.com/events/",
-   "venue": "Little Hill Lounge",
-   "why_rules": [
-    "intimate room: Little Hill Lounge (+14)",
-    "booking signal: Little Hill Lounge (+8)",
-    "listed by a taste-aligned calendar (+8)"
-   ]
-  },
-  {
-   "city": "Berkeley",
-   "date": "2027-01-23",
-   "description": "",
-   "fingerprint": "526339a537c0",
-   "id": "ev_86de7c90ba05",
-   "other_urls": [],
-   "rules_score": 44.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-23T00:00:00-08:00",
-   "title": "Harp guitar and fingerstyle virtuoso in concert",
-   "url": "https://www.hillsideclub.org/hillsideechoes",
-   "venue": "Hillside Club",
-   "why_rules": [
-    "intimate room: Hillside Club (+14)",
-    "booking signal: Hillside Club (+8)",
-    "listed by a taste-aligned calendar (+10)",
-    "heuristic text extraction, unverified (-8)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-07",
-   "description": "The Starry Plough: Irish Céili (\"KAY-LEE\") Dance with live band",
-   "fingerprint": "7d3497e62f00",
-   "id": "ev_5c54c04a647a",
-   "other_urls": [],
-   "rules_score": 49.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-07T00:00:00-08:00",
-   "title": "Irish Céili (\"KAY-LEE\") Dance with live band",
-   "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/",
-   "venue": "The Starry Plough",
-   "why_rules": [
-    "intimate room: The Starry Plough (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-08",
-   "description": "Rickshaw Stop: Bree Runway",
-   "fingerprint": "d30b4270d2c9",
-   "id": "ev_c42d35ed177a",
-   "other_urls": [],
-   "rules_score": 49.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-08T00:00:00-08:00",
-   "title": "Bree Runway",
-   "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/",
-   "venue": "Rickshaw Stop",
-   "why_rules": [
-    "intimate room: Rickshaw Stop (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
    ]
   }
  ]
