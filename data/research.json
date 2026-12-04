@@ -393,27 +393,33 @@
  "ev_04bb9419e49f": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: \"The Christmas Jug Band\" at Freight & Salvage, 2026-12-22; description: The Christmas Jug Band at The Freight at 2026-12-22T19:00:00-0800",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Christmas Jug Band at The Freight at 2026-12-22T19:00:00-0800",
     "url": "https://www.songkick.com/concerts/43533428-christmas-jug-band-at-freight"
    }
   ],
-  "fingerprint": "e06999593394",
-  "fit": 55,
+  "fingerprint": "d14ca4286eab",
+  "fit": 62,
   "performers": [
    {
-    "known_for": "Bay Area holiday jug band, historically tied to Dan Hicks and the Marin scene (background knowledge)",
+    "known_for": "Long-running Marin holiday jug band tied to Dan Hicks (background knowledge)",
     "name": "The Christmas Jug Band",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Bay Area singer, daughter of Van Morrison (background knowledge)",
+    "name": "Shana Morrison",
     "significance": "local"
    }
   ],
-  "reason": "The Christmas Jug Band, the long-running Bay Area holiday jug band, plays its seasonal show at the Freight in Berkeley. Background knowledge: the band grew out of the Marin jug-band scene and was long associated with Dan Hicks, so it carries real countercultural Bay Area roots lineage, though it is a festive novelty set rather than a serious concert.",
-  "researched_at": "2026-11-22T22:43:07+00:00",
+  "reason": "The Christmas Jug Band's 50th-anniversary \"Sleigh Ride\" at the Freight on Tuesday 22 December, with Shana Morrison. Background knowledge: the band grew out of the 1970s Marin jug-band scene and long featured Dan Hicks, so this anniversary show carries real countercultural Bay Area roots lineage, even if it is a festive novelty set.",
+  "researched_at": "2026-12-04T22:43:30+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "possible",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
-   "Current lineup not given; my recollection of the Dan Hicks connection is background knowledge, not checked."
+   "Current lineup unknown; Dan Hicks died in 2016 (background knowledge).",
+   "Shana Morrison (Van Morrison's daughter, background knowledge) role on the bill unclear."
   ]
  },
  "ev_04ec9e997644": {
@@ -705,6 +711,33 @@
   "ticket_status": "unverified",
   "tier": "low",
   "uncertainties": []
+ },
+ "ev_085469160645": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: SF Jazz Center: Kenny Garrett",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "85026605909c",
+  "fit": 78,
+  "performers": [
+   {
+    "known_for": "Alto saxophonist, Miles Davis and Art Blakey alumnus (background knowledge)",
+    "name": "Kenny Garrett",
+    "significance": "major"
+   }
+  ],
+  "reason": "Saxophonist Kenny Garrett plays SFJAZZ Center on 11 December. Background knowledge: Garrett is a major alto voice who came up with Art Blakey and Miles Davis's late bands and leads fiery, spiritual post-bop groups; a top-tier improviser, though SFJAZZ is a larger room than his ideal.",
+  "researched_at": "2026-12-04T22:43:30+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Which SFJAZZ hall (Miner Auditorium or Joe Henderson Lab) and band lineup unknown.",
+   "Likely a multi-night run; only 11 December listed."
+  ]
  },
  "ev_08d26022b2f0": {
   "evidence": [
@@ -1635,6 +1668,32 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Probably in the smaller Joe Henderson Lab or a family matinee; not stated.",
    "Start time and price not given."
+  ]
+ },
+ "ev_1537e6f3dd8b": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Sound Room: Mads Tolling & The Mads Men: Cool Yule",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "1d0f0f7af7f8",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "Danish-born jazz violinist, ex-Turtle Island Quartet (background knowledge)",
+    "name": "Mads Tolling",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Mads Tolling & The Mads Men play their \"Cool Yule\" holiday show at the Sound Room in Oakland on 13 December. Background knowledge: Tolling is a two-time Grammy-winning jazz violinist, formerly of the Turtle Island Quartet, and the Mads Men play swinging 1960s TV and film themes; virtuosic fiddle in an intimate room, but a themed holiday set.",
+  "researched_at": "2026-12-04T22:43:30+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Holiday-themed program; Tolling's improvising may be secondary to arrangements."
   ]
  },
  "ev_157ef0c35df6": {
@@ -4132,6 +4191,37 @@
    "How much son jarocho material appears in the live set"
   ]
  },
+ "ev_2e1e452cbb36": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: with genre - new wave, garage rock, punk, satirical folk rock | ivy room presents | IVY ROOM PRESENTS SUNDAY DECEMBER 13TH — PSYCOTIC PINEAPPLE BOBBY JOE EBOLA AND THE CHILDREN MACNUGGITS — 4:00 PM DOORS / 5:00 PM SHOW ADVANCED TICKETS AVAILABLE / $18 DOOR — IVY ROOM 860 San Pablo Ave, Albany • 21+ PSYCOTIC PINEAPPLE — If the Psycotic Pineapple could be defined as \"punk\", then they are the first p",
+    "url": "https://tickets.venuepilot.com/e/psycotic-pineapple-bobby-joe-ebola-and-the-children-macnuggits-2026-12-13-ivy-room-albany-5f9009"
+   }
+  ],
+  "fingerprint": "d91c2f5514f9",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "Bay Area proto-punk band since 1974 (listing)",
+    "name": "Psycotic Pineapple",
+    "significance": "local"
+   },
+   {
+    "known_for": "SF satirical folk-punk duo (background knowledge)",
+    "name": "Bobby Joe Ebola and the Children MacNuggits",
+    "significance": "local"
+   }
+  ],
+  "reason": "Psycotic Pineapple and Bobby Joe Ebola and the Children MacNuggits play a Sunday-afternoon show at the Ivy Room on 13 December ($18 door). The listing calls Psycotic Pineapple arguably the first Bay Area punk band (first version 1974) and rarely live; Bobby Joe Ebola (background knowledge) is a long-running SF satirical folk duo, so this is an oddball local-counterculture bill rather than roots music.",
+  "researched_at": "2026-12-04T22:43:30+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "The 'children' penalty and 'musical' match are spurious keyword hits."
+  ]
+ },
  "ev_2ea87e1fe7b9": {
   "evidence": [
    {
@@ -4510,6 +4600,37 @@
    "Background knowledge on McCabe is thin (likely Los Angeles based)."
   ]
  },
+ "ev_30dec88d42c1": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Starry Plough: Kate Burkhart Band, Sean O'Brien & His Dirty Hands",
+    "url": "https://thestarryplough.com/event/kate-burkart-band-w-sean-obrien-and-his-dirty-hands/the-starry-plough-pub/california/"
+   }
+  ],
+  "fingerprint": "a8d4c5c56532",
+  "fit": 40,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Kate Burkhart Band",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not confidently identified",
+    "name": "Sean O'Brien & His Dirty Hands",
+    "significance": "none"
+   }
+  ],
+  "reason": "Kate Burkhart Band with Sean O'Brien & His Dirty Hands at the Starry Plough in Berkeley on 12 December. The Starry Plough often books local Americana and roots rock, but I cannot place either act and the listing gives no genre.",
+  "researched_at": "2026-12-04T22:43:30+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Neither act confidently identified; genre not in captured listing."
+  ]
+ },
  "ev_313eeb115be8": {
   "evidence": [
    {
@@ -4821,6 +4942,26 @@
   "tier": "possible",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_34a81950be17": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Get tickets on Humanitix - A Tribute to Fred Astaire hosted by The Back Room. The Back Room, 1984 Bonita Ave, Berkeley, CA 94704, USA. Sunday December 13th 2026. Find event information.",
+    "url": "https://events.humanitix.com/a-tribute-to-fred-astaire"
+   }
+  ],
+  "fingerprint": "edffb922b561",
+  "fit": 22,
+  "performers": [],
+  "reason": "A Tribute to Fred Astaire at The Back Room in Berkeley on Sunday 13 December. A songbook tribute evening; his partner may like the dance-and-musicals angle, but tribute shows are a weak fit.",
+  "researched_at": "2026-12-04T22:43:30+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Performers not named in listing."
   ]
  },
  "ev_3503948607b8": {
@@ -7651,6 +7792,42 @@
    "Players (Spencer Krenz, Scott Guberman, Broken Compass, DeadSet805, Lydia Cooley) not recognized beyond the listing."
   ]
  },
+ "ev_521b08b40443": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: with genre - alternative rock/punk | Sinister Sounds Booking | SINISTER SOUNDS PRESENTS SATURDAY DECEMBER 10TH — CHERISHA SEMI-REACTIVE IRREVRIA MOTH MAGNET — 7:00 PM DOORS / 7:30 PM SHOW ADV TIX AVAILABLE — IVY ROOM 860 San Pablo Avenue, Albany • 21+ — CHERISHA — Northern California Alt/Psych/Rock band SEMI-REACTIVE — Santa Cruz/Bay Area alt/rock band IRREVRIA — SJ/Bay Area alt rock /post punk MO",
+    "url": "https://tickets.venuepilot.com/e/moth-magnet-irrevria-semi-reactive-cherisha-2026-12-10-ivy-room-albany-88f6e2"
+   }
+  ],
+  "fingerprint": "b9972c185a1b",
+  "fit": 10,
+  "performers": [
+   {
+    "known_for": "Northern California alt/psych/rock band (listing)",
+    "name": "Cherisha",
+    "significance": "local"
+   },
+   {
+    "known_for": "Santa Cruz/Bay Area alt-rock band (listing)",
+    "name": "Semi-Reactive",
+    "significance": "local"
+   },
+   {
+    "known_for": "San Jose alt-rock/post-punk band (listing)",
+    "name": "Irrevria",
+    "significance": "local"
+   }
+  ],
+  "reason": "Cherisha, Semi-Reactive, Irrevria and Moth Magnet at the Ivy Room on 10 December. The listing describes all four as local alt-rock, psych-rock and post-punk bands, which is outside his taste.",
+  "researched_at": "2026-12-04T22:43:30+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Listing says 'Saturday December 10th' but 10 December 2026 is a Thursday; date may be wrong."
+  ]
+ },
  "ev_5254d51b280d": {
   "evidence": [
    {
@@ -7867,6 +8044,38 @@
    "Venue location unresolved by the collector."
   ]
  },
+ "ev_53fa9145ca6d": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Black Cat: Joe Warner, Dante \"Taz\" Robinson, Michael \"Tiny\" Lindsey",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "b175c71a6ba2",
+  "fit": 48,
+  "performers": [
+   {
+    "known_for": "Bay Area musician; not identified",
+    "name": "Joe Warner",
+    "significance": "local"
+   },
+   {
+    "known_for": "Bay Area musician; not identified",
+    "name": "Michael \"Tiny\" Lindsey",
+    "significance": "local"
+   }
+  ],
+  "reason": "Joe Warner, Dante \"Taz\" Robinson and Michael \"Tiny\" Lindsey at Black Cat in SF on 9 December. Earlier listings for this series called it a soul-jazz session; it is a solid groove night in a good jazz room rather than a singular date.",
+  "researched_at": "2026-12-04T22:43:30+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Series description comes from an earlier research note, not this listing.",
+   "Players not individually recognized."
+  ]
+ },
  "ev_540f8405d84d": {
   "evidence": [
    {
@@ -7948,6 +8157,26 @@
   "tier": "possible",
   "uncertainties": [
    "Primary event page not reachable this run; date, venue and lineup taken from the radar's captured listing text."
+  ]
+ },
+ "ev_552649c846b4": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Black Cat: Courtney Knott, John Palowitch, Jonah Levine, Andy McCauley, Malachi Whitson",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "c0560eb49037",
+  "fit": 42,
+  "performers": [],
+  "reason": "Courtney Knott, John Palowitch, Jonah Levine, Andy McCauley and Malachi Whitson at Black Cat in SF on 10 December. This looks like a young jazz quintet in an intimate room, but I do not recognize the players and the listing gives no context.",
+  "researched_at": "2026-12-04T22:43:30+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Players not recognized; instrumentation and leader unknown."
   ]
  },
  "ev_55799ae9e0e3": {
@@ -10651,33 +10880,33 @@
     "url": "https://www.tickettailor.com/events/fifthstreetfarms/2480835"
    }
   ],
-  "fingerprint": "576e4059ae08",
-  "fit": 45,
+  "fingerprint": "2e5f45b4473c",
+  "fit": 34,
   "performers": [
    {
-    "known_for": "violinist",
-    "name": "David Miller",
+    "known_for": "Bay Area harpsichordist and early-music director (background knowledge)",
+    "name": "Derek Tam",
     "significance": "local"
    },
    {
-    "known_for": "viola da gamba",
+    "known_for": "Bay Area cellist/gambist (background knowledge)",
     "name": "Frederic Rosselet",
     "significance": "local"
    },
    {
-    "known_for": "harpsichordist",
-    "name": "Derek Tam",
-    "significance": "local"
+    "known_for": "Violinist; not identified",
+    "name": "David Miller",
+    "significance": "none"
    }
   ],
-  "reason": "Violinist David Miller, gambist Frederic Rosselet and harpsichordist Derek Tam play 17th-century French chamber music at Fifth Street Farms in Berkeley, a tiny listening room. Period-instrument music up close is a rare format, but baroque chamber music sits outside Erik's stated core.",
-  "researched_at": "2026-11-06T22:43:42+00:00",
+  "reason": "Les Echos (David Miller, Frederic Rosselet, Derek Tam) play 17th-century French music for violin, viola da gamba and harpsichord at Fifth Street Farms. A lovely intimate early-music concert by capable Bay Area period players (background knowledge on Tam and Rosselet), but baroque chamber music sits outside his stated taste.",
+  "researched_at": "2026-12-04T22:43:30+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
-  "tier": "possible",
+  "tier": "low",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
-   "Performer backgrounds not verified."
+   "Identification of the players as Bay Area early-music regulars is background knowledge."
   ]
  },
  "ev_6c856a8e42c1": {
@@ -11391,6 +11620,37 @@
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
+ "ev_72111235e0d1": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: BASIC at Ivy Room on Dec 12, 2026",
+    "url": "https://www.jambase.com/show/basic-ivy-room-20261212"
+   }
+  ],
+  "fingerprint": "34e4816ac400",
+  "fit": 14,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Basic",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Coffin Prick",
+    "significance": "none"
+   }
+  ],
+  "reason": "BASIC and Coffin Prick at the Ivy Room in Albany on 12 December. The names and room suggest a local punk bill, but neither act is recognized and the listing gives no genre.",
+  "researched_at": "2026-12-04T22:43:30+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Neither act recognized; genre inferred only from names and venue."
+  ]
+ },
  "ev_723c5e6290de": {
   "evidence": [
    {
@@ -11870,6 +12130,37 @@
    "No genre or description captured."
   ]
  },
+ "ev_76252e3eefa7": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Mother Soki at Kilowatt at 2026-12-10T19:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43446980-mother-soki-at-kilowatt"
+   }
+  ],
+  "fingerprint": "4327e53610c9",
+  "fit": 20,
+  "performers": [
+   {
+    "known_for": "Not confidently identified",
+    "name": "Mother Soki",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Baileyrp",
+    "significance": "none"
+   }
+  ],
+  "reason": "Mother Soki with Baileyrp at Kilowatt in SF on 10 December. I cannot place either act with confidence and the listing gives no genre; Kilowatt is mainly an indie/punk bar, which suggests a poor fit.",
+  "researched_at": "2026-12-04T22:43:30+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Neither act confidently identified; genre not in captured listing."
+  ]
+ },
  "ev_762e2f34e32e": {
   "evidence": [
    {
@@ -12191,6 +12482,32 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Modúpue band lineup not captured.",
    "Rules' 'reading' penalty reflects the poetry element."
+  ]
+ },
+ "ev_78d514b293d7": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Buy Tickets on Humanitix - Black Olive Jazz: The Women...Plus One... hosted by The Back Room. The Back Room, 1984 Bonita Ave, Berkeley, CA 94704, USA. Friday December 18th 2026. Find event information.",
+    "url": "https://events.humanitix.com/black-olive-jazz-the-women-plus-one"
+   }
+  ],
+  "fingerprint": "d3ed9b501da0",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "Jazz group or presenter; not identified",
+    "name": "Black Olive Jazz",
+    "significance": "none"
+   }
+  ],
+  "reason": "A Black Olive Jazz evening billed as \"The Women...Plus One\" at The Back Room, the small Berkeley listening room, on Friday 18 December. The listing names no players, so there is no way to tell whether this is a serious improvising group or a standards night.",
+  "researched_at": "2026-12-04T22:43:30+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Performers not named in the captured listing; I do not recognize 'Black Olive Jazz' (background knowledge)."
   ]
  },
  "ev_78dc2c0143e8": {
@@ -12918,6 +13235,37 @@
    "Members beyond the two named are not identified."
   ]
  },
+ "ev_7e4dc270696d": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Strike at Great American Music Hall at 2026-12-09T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43405513-strike-at-great-american-music-hall"
+   }
+  ],
+  "fingerprint": "13e942c9a651",
+  "fit": 22,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Strike",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Romance",
+    "significance": "none"
+   }
+  ],
+  "reason": "Strike and Romance at Great American Music Hall on 9 December. I do not recognize either act from the names alone, and the captured listing gives no genre, so this needs a look before it can be judged.",
+  "researched_at": "2026-12-04T22:43:30+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Neither act recognized; genre not in captured listing."
+  ]
+ },
  "ev_7f21a59dd4e4": {
   "evidence": [
    {
@@ -13520,6 +13868,36 @@
    "No genre or performer information."
   ]
  },
+ "ev_83db4047d567": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Mom Jeans and Happy Diving at Bottom of the Hill at 2026-12-10T19:00:00-0800",
+    "url": "http://www.bottomofthehill.com/20261210.html"
+   }
+  ],
+  "fingerprint": "bd37bee092fb",
+  "fit": 12,
+  "performers": [
+   {
+    "known_for": "Bay Area emo/pop-punk band (background knowledge)",
+    "name": "Mom Jeans",
+    "significance": "local"
+   },
+   {
+    "known_for": "Bay Area fuzz/indie-rock band (background knowledge)",
+    "name": "Happy Diving",
+    "significance": "local"
+   }
+  ],
+  "reason": "Mom Jeans and Happy Diving at Bottom of the Hill on 10 December. Background knowledge: Mom Jeans is a Bay Area emo/pop-punk band and Happy Diving a fuzzy indie-rock band; neither touches his roots, jazz, hip-hop or theater interests.",
+  "researched_at": "2026-12-04T22:43:30+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_847cdb0aaf87": {
   "evidence": [
    {
@@ -13791,6 +14169,26 @@
   "uncertainties": [
    "Event page not fetched; price and format confirmed only via queue text.",
    "Date is two months out; Bird & Beckett schedules can shift."
+  ]
+ },
+ "ev_8721dd6f6d23": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Sound Room: Sinatra Saloon: A Tale & A Tune",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "f8b4c9871a50",
+  "fit": 15,
+  "performers": [],
+  "reason": "\"Sinatra Saloon: A Tale & A Tune\" at the Sound Room in Oakland on 11 December. The title reads as a Sinatra-songbook cabaret or tribute evening, which he tends to skip.",
+  "researched_at": "2026-12-04T22:43:30+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Performers not named in listing."
   ]
  },
  "ev_87301655ce44": {
@@ -14222,6 +14620,38 @@
   "tier": "low",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_89e468d069e9": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: with Zydeco, New Orleans Rhythm & Blues and Second Line Music | Doors: 6:30 Early Show: 7PM Louisiana Time Travelers: Tim Eschliman, Bruce Gordon, Ian Lamson and Luis Rodriguez plus special guest Lloyd Meadows ...playing a host of originals and essential Zydeco, New Orleans R&B, jump-blues and Mardi Gras music, formerly called the R&B&Z Band, the house band at Sonoma Speakeasy for many years of Tu",
+    "url": "https://tickets.venuepilot.com/e/motordude-zydeco-2026-12-30-ashkenaz-music-dance-community-center-berkeley-945d0c"
+   }
+  ],
+  "fingerprint": "6bba91d9c8cf",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "North Bay zydeco/New Orleans R&B band, ex-Sonoma Speakeasy house band (listing)",
+    "name": "Louisiana Time Travelers",
+    "significance": "local"
+   },
+   {
+    "known_for": "Special guest; not identified",
+    "name": "Lloyd Meadows",
+    "significance": "none"
+   }
+  ],
+  "reason": "Louisiana Time Travelers (Tim Eschliman, Bruce Gordon, Ian Lamson, Luis Rodriguez) with guest Lloyd Meadows play zydeco, New Orleans R&B, jump blues and Mardi Gras music at Ashkenaz on 30 December. The listing says they were long the house band at Sonoma Speakeasy; a fun Louisiana dance night in a good community room rather than a must-see.",
+  "researched_at": "2026-12-04T22:43:30+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Players not individually recognized.",
+   "The '-22 r&b' rules penalty misreads New Orleans R&B; the 'musical' rule match is spurious."
   ]
  },
  "ev_89f3ee29b029": {
@@ -15690,6 +16120,32 @@
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
+ "ev_9adbb64152a3": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Oliver Hazard at Rickshaw Stop at 2026-12-10T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43264478-oliver-hazard-at-rickshaw-stop"
+   }
+  ],
+  "fingerprint": "2bdfef1e3a03",
+  "fit": 38,
+  "performers": [
+   {
+    "known_for": "Ohio indie-folk trio (background knowledge)",
+    "name": "Oliver Hazard",
+    "significance": "local"
+   }
+  ],
+  "reason": "Oliver Hazard with Downey Chase at Rickshaw Stop on 10 December. Background knowledge: Oliver Hazard is an Ohio indie-folk trio with warm harmonies, pleasant but closer to radio-friendly folk-pop than to the old-time or freak-folk traditions he follows.",
+  "researched_at": "2026-12-04T22:43:30+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Downey Chase not identified."
+  ]
+ },
  "ev_9aeca3bf3f37": {
   "evidence": [
    {
@@ -15829,6 +16285,31 @@
   ],
   "reason": "Weston Estate is a young indie-pop/R&B band, with R&B singer Hojean opening, at The Independent. Pop-leaning bill outside Erik's roots, jazz, classic hip-hop and theater interests.",
   "researched_at": "2026-11-06T22:43:42+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_9bcd73d0733e": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: with Rock/Funk/Grateful Dead | Doors: 7:30 Show: 8pm Considered to be one of the rising stars of the San Francisco Bay Area music scene, Matt Lazarus continues to win new fans with his guitar playing and singing, performing regularly with jam band artists Stu Allen & Mars Hotel, Alex Jordan & Friends, Pete Sawyer & The Left Hand Monkey Wrench Gang, Jon Chi & The Pacific Syndicate, Grateful Voodoo,",
+    "url": "https://tickets.venuepilot.com/e/matt-lazarus-friends-2026-12-11-ashkenaz-music-dance-community-center-berkeley-640031"
+   }
+  ],
+  "fingerprint": "afbd37570a5b",
+  "fit": 20,
+  "performers": [
+   {
+    "known_for": "Bay Area jam-band guitarist and singer (listing)",
+    "name": "Matt Lazarus",
+    "significance": "local"
+   }
+  ],
+  "reason": "Matt Lazarus & Friends at Ashkenaz on 11 December. The listing describes rock/funk/Grateful Dead material from a guitarist who plays with Stu Allen & Mars Hotel and other Bay Area jam bands; essentially a Dead-style jam night.",
+  "researched_at": "2026-12-04T22:43:30+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "low",
@@ -16101,34 +16582,24 @@
     "url": "https://dice.fm/event/6ad56d8015438100015b99a8"
    }
   ],
-  "fingerprint": "343b17890ec1",
-  "fit": 48,
+  "fingerprint": "d637fe2cd85f",
+  "fit": 46,
   "performers": [
    {
-    "known_for": "Frontman of American Music Club, acclaimed SF songwriter (background knowledge)",
+    "known_for": "American Music Club frontman, celebrated SF songwriter (background knowledge)",
     "name": "Mark Eitzel",
     "significance": "notable"
-   },
-   {
-    "known_for": "Not identified",
-    "name": "Funeral Cake",
-    "significance": "none"
-   },
-   {
-    "known_for": "Not identified",
-    "name": "Cowboy Beauty Queen",
-    "significance": "none"
    }
   ],
-  "reason": "A long Sunday-afternoon multi-band bill at Bottom of the Hill on 27 December that includes Mark Eitzel, the acclaimed American Music Club songwriter (background knowledge), alongside many local bands. Eitzel is a significant SF songwriter, but on a nine-act holiday bill his set is likely short.",
-  "researched_at": "2026-11-14T22:43:13+00:00",
+  "reason": "A long Sunday-afternoon nine-act bill at Bottom of the Hill on 27 December that includes Mark Eitzel, the acclaimed American Music Club songwriter (background knowledge), alongside many local bands. Eitzel is a significant SF songwriter, but on a holiday bill this crowded his set is likely short.",
+  "researched_at": "2026-12-04T22:43:30+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "possible",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
-   "Bill includes TBA slots; set times and Eitzel's set length unknown.",
-   "Purpose of the bill (benefit, showcase) not stated."
+   "Eitzel's set length and slot unknown.",
+   "Other acts mostly unrecognized."
   ]
  },
  "ev_a18e6638afed": {
@@ -16160,6 +16631,32 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Kuumbwa is in Santa Cruz, about 90 minutes from Oakland."
+  ]
+ },
+ "ev_a1a566228c38": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Sound Room: Andy Amyx & Georgia",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "b1ca7f5c8617",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Andy Amyx",
+    "significance": "none"
+   }
+  ],
+  "reason": "Andy Amyx & Georgia at the Sound Room in Oakland on 10 December. I do not recognize either name and the listing gives no genre; the Sound Room books jazz, cabaret and acoustic acts, so it could be anything from standards to folk.",
+  "researched_at": "2026-12-04T22:43:30+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Performers not recognized; genre unknown."
   ]
  },
  "ev_a1b0f4baa257": {
@@ -19600,6 +20097,59 @@
    "Recurring weekly event."
   ]
  },
+ "ev_c05b7e4575e4": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: A pianist, keyboardist, producer, sound designer, and influencer, Julian \"J3PO\" Pollack perfectly embodies the energy and talent of the younger generation on the West Coast; blending the fresh sounds of electronic music, soul, and hip-hop with jazz fusion and beyond. He has recorded and performed alongside Herbie Hancock, Chris Botti, Terence Blanchard, Marcus Miller, rapper Talib Kweli, David San",
+    "url": "https://www.kuumbwajazz.org/calendar/julian-j3po-pollack-trio/"
+   }
+  ],
+  "fingerprint": "8bf3e93b26c0",
+  "fit": 48,
+  "performers": [
+   {
+    "known_for": "LA keyboardist/producer blending jazz fusion, soul and hip-hop (listing)",
+    "name": "Julian \"J3PO\" Pollack",
+    "significance": "local"
+   }
+  ],
+  "reason": "Keyboardist Julian \"J3PO\" Pollack brings a trio to Kuumbwa in Santa Cruz on 29 April 2027; the listing credits him with work alongside Herbie Hancock, Terence Blanchard, Marcus Miller and Talib Kweli. Kuumbwa is a great intimate jazz room, but this is groove-and-fusion keyboard jazz rather than adventurous improvisation, and Santa Cruz is a long trip from Oakland.",
+  "researched_at": "2026-12-04T22:43:30+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Talib Kweli is only a past credit, not on this bill.",
+   "Santa Cruz is roughly 75 miles from Oakland."
+  ]
+ },
+ "ev_c064f765da35": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Starry Plough: Margie Turner and the Outback Blues Band",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "5d47b22dad43",
+  "fit": 25,
+  "performers": [
+   {
+    "known_for": "Local blues band; not identified",
+    "name": "Margie Turner and the Outback Blues Band",
+    "significance": "local"
+   }
+  ],
+  "reason": "Margie Turner and the Outback Blues Band at the Starry Plough in Berkeley on 11 December. This reads as a local blues bar band; nothing in the listing points to a distinctive roots act.",
+  "researched_at": "2026-12-04T22:43:30+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Band not recognized."
+  ]
+ },
  "ev_c0e722a908d4": {
   "evidence": [
    {
@@ -19817,6 +20367,38 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Genre inferred only from the calendar that lists it."
+  ]
+ },
+ "ev_c29a92bf5a13": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Freight: Bobby McFerrin and MOTION: Circlesongs (noon)",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "71691b60aa6c",
+  "fit": 60,
+  "performers": [
+   {
+    "known_for": "Vocal improviser, Circlesongs (background knowledge)",
+    "name": "Bobby McFerrin",
+    "significance": "major"
+   },
+   {
+    "known_for": "Vocal ensemble; not identified",
+    "name": "MOTION",
+    "significance": "none"
+   }
+  ],
+  "reason": "Bobby McFerrin leads a noon Circlesongs session with MOTION at the Freight on Monday 7 December. Background knowledge: McFerrin is a ten-time Grammy-winning vocal improviser, and Circlesongs are improvised, largely participatory group-singing pieces, so this may be closer to a sing-along session than a concert; a midday Monday slot limits it.",
+  "researched_at": "2026-12-04T22:43:30+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Format (concert vs participatory session) unclear.",
+   "Appears to be a recurring series at the Freight."
   ]
  },
  "ev_c30ac312a9bf": {
@@ -20631,6 +21213,38 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Style of Howie's Persuasion not stated."
+  ]
+ },
+ "ev_ca20d91cd6a0": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Jessica Lea Mayfield at Rickshaw Stop at 2026-12-09T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43323105-jessica-lea-mayfield-at-rickshaw-stop"
+   }
+  ],
+  "fingerprint": "5c45e1bc0f5c",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "Ohio alt-country/indie singer-songwriter, bluegrass family roots (background knowledge)",
+    "name": "Jessica Lea Mayfield",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Horsepower",
+    "significance": "none"
+   }
+  ],
+  "reason": "Jessica Lea Mayfield with Horsepower at Rickshaw Stop on 9 December. Background knowledge: Mayfield is an Ohio singer-songwriter who started in her family's bluegrass band and broke out with Dan Auerbach-produced dark alt-country, later turning toward grungier rock; a small-room chance to see a distinctive Americana-adjacent voice.",
+  "researched_at": "2026-12-04T22:43:30+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Current sound may lean rock rather than country-folk (background knowledge).",
+   "Horsepower not identified."
   ]
  },
  "ev_cadee8918518": {
