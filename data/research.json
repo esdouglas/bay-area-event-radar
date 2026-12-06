@@ -4068,6 +4068,44 @@
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
+ "ev_2bbe8a1704be": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (no description captured; listing title: Lee-Ann and Pat Curren w/ Future Twin – Santa Rosa)",
+    "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000Es72rMAB"
+   }
+  ],
+  "fingerprint": "4981735afa1c",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Pro surfer and musician (background knowledge, low confidence)",
+    "name": "Lee-Ann Curren",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified as a musician",
+    "name": "Pat Curren",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Future Twin",
+    "significance": "none"
+   }
+  ],
+  "reason": "Lee-Ann and Pat Curren with Future Twin at The Lost Church in Santa Rosa. (Background knowledge: the Curren name is a famous surfing family and Lee-Ann Curren is a pro surfer who also makes music.) The musical style is not described and Santa Rosa is a long drive from Oakland.",
+  "researched_at": "2026-12-06T22:43:28+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No description captured; style and which Pat Curren this is are unknown.",
+   "Future Twin not identified.",
+   "Santa Rosa, about 90 minutes from Oakland."
+  ]
+ },
  "ev_2bd09dd1f5e6": {
   "evidence": [
    {
@@ -4790,6 +4828,34 @@
    "Not a performance; only of interest if he wants to play."
   ]
  },
+ "ev_31bed609d77e": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (no description captured; listing title: Tomaseen Foley's A Celtic Christmas)",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "485323529706",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "Irish storyteller who leads the touring A Celtic Christmas show (background knowledge)",
+    "name": "Tomaseen Foley",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Tomaseen Foley's A Celtic Christmas at the United Irish Cultural Center in SF. (Background knowledge: a long-running touring holiday show built around Irish storyteller Tomaseen Foley with traditional musicians and step dancers.) Real Irish traditional music in a community hall, though it is a polished seasonal show rather than a session.",
+  "researched_at": "2026-12-06T22:43:28+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Listing captured by heuristic text extraction with no description; venue resolved only as 'UICC'.",
+   "Musician lineup for this year not known.",
+   "Background knowledge of the show's format may be out of date."
+  ]
+ },
  "ev_31da1181f9de": {
   "evidence": [
    {
@@ -5459,6 +5525,26 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Venue town not stated in the listing."
+  ]
+ },
+ "ev_36c83c551db8": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Starry Plough: Free Funk Glory Jams",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "2fc3853cfd96",
+  "fit": 20,
+  "performers": [],
+  "reason": "Free Funk Glory Jams, a recurring open funk jam at the Starry Plough. A casual jam night rather than a featured performance, and funk is outside his core.",
+  "researched_at": "2026-12-06T22:43:28+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Recurring nature inferred from many matching listings in the repo."
   ]
  },
  "ev_36cddb0263d0": {
@@ -8043,6 +8129,32 @@
    "Worth upgrading only if Erik plays and wants a jam."
   ]
  },
+ "ev_5277537eda50": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Thee Stork Club: Early Moods, Vorlust, Owl",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "530856b76286",
+  "fit": 10,
+  "performers": [
+   {
+    "known_for": "LA doom metal band (background knowledge)",
+    "name": "Early Moods",
+    "significance": "none"
+   }
+  ],
+  "reason": "Early Moods, Vorlust and Owl at Thee Stork Club. (Background knowledge: Early Moods is a Los Angeles doom/heavy metal band.) Heavy metal is well outside his taste.",
+  "researched_at": "2026-12-06T22:43:28+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Early Moods identification from background knowledge; Vorlust and Owl not identified."
+  ]
+ },
  "ev_529b1294010b": {
   "evidence": [
    {
@@ -8346,6 +8458,33 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "I do not recognize the performer; judged from the listing text only."
+  ]
+ },
+ "ev_543df6664a52": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Tickets: $15 advance / $20 day of show. Gabe's music <span>(indie-folk/indie-pop) </span>carries a thread of reminiscence and introspection through candid lyrics, hooky melodies, vivid imagery and emotion from start to finish.",
+    "url": "https://littlehillelcerrito.com/events/"
+   }
+  ],
+  "fingerprint": "424f2b255af4",
+  "fit": 32,
+  "performers": [
+   {
+    "known_for": "Indie-folk/indie-pop singer-songwriter (per listing)",
+    "name": "Gabe Quinn",
+    "significance": "none"
+   }
+  ],
+  "reason": "Gabe Quinn, an indie-folk/indie-pop songwriter, plays Little Hill Lounge in El Cerrito ($15 advance). The listing describes hooky, introspective singer-songwriter material, which is pleasant but outside his old-time, psych-folk and improvised core.",
+  "researched_at": "2026-12-06T22:43:28+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "I do not recognize Gabe Quinn; judged from the listing's own genre description.",
+   "Date is June 2027, far out."
   ]
  },
  "ev_54b662dca924": {
@@ -9491,6 +9630,26 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Only title and venue captured; format inferred from the title.",
    "Band and repertoire unknown."
+  ]
+ },
+ "ev_5c54c04a647a": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Starry Plough: Irish Céili (\"KAY-LEE\") Dance with live band",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "7d3497e62f00",
+  "fit": 30,
+  "performers": [],
+  "reason": "A participatory Irish céilí dance with a live band at the Starry Plough on a Monday. Traditional music is involved, but this is a social dance night (closer to a class/dance) rather than a show to sit and listen to.",
+  "researched_at": "2026-12-06T22:43:28+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Band not named."
   ]
  },
  "ev_5ca03923f72d": {
@@ -11070,13 +11229,13 @@
     "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
    }
   ],
-  "fingerprint": "bc7cac418cb2",
-  "fit": 35,
+  "fingerprint": "39941a363d52",
+  "fit": 42,
   "performers": [
    {
-    "known_for": "Bay Area jazz/soul vocalist (background knowledge, not verified)",
+    "known_for": "Not identified; likely the featured vocalist",
     "name": "Courtney Knott",
-    "significance": "local"
+    "significance": "none"
    },
    {
     "known_for": "Not identified",
@@ -11099,14 +11258,15 @@
     "significance": "none"
    }
   ],
-  "reason": "Black Cat holiday soul/jazz residency with vocalist Courtney Knott and a band (Palowitch, Levine, McCauley, Whitson); the same lineup is listed Dec 10 through 13 at Black Cat SF. (Background knowledge: Knott is a Bay Area jazz and soul singer; the others are not identified.) Polished supper-club holiday set rather than the adventurous improvised jazz he seeks, so a low priority.",
-  "researched_at": "2026-12-05T22:43:13+00:00",
+  "reason": "A holiday-themed 'Soulful Sleigh Ride' set at Black Cat in the Tenderloin with Courtney Knott, John Palowitch, Jonah Levine, Andy McCauley and Malachi Whitson. Black Cat is a supper-club jazz room, so this is likely a jazz/soul holiday revue rather than an adventurous improvised set.",
+  "researched_at": "2026-12-06T22:43:28+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
-  "tier": "low",
+  "tier": "unknown",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
-   "Duplicate night of the Dec 10 to 13 run; same lineup."
+   "I do not recognize the performers; the lineup roles (vocals, keys, bass, drums) are not stated.",
+   "Holiday-revue format inferred from the title only."
   ]
  },
  "ev_6a19cce3c191": {
@@ -11864,6 +12024,42 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Time and program not listed."
+  ]
+ },
+ "ev_7195bd700f17": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Hotel Utah: Blue Wings, Tropishere, Transient Ghosts",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "91033fb52460",
+  "fit": 25,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Blue Wings",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Tropishere",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Transient Ghosts",
+    "significance": "none"
+   }
+  ],
+  "reason": "Blue Wings, Tropishere and Transient Ghosts at Hotel Utah. I do not recognize any of these acts and the listing gives no genre.",
+  "researched_at": "2026-12-06T22:43:28+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No acts recognized; genre unknown."
   ]
  },
  "ev_719acee15572": {
@@ -12799,6 +12995,26 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "The queue date is 2027-03-13 but the URL slug says 2026-03-13; this may be a past event with a mis-inferred year. Check before treating it as upcoming.",
    "The rules hit 'ballet' and 'trio' look like false keyword matches; this is a quartet with no dance."
+  ]
+ },
+ "ev_780751da6087": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Make Out Room: Gibbsmo Annual Craptacular",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "585fb50a3da3",
+  "fit": 20,
+  "performers": [],
+  "reason": "Gibbsmo Annual Craptacular at the Make Out Room. The name suggests a recurring party or variety night rather than a concert he would seek out.",
+  "researched_at": "2026-12-06T22:43:28+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No description; format inferred from the title only."
   ]
  },
  "ev_780c6518418a": {
@@ -14507,6 +14723,27 @@
    "Rules score inflated by 'jazz' and 'legendary' keywords."
   ]
  },
+ "ev_86de7c90ba05": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (no description captured; listing title: Harp guitar and fingerstyle virtuoso in concert)",
+    "url": "https://www.hillsideclub.org/hillsideechoes"
+   }
+  ],
+  "fingerprint": "526339a537c0",
+  "fit": 48,
+  "performers": [],
+  "reason": "An unnamed 'harp guitar and fingerstyle virtuoso' plays the Hillside Club in Berkeley in January. The Hillside Club is a lovely intimate hall, but the performer is not named in what the collector captured, so fit depends entirely on who it is.",
+  "researched_at": "2026-12-06T22:43:28+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Performer name missing from the captured listing (heuristic text extraction).",
+   "Acoustic fingerstyle can range from new-age to deep American primitive; style unknown."
+  ]
+ },
  "ev_8708bef5fffe": {
   "evidence": [
    {
@@ -15156,6 +15393,33 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Only of interest if he plays bluegrass himself, which is not known."
+  ]
+ },
+ "ev_8a25fa7b83f7": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: with genre - americana, cosmic country, jam | ivy room presents | ivy room presents — TUESDAY DECEMBER 22ND — RYAN MacNeill & The Big Deal — 7:00pm doors / 7:30pm show — IVY ROOM | 21+ — Ryan MacNeill and The Big Deal — Cosmic Country from Oakland, California.",
+    "url": "https://ivyroom.com/"
+   }
+  ],
+  "fingerprint": "85774daeffb8",
+  "fit": 52,
+  "performers": [
+   {
+    "known_for": "Oakland cosmic country band (per listing)",
+    "name": "Ryan MacNeill & The Big Deal",
+    "significance": "local"
+   }
+  ],
+  "reason": "Ryan MacNeill & The Big Deal, an Oakland band billing itself as cosmic country, play a Tuesday show at the Ivy Room in Albany. Cosmic country sits right on the countercultural-Americana edge of his taste and the room is small and close to home. I do not know this band beyond the listing, so this is a local-scene bet rather than a must-see.",
+  "researched_at": "2026-12-06T22:43:28+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "I do not recognize Ryan MacNeill or The Big Deal from background knowledge; quality and style are judged only from the listing's genre tags (americana, cosmic country, jam).",
+   "The 'jam' tag could mean jam-band leanings rather than Gram Parsons style country."
   ]
  },
  "ev_8a267964e227": {
@@ -16663,6 +16927,42 @@
    "YouTube history is background knowledge."
   ]
  },
+ "ev_9b90b8b8de00": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Thee Stork Club: Rabbit, Queen And I, CuVaBimo",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "8c67996f4c5c",
+  "fit": 25,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Rabbit",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Queen And I",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "CuVaBimo",
+    "significance": "none"
+   }
+  ],
+  "reason": "Rabbit, Queen And I and CuVaBimo at Thee Stork Club in Oakland. The listing is just band names and I do not recognize any of them; Stork Club mostly books punk and indie.",
+  "researched_at": "2026-12-06T22:43:28+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "I do not recognize any act; genre unknown."
+  ]
+ },
  "ev_9bccde609469": {
   "evidence": [
    {
@@ -18088,6 +18388,26 @@
    "Program, performers and whether it is a family event are not in the listing."
   ]
  },
+ "ev_a91b1ff589c7": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (no description captured; listing title: Winter Spectacular, Party + Fundraiser – Santa Rosa)",
+    "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000EZFddMAH"
+   }
+  ],
+  "fingerprint": "91345b316ea2",
+  "fit": 15,
+  "performers": [],
+  "reason": "A Winter Spectacular party and fundraiser at The Lost Church in Santa Rosa. A benefit party, no named performers, and a long drive from Oakland.",
+  "researched_at": "2026-12-06T22:43:28+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No description or lineup captured."
+  ]
+ },
  "ev_a931c01bcd44": {
   "evidence": [
    {
@@ -18565,6 +18885,26 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "How deep into son and folkloric repertoire the set goes."
+  ]
+ },
+ "ev_ad99c3cc8d92": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Public Works: The Ruckus Revival presents Blitzmas",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "2566ca3d5760",
+  "fit": 12,
+  "performers": [],
+  "reason": "The Ruckus Revival presents Blitzmas at Public Works. This reads as a themed holiday dance/DJ party; the 'revival' keyword that scored it as theater is a false match.",
+  "researched_at": "2026-12-06T22:43:28+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No description; format inferred from the title and venue (Public Works is a club)."
   ]
  },
  "ev_adb9bc68837b": {
@@ -19818,6 +20158,33 @@
    "Solo or with guests not stated"
   ]
  },
+ "ev_b8fdd113b99a": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (no description captured; listing title: Jenner Fox Band)",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "a1505af24c8c",
+  "fit": 46,
+  "performers": [
+   {
+    "known_for": "Bay Area folk/Americana songwriter (background knowledge, low confidence)",
+    "name": "Jenner Fox",
+    "significance": "local"
+   }
+  ],
+  "reason": "Jenner Fox Band at Freight & Salvage. (Background knowledge, low confidence: Jenner Fox is a Bay Area folk/Americana singer-songwriter.) A pleasant local folk-rock night at his favorite kind of room, but nothing in the listing points to old-time, psych-folk or a special occasion.",
+  "researched_at": "2026-12-06T22:43:28+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No description captured; listing from the SFFMC community calendar.",
+   "My identification of Jenner Fox is low-confidence background knowledge."
+  ]
+ },
  "ev_b911249d32be": {
   "evidence": [
    {
@@ -19889,6 +20256,43 @@
   "uncertainties": [
    "Primary Bottom of the Hill and DICE pages not fetched",
    "Part of a West Coast tour (search results show Mill Valley Nov 6, Sacramento Nov 10 and Moe's Alley dates), so other Bay Area options may exist"
+  ]
+ },
+ "ev_b9bead247c4a": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Hotel Utah: Sara Rodenberg, Essence Goldman, Rebecca Chapa",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "1c95fece2d80",
+  "fit": 32,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Sara Rodenberg",
+    "significance": "none"
+   },
+   {
+    "known_for": "SF singer-songwriter (background knowledge, low confidence)",
+    "name": "Essence Goldman",
+    "significance": "local"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Rebecca Chapa",
+    "significance": "none"
+   }
+  ],
+  "reason": "Singer-songwriter bill at Hotel Utah: Sara Rodenberg, Essence Goldman and Rebecca Chapa. (Background knowledge, low confidence: Essence Goldman is an SF singer-songwriter with a soul-folk sound.) A pleasant local songwriter night without the roots or improvisational hook he looks for.",
+  "researched_at": "2026-12-06T22:43:28+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "I do not recognize Sara Rodenberg or Rebecca Chapa.",
+   "Essence Goldman identification is low-confidence background knowledge."
   ]
  },
  "ev_b9bfbded5bc5": {
@@ -20974,6 +21378,32 @@
    "No description captured; genre unknown."
   ]
  },
+ "ev_c42d35ed177a": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Rickshaw Stop: Bree Runway",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "d30b4270d2c9",
+  "fit": 28,
+  "performers": [
+   {
+    "known_for": "London rapper/pop artist (background knowledge)",
+    "name": "Bree Runway",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Bree Runway at Rickshaw Stop. (Background knowledge: a London rapper and pop artist with a high-gloss, genre-mixing sound.) Contemporary pop-rap, far from the golden-age and Bay Area underground hip-hop he likes.",
+  "researched_at": "2026-12-06T22:43:28+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Identification from background knowledge; listing text is just the name."
+  ]
+ },
  "ev_c45df7a54d0c": {
   "evidence": [
    {
@@ -21118,6 +21548,33 @@
   "tier": "low",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_c61f6cdca1af": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Lorraine Hansberry Theatre presents Soulful Christmas",
+    "url": "https://magictheatre.org/calendar/a-rashomon-j2a8z"
+   }
+  ],
+  "fingerprint": "476fba0bbc89",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "SF Black theater company (background knowledge)",
+    "name": "Lorraine Hansberry Theatre",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Lorraine Hansberry Theatre's Soulful Christmas, staged at the Magic Theatre at Fort Mason. (Background knowledge: Lorraine Hansberry Theatre is SF's leading Black theater company and Soulful Christmas is its long-running holiday music-and-theater revue.) A seasonal tradition rather than a major play, but a good pick for his partner's love of musical theater.",
+  "researched_at": "2026-12-06T22:43:28+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "The captured URL points to a different Magic Theatre page (a-rashomon), so the date and booking details are especially unverified.",
+   "Cast and format for this year unknown."
   ]
  },
  "ev_c65173ac3ba4": {
@@ -21270,29 +21727,30 @@
     "url": "https://www.bgsignal.com/concerts--festivals.html"
    }
   ],
-  "fingerprint": "b0e13e2852b5",
-  "fit": 55,
+  "fingerprint": "e755f229cb97",
+  "fit": 62,
   "performers": [
    {
-    "known_for": "Not identified",
-    "name": "Deep Thicket Band",
-    "significance": "none"
+    "known_for": "Band releasing an album; listed on a bluegrass calendar",
+    "name": "Deep Thicket",
+    "significance": "local"
    },
    {
-    "known_for": "Bay Area bluegrass mandolinist (background knowledge)",
+    "known_for": "Bay Area bluegrass musician (background knowledge, low confidence)",
     "name": "Scott Gates",
     "significance": "local"
    }
   ],
-  "reason": "Deep Thicket Band and mandolinist Scott Gates play The Lost Church in SF on Dec 17, as listed by the Bluegrass Signal calendar. (Background knowledge: Gates is a young Bay Area bluegrass mandolinist who has played with AJ Lee & Blue Summit.) Good young bluegrass picking in a tiny room; I could not identify Deep Thicket Band.",
-  "researched_at": "2026-12-01T22:44:04+00:00",
+  "reason": "Album-release show for Deep Thicket (listed as Deep Thicket Dwellers / Deep Thicket Band) with Scott Gates at The Lost Church in San Francisco, flagged by the Bluegrass Signal calendar. A bluegrass/string-band record release in a tiny church-turned-venue is squarely his kind of night, though I cannot vouch for the band itself.",
+  "researched_at": "2026-12-06T22:43:28+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "possible",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
-   "Deep Thicket Band not identified.",
-   "Start time not in the listing."
+   "I do not recognize Deep Thicket; the band name differs between sources (Dwellers vs Band).",
+   "Scott Gates: I believe (background knowledge, low confidence) he is a Bay Area bluegrass mandolin player and songwriter; not confirmed.",
+   "The Lost Church has both SF and Santa Rosa rooms; listing says SF."
   ]
  },
  "ev_c74c10588850": {
@@ -23809,6 +24267,38 @@
    "Web searches found no coverage of this revue"
   ]
  },
+ "ev_ddc30c8816f0": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Buy Tickets on Humanitix - Celine Kang Quartet, Waldner Kalb/Basom hosted by The Back Room. The Back Room, 1984 Bonita Ave, Berkeley, CA 94704, USA. Tuesday December 22nd 2026. Find event information.",
+    "url": "https://events.humanitix.com/celine-kang-quartet"
+   }
+  ],
+  "fingerprint": "3b100fb21b33",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Celine Kang Quartet",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Waldner Kalb/Basom",
+    "significance": "none"
+   }
+  ],
+  "reason": "Celine Kang Quartet shares a bill with Waldner Kalb/Basom at The Back Room in Berkeley on a Tuesday. The Back Room is an intimate listening room that often books jazz and creative music, but the listing gives no genre or background for either act.",
+  "researched_at": "2026-12-06T22:43:28+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "I do not recognize Celine Kang or Waldner Kalb/Basom; the listing does not say what music this is.",
+   "Worth a quick look at the ticket page to see whether this is improvised jazz."
+  ]
+ },
  "ev_dddf8f6141dc": {
   "evidence": [
    {
@@ -24559,6 +25049,33 @@
    "Band not identified."
   ]
  },
+ "ev_e31dad7c6176": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (no description captured; listing title: Pascal Zuta)",
+    "url": "https://littlehillelcerrito.com/events/"
+   }
+  ],
+  "fingerprint": "7698807ec9ed",
+  "fit": 40,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Pascal Zuta",
+    "significance": "none"
+   }
+  ],
+  "reason": "Pascal Zuta plays Little Hill Lounge in El Cerrito in February 2027. The listing carries no description, and I do not recognize the name, so there is nothing to judge fit on yet.",
+  "researched_at": "2026-12-06T22:43:28+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No description captured; genre unknown.",
+   "I do not recognize Pascal Zuta."
+  ]
+ },
  "ev_e33c49dcdb87": {
   "evidence": [
    {
@@ -25149,6 +25666,39 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "No performers or description captured."
+  ]
+ },
+ "ev_eb4cd7e65a93": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Swedish American Hall: WHY?, Kitty Ray",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "ff1570f2ceff",
+  "fit": 64,
+  "performers": [
+   {
+    "known_for": "Anticon-born rap/indie-folk project (background knowledge)",
+    "name": "WHY? (Yoni Wolf)",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Kitty Ray",
+    "significance": "none"
+   }
+  ],
+  "reason": "WHY? with Kitty Ray at Swedish American Hall. (Background knowledge: WHY? is Yoni Wolf's project, which came out of the Bay Area Anticon underground hip-hop collective alongside cLOUDDEAD, mixing half-rapped lyrics with indie-folk and psych textures.) A cult act with Bay Area underground hip-hop roots in one of SF's best small rooms; more indie than classic hip-hop, but a real crossover with his taste.",
+  "researched_at": "2026-12-06T22:43:28+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Listing text is only the names; identification of WHY? is background knowledge.",
+   "Kitty Ray not identified.",
+   "Current lineup and tour context unknown."
   ]
  },
  "ev_eb8b74842789": {
@@ -25999,6 +26549,42 @@
    "Genre unknown."
   ]
  },
+ "ev_f5b633f9aef7": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Thee Stork Club: Lapses, Fake Your Own Death, Minds Without A Face",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "a74320bc7ca2",
+  "fit": 15,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Lapses",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Fake Your Own Death",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Minds Without A Face",
+    "significance": "none"
+   }
+  ],
+  "reason": "Lapses, Fake Your Own Death and Minds Without A Face at Thee Stork Club. I do not recognize these bands and the listing gives no genre, though the names suggest punk or heavy music.",
+  "researched_at": "2026-12-06T22:43:28+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No acts recognized; genre guessed from band names only."
+  ]
+ },
  "ev_f5cfc0352660": {
   "evidence": [
    {
@@ -26547,6 +27133,27 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Rules theater match on 'premiere' is spurious.",
    "Long drive to West Marin."
+  ]
+ },
+ "ev_f8cb8baf9d13": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (no description captured; listing title: Berkeley Balkan Bacchanal!)",
+    "url": "https://thestarryplough.com/event/berkeley-balkan-bacchanal-28/the-starry-plough-pub/california/"
+   }
+  ],
+  "fingerprint": "b19179d3d237",
+  "fit": 50,
+  "performers": [],
+  "reason": "Berkeley Balkan Bacchanal, a recurring Balkan music and dance night at the Starry Plough (the URL suggests this is roughly the 28th edition). It is a lively traditional-music party rather than a concert, and fits his taste for unusual traditional music in a neighborhood room.",
+  "researched_at": "2026-12-06T22:43:28+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Listing has no description or lineup; the bands playing are not named.",
+   "Recurring-series nature inferred from the URL slug (berkeley-balkan-bacchanal-28)."
   ]
  },
  "ev_f961e71e21f9": {
@@ -27156,6 +27763,38 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Identification of AJ Frankel comes from an earlier research entry and is itself inference.",
    "Lineup and price not listed."
+  ]
+ },
+ "ev_ffdda5d579fe": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (no description captured; listing title: Tuck and Patti)",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "75beaad3efe6",
+  "fit": 60,
+  "performers": [
+   {
+    "known_for": "Virtuoso jazz guitarist (background knowledge)",
+    "name": "Tuck Andress",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Jazz vocalist, Tuck & Patti (background knowledge)",
+    "name": "Patti Cathcart",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Tuck & Patti, the Bay Area guitar-and-voice duo of Tuck Andress and Patti Cathcart, at Freight & Salvage. (Background knowledge: together since the late 1970s, known from their Windham Hill records; Tuck is a remarkable solo jazz guitarist.) A warm, virtuosic intimate-room jazz duo, though more polished vocal jazz than the adventurous improvised side of his taste.",
+  "researched_at": "2026-12-06T22:43:28+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No description captured; listing from the SFFMC community calendar.",
+   "Likely a holiday-season show; setlist unknown."
   ]
  },
  "ev_ffe4b925a214": {
