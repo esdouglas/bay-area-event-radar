@@ -1,8 +1,107 @@
 {
- "backlog": 1039,
+ "backlog": 1015,
  "count": 40,
- "generated_at": "2026-12-05T22:46:32+00:00",
+ "generated_at": "2026-12-06T21:26:41+00:00",
  "items": [
+  {
+   "city": "Albany",
+   "date": "2026-12-22",
+   "description": "with genre - americana, cosmic country, jam | ivy room presents | ivy room presents — TUESDAY DECEMBER 22ND — RYAN MacNeill & The Big Deal — 7:00pm doors / 7:30pm show — IVY ROOM | 21+ — Ryan MacNeill and The Big Deal — Cosmic Country from Oakland, California.",
+   "fingerprint": "85774daeffb8",
+   "id": "ev_8a25fa7b83f7",
+   "other_urls": [],
+   "rules_score": 72.5,
+   "rules_tier": "strong",
+   "start": "2026-12-22T19:30:00-08:00",
+   "title": "Ryan MacNeill & The Big Deal",
+   "url": "https://ivyroom.com/",
+   "venue": "Ivy Room",
+   "why_rules": [
+    "roots_psych: cosmic country (+26)",
+    "roots_adjacent: americana, country (+12)",
+    "intimate room: Ivy Room (+14)"
+   ]
+  },
+  {
+   "city": "Berkeley",
+   "date": "2026-12-22",
+   "description": "Buy Tickets on Humanitix - Celine Kang Quartet, Waldner Kalb/Basom hosted by The Back Room. The Back Room, 1984 Bonita Ave, Berkeley, CA 94704, USA. Tuesday December 22nd 2026. Find event information.",
+   "fingerprint": "3b100fb21b33",
+   "id": "ev_ddc30c8816f0",
+   "other_urls": [],
+   "rules_score": 50.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-22T19:00:00-08:00",
+   "title": "Celine Kang Quartet, Waldner Kalb/Basom",
+   "url": "https://events.humanitix.com/celine-kang-quartet",
+   "venue": "The Back Room",
+   "why_rules": [
+    "intimate room: The Back Room (+14)",
+    "booking signal: The Back Room (+8)",
+    "listed by a taste-aligned calendar (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2026-12-11",
+   "description": "Black Cat: Courtney Knott, John Palowitch, Jonah Levine, Andy McCauley, Malachi Whitson",
+   "fingerprint": "39941a363d52",
+   "id": "ev_6a183631bd1c",
+   "other_urls": [
+    "https://blackcatsf.turntabletickets.com/shows/13400/2026-12-11"
+   ],
+   "rules_score": 53.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-11T00:00:00-08:00",
+   "title": "Soulful Sleigh Ride featuring Courtney Knott, John Palowitch, Jonah Levine, Andy McCauley, Malachi Whitson",
+   "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/",
+   "venue": "Black Cat SF",
+   "why_rules": [
+    "intimate room: Black Cat SF (+14)",
+    "listed by a taste-aligned calendar (+12)",
+    "2 independent sources (+4)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2026-12-17",
+   "description": "Dec. 17: Deep Thicket Band; Scott Gates - The Lost Church, SF",
+   "fingerprint": "e755f229cb97",
+   "id": "ev_c744cc314935",
+   "other_urls": [
+    "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000E71H3MAJ"
+   ],
+   "rules_score": 45.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-17T00:00:00-08:00",
+   "title": "Deep Thicket Dwellers (Album Release) w/ Scott Gates – SF",
+   "url": "https://www.bgsignal.com/concerts--festivals.html",
+   "venue": "The Lost Church, SF",
+   "why_rules": [
+    "listed by a taste-aligned calendar (+18)",
+    "2 independent sources (+4)"
+   ]
+  },
+  {
+   "city": "El Cerrito",
+   "date": "2027-06-04",
+   "description": "Tickets: $15 advance / $20 day of show. Gabe's music <span>(indie-folk/indie-pop) </span>carries a thread of reminiscence and introspection through candid lyrics, hooky melodies, vivid imagery and emotion from start to finish.",
+   "fingerprint": "424f2b255af4",
+   "id": "ev_543df6664a52",
+   "other_urls": [],
+   "rules_score": 60.0,
+   "rules_tier": "strong",
+   "start": "2027-06-04T21:00:00-07:00",
+   "title": "Gabe Quinn",
+   "url": "https://littlehillelcerrito.com/events/",
+   "venue": "Little Hill Lounge",
+   "why_rules": [
+    "roots_adjacent: folk (+10)",
+    "intimate room: Little Hill Lounge (+14)",
+    "booking signal: Little Hill Lounge (+8)",
+    "listed by a taste-aligned calendar (+8)"
+   ]
+  },
   {
    "city": "Berkeley",
    "date": "2026-12-19",
@@ -667,108 +766,6 @@
     "intimate room: Kilowatt (+14)",
     "listed by a taste-aligned calendar (+12)",
     "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2026-12-13",
-   "description": "The Lost Church: Nina + Dani present: Church Camp",
-   "fingerprint": "5f6213626aff",
-   "id": "ev_e42a3f021ed6",
-   "other_urls": [
-    "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000E8EXDMA3"
-   ],
-   "rules_score": 36.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-13T00:00:00-08:00",
-   "title": "Nina + Dani present: Church Camp – San Francisco",
-   "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/",
-   "venue": "The Lost Church",
-   "why_rules": [
-    "noise_other: camp (-25)",
-    "intimate room: The Lost Church (+14)",
-    "booking signal: The Lost Church (+8)",
-    "listed by a taste-aligned calendar (+12)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-13",
-   "description": "Thee Stork Club: Media Jeweler, Hundred Bliss, Marbled Eye, Gumby's Junk",
-   "fingerprint": "2b0c9bead1d2",
-   "id": "ev_e995bb6e0fa9",
-   "other_urls": [],
-   "rules_score": 49.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-13T00:00:00-08:00",
-   "title": "Media Jeweler, Hundred Bliss, Marbled Eye, Gumby's Junk",
-   "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/",
-   "venue": "Thee Stork Club",
-   "why_rules": [
-    "intimate room: Thee Stork Club (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "Berkeley",
-   "date": "2026-12-10",
-   "description": "Victor Wooten at UC Theatre at 2026-12-10T20:00:00-0800",
-   "fingerprint": "beeaad5fec1c",
-   "id": "ev_094478db1d9e",
-   "other_urls": [
-    "https://www.theuctheatre.org/shows/victor-wooten-10-dec",
-    "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
-   ],
-   "rules_score": 43.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-10T20:00:00-08:00",
-   "title": "Victor Wooten and The Wooten Brothers",
-   "url": "https://www.songkick.com/concerts/43304903-victor-wooten-at-uc-theatre",
-   "venue": "The UC Theatre",
-   "why_rules": [
-    "listed by a taste-aligned calendar (+12)",
-    "3 independent sources (+8)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-02-20",
-   "description": "Jim Peterson, woodwinds; Annalise Zamula, woodwinds; Bill Noertker, bass",
-   "fingerprint": "51382ddd826b",
-   "id": "ev_908c221068ae",
-   "other_urls": [],
-   "rules_score": 47.0,
-   "rules_tier": "inventory",
-   "start": "2027-02-20T19:30:00-08:00",
-   "title": "Trio Pezano: Noertker / Peterson / Zamula",
-   "url": "https://birdbeckett.com/event/trio-pezano_2027-02-20/",
-   "venue": "Bird & Beckett",
-   "why_rules": [
-    "intimacy: trio (+5)",
-    "intimate room: Bird & Beckett (+14)",
-    "booking signal: Bird & Beckett (+8)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2026-12-10",
-   "description": "Strawberry Guy at The Fillmore at 2026-12-10T20:00:00-0800",
-   "fingerprint": "8fd67f6975c4",
-   "id": "ev_a5620129eb93",
-   "other_urls": [
-    "https://www.ticketmaster.com/strawberry-guy-san-francisco-california-12-10-2026/event/1C0064B4B64E3F1B",
-    "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
-   ],
-   "rules_score": 43.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-10T20:00:00-08:00",
-   "title": "Strawberry Guy, Jean-Luc Eldenwood",
-   "url": "https://www.songkick.com/concerts/43236463-strawberry-guy-at-fillmore",
-   "venue": "The Fillmore",
-   "why_rules": [
-    "listed by a taste-aligned calendar (+12)",
-    "3 independent sources (+8)"
    ]
   }
  ]
