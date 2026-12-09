@@ -211,6 +211,32 @@
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
+ "ev_02dc2e138170": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Kat Robichaud presents A Darling Misfit Christmas – San Francisco",
+    "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000E5RQxMAN"
+   }
+  ],
+  "fingerprint": "fbcb5193b740",
+  "fit": 40,
+  "performers": [
+   {
+    "known_for": "Singer and cabaret host, Misfit Cabaret (background knowledge)",
+    "name": "Kat Robichaud",
+    "significance": "local"
+   }
+  ],
+  "reason": "Kat Robichaud's holiday cabaret, A Darling Misfit Christmas, at The Lost Church in SF on 18 Dec. (Background knowledge: Robichaud is a rock singer from The Voice who runs the Misfit Cabaret, a glam variety show with burlesque and comedy.) Theatrical and fun, so possibly his partner's kind of night, but variety cabaret is outside his core taste.",
+  "researched_at": "2026-12-09T22:43:37+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Listing has no description; format and guests unknown."
+  ]
+ },
  "ev_02e5e92ba13e": {
   "evidence": [
    {
@@ -332,6 +358,32 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "No bio text captured; genre inferred from collector tags.",
    "Tonight's show."
+  ]
+ },
+ "ev_0379e524a732": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Spanish Harlem Orchestra at Yoshi's at 2026-12-09T21:30:00-0800",
+    "url": "https://www.songkick.com/concerts/43166164-spanish-harlem-orchestra-at-yoshis"
+   }
+  ],
+  "fingerprint": "13b4639b50af",
+  "fit": 35,
+  "performers": [
+   {
+    "known_for": "Grammy-winning NY salsa orchestra (background knowledge)",
+    "name": "Spanish Harlem Orchestra",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Spanish Harlem Orchestra, the Grammy-winning New York salsa big band, at Yoshi's Oakland tonight, 9 Dec at 9:30 pm. Top musicianship but salsa is outside his taste.",
+  "researched_at": "2026-12-09T22:43:37+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Same-day show; seats not checked."
   ]
  },
  "ev_03a9268c7c6c": {
@@ -1797,6 +1849,26 @@
   "tier": "possible",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_14662f68dc6a": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Monthly open bluegrass pick in Thousand Oaks, CA organized by Whole Hog .",
+    "url": "https://californiabluegrass.org/event/ham-jam-bluegrass-session/2027-01-04/"
+   }
+  ],
+  "fingerprint": "6a2d613db84b",
+  "fit": 2,
+  "performers": [],
+  "reason": "A monthly open bluegrass jam in Thousand Oaks, Southern California. Out of area and a participatory jam, so not relevant.",
+  "researched_at": "2026-12-09T22:43:37+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Captured by a statewide calendar; not Bay Area."
   ]
  },
  "ev_1480ea495a7f": {
@@ -4116,6 +4188,33 @@
    "Openers and ticket status unknown."
   ]
  },
+ "ev_29310b094380": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Dec. 8 (5 pm): Skillet Licorice (and guests) - The Page, SF",
+    "url": "https://www.bgsignal.com/concerts--festivals.html"
+   }
+  ],
+  "fingerprint": "ad5a5d0e01b1",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "Bay Area old-time band (per Bluegrass Signal billing)",
+    "name": "Skillet Licorice",
+    "significance": "local"
+   }
+  ],
+  "reason": "Skillet Licorice and guests, the weekly Monday-evening old-time set at The Page bar in SF (this one 8 Dec, 5 pm). A local old-time band that also plays the Ashkenaz square dances; a pleasant drop-in, not a show to plan around, and this date has passed.",
+  "researched_at": "2026-12-09T22:43:37+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Date is before this run.",
+   "Recurring weekly listing; guests unnamed."
+  ]
+ },
  "ev_295f3925986e": {
   "evidence": [
    {
@@ -5495,6 +5594,32 @@
   "tier": "low",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_33aaf59551de": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Pianist and singer Kandace Springs ' natural gifts for lyricism and soulfulness have earned her recognition as one of the premier female artists of the jazz/soul genre.",
+    "url": "https://www.kuumbwajazz.org/calendar/kandace-springs-2/"
+   }
+  ],
+  "fingerprint": "5309d1e365bb",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "Jazz/soul pianist-singer (listing; Blue Note from background knowledge)",
+    "name": "Kandace Springs",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Pianist and singer Kandace Springs at Kuumbwa Jazz in Santa Cruz on 3 Apr; the listing quotes Prince, her late mentor, on her voice. (Background knowledge: a Blue Note-signed jazz/soul artist with a polished, song-centered style.) Lovely in a 200-seat room, but vocal jazz-soul rather than adventurous improvisation, and a drive to Santa Cruz.",
+  "researched_at": "2026-12-09T22:43:37+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Santa Cruz is about 90 minutes from Oakland."
   ]
  },
  "ev_344790ebe54a": {
@@ -6907,6 +7032,43 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Sextet members not named in captured text."
+  ]
+ },
+ "ev_3f6193643554": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Knockout: Los Meteors, Primo Party, Half Send!",
+    "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
+   }
+  ],
+  "fingerprint": "106cb948a8dc",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Los Meteors",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Primo Party",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Half Send!",
+    "significance": "none"
+   }
+  ],
+  "reason": "Three bands, Los Meteors, Primo Party and Half Send!, at Knockout in SF on 9 Dec. I do not recognize any of them and the listing gives no genre, so this stays unresolved; Knockout typically books garage, punk and oldies-soul nights.",
+  "researched_at": "2026-12-09T22:43:37+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No genre or description for any act.",
+   "Same-day show."
   ]
  },
  "ev_3f981e4f39bd": {
@@ -9315,6 +9477,25 @@
   "uncertainties": [
    "Show is tonight.",
    "Opener unknown."
+  ]
+ },
+ "ev_56bc89a3b85e": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The long-running East Bay Bluegrassers Jam continues on Wednesday evenings in El Cerrito . All ages and skill levels are welcome.",
+    "url": "https://californiabluegrass.org/event/wednesday-east-bay-bluegrassers-jam/2027-02-03/"
+   }
+  ],
+  "fingerprint": "89f1e0c9648d",
+  "fit": 30,
+  "performers": [],
+  "reason": "The weekly East Bay Bluegrassers jam, Wednesdays 6 to 8 pm upstairs at Rockin' Robbie's in El Cerrito, all levels welcome. A participatory picking circle rather than a show, so it matters only if he wants to play.",
+  "researched_at": "2026-12-09T22:43:37+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_56c3a783f593": {
@@ -11881,6 +12062,32 @@
    "Which ensembles play each night is not listed."
   ]
  },
+ "ev_69f6441f7c33": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Keller Williams at The Freight at 2027-01-31",
+    "url": "https://www.songkick.com/concerts/43443394-keller-williams-at-freight"
+   }
+  ],
+  "fingerprint": "9fb124c59e6c",
+  "fit": 55,
+  "performers": [
+   {
+    "known_for": "Looping jam-band songwriter (background knowledge)",
+    "name": "Keller Williams",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Keller Williams plays the Freight & Salvage on 31 Jan. (Background knowledge: a jam-band-circuit solo performer who builds songs from live acoustic looping, with bluegrass side projects such as Grateful Grass and the Keels collaborations.) Inventive and fun in a 450-seat folk room, but more festival jam culture than the traditional or freak-folk depth he favors.",
+  "researched_at": "2026-12-09T22:43:37+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Solo or band format not stated."
+  ]
+ },
  "ev_6a183631bd1c": {
   "evidence": [
    {
@@ -12374,6 +12581,32 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "The 'musical' rule match is spurious (from 'musical focus')."
+  ]
+ },
+ "ev_6f9bf53732ed": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Trio",
+    "url": "https://buytickets.at/fifthstreetfarms/2575977"
+   }
+  ],
+  "fingerprint": "8e9b6e60efbe",
+  "fit": 80,
+  "performers": [
+   {
+    "known_for": "Mandolin, fiddle and guitar trio (per the duplicate listing)",
+    "name": "Jesse Appelman Trio",
+    "significance": "local"
+   }
+  ],
+  "reason": "This 'Trio' entry is the same Fifth Street Farms show as the Jesse Appelman Trio with Sami Braman and Jesse Fichman on 13 Feb (same ticket id 2575977), captured with a truncated title. See that entry: a young mandolin/fiddle/guitar string-band trio tied to Sam Grisman Project and The Onlies, in a small Berkeley house room.",
+  "researched_at": "2026-12-09T22:43:37+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Treated as a duplicate of ev_a3f2558552e5 because both URLs carry ticket id 2575977."
   ]
  },
  "ev_6fbc0fdbc1ce": {
@@ -13124,6 +13357,37 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "No listing description captured; genre unknown."
+  ]
+ },
+ "ev_745c53289c18": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Magic Theatre and Play On Shakespeare present Coriolanus Translated by Sean San José Directed by Evren Odcikin",
+    "url": "https://magictheatre.org/calendar/coriolanus"
+   }
+  ],
+  "fingerprint": "25bc46bc9df5",
+  "fit": 72,
+  "performers": [
+   {
+    "known_for": "Translator; Campo Santo co-founder (background knowledge)",
+    "name": "Sean San José",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Director; Magic Theatre artistic director (background knowledge)",
+    "name": "Evren Odcikin",
+    "significance": "local"
+   }
+  ],
+  "reason": "Magic Theatre and Play On Shakespeare present Coriolanus in a new translation by Sean San José, directed by Evren Odcikin, opening around 31 Mar. (Background knowledge: Play On commissions contemporary verse translations of Shakespeare; San José co-founded the SF company Campo Santo, and Odcikin runs the Magic.) A rarely staged play in an inventive new version at a small premiere house fits his taste for unusual theater.",
+  "researched_at": "2026-12-09T22:43:37+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Run dates and casting not captured."
   ]
  },
  "ev_745cd042f1f0": {
@@ -15716,31 +15980,37 @@
  "ev_88af5e85f710": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: El Vez y Los Centuries Christmas Show/Rip Room | El Vez and Rip Room at Bottom of the Hill at 2026-12-13T20:00:00-0800",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: El Vez and Rip Room at Bottom of the Hill at 2026-12-13T20:00:00-0800",
     "url": "https://dice.fm/event/6acd9a2368c7850001fb5272"
    }
   ],
-  "fingerprint": "bd45f31bcee1",
+  "fingerprint": "ac8ac8003d74",
   "fit": 38,
   "performers": [
    {
-    "known_for": "'The Mexican Elvis', ex-Zeros (background knowledge)",
+    "known_for": "Robert Lopez, the 'Mexican Elvis' (background knowledge)",
     "name": "El Vez",
     "significance": "notable"
    },
    {
-    "known_for": "Not identified",
+    "known_for": "Opener; not identified",
     "name": "Rip Room",
+    "significance": "none"
+   },
+   {
+    "known_for": "DJ (per KALX listing title)",
+    "name": "Sid Presley",
     "significance": "none"
    }
   ],
-  "reason": "El Vez's Christmas show with Los Centuries at Bottom of the Hill, with Rip Room opening. (Background knowledge: El Vez is Robert Lopez, ex-Zeros punk, who has spent decades as the 'Mexican Elvis', a witty Chicano political take on Elvis and Christmas songs.) A cult act with real countercultural history, but at heart a parody and covers show.",
-  "researched_at": "2026-11-29T22:43:24+00:00",
+  "reason": "El Vez's Christmas show with Los Centuries at Bottom of the Hill, with Rip Room and DJ Sid Presley. (Background knowledge: El Vez is Robert Lopez, ex-Zeros punk, who has spent decades as the 'Mexican Elvis', a witty Chicano political take on Elvis and Christmas songs.) A cult act with real countercultural history, but at heart a parody and covers show.",
+  "researched_at": "2026-12-09T22:43:37+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "low",
   "uncertainties": [
-   "Date, venue and lineup not checked against a live page (offline run)."
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Listing now adds Sid Presley, captured elsewhere as a DJ."
   ]
  },
  "ev_894916871173": {
@@ -16950,6 +17220,32 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Recurring weekly event."
+  ]
+ },
+ "ev_941caee23510": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Chuck Prophet at The Chapel at 2026-12-26T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43445725-chuck-prophet-at-chapel"
+   }
+  ],
+  "fingerprint": "10ee91d35af8",
+  "fit": 58,
+  "performers": [
+   {
+    "known_for": "SF songwriter, ex-Green on Red (background knowledge)",
+    "name": "Chuck Prophet",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Chuck Prophet plays The Chapel in SF on 26 Dec. (Background knowledge: Prophet is a San Francisco roots-rock songwriter, formerly of Green on Red, with a long run of literate, rough-edged Americana records and a reputation as a great live act; his post-Christmas SF shows are a local tradition.) Countercultural SF Americana in a mid-size room; good, not essential.",
+  "researched_at": "2026-12-09T22:43:37+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Band lineup (Mission Express or otherwise) not stated."
   ]
  },
  "ev_947c291563f1": {
@@ -18482,6 +18778,43 @@
    "Which ensembles perform is not listed."
   ]
  },
+ "ev_a3f2558552e5": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Original and traditional tunes for mandolin, fiddle, guitar and vocals from members of Sam Grisman Project/The Onlies/Bay Rounders/Blue Summ",
+    "url": "https://www.tickettailor.com/events/fifthstreetfarms/2575977"
+   }
+  ],
+  "fingerprint": "00fdb6f512d4",
+  "fit": 82,
+  "performers": [
+   {
+    "known_for": "Mandolinist; trio leader (per listing)",
+    "name": "Jesse Appelman",
+    "significance": "local"
+   },
+   {
+    "known_for": "Fiddler; listing ties members to The Onlies and others",
+    "name": "Sami Braman",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Guitarist (per listing)",
+    "name": "Jesse Fichman",
+    "significance": "local"
+   }
+  ],
+  "reason": "Mandolinist Jesse Appelman leads a trio with fiddler Sami Braman and guitarist Jesse Fichman, playing original and traditional tunes; the listing ties them to Sam Grisman Project, The Onlies, Bay Rounders and Blue Summit. A young, well-connected string-band trio in the Fifth Street Farms house room in Berkeley is squarely his kind of night. (Background knowledge: The Onlies are a young old-time band and Sam Grisman Project carries the David Grisman/Garcia acoustic lineage; I have not confirmed which player belongs to which group.)",
+  "researched_at": "2026-12-09T22:43:37+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Which member plays in which of the named bands is not confirmed.",
+   "Listing price captured as 32.5 USD; not verified."
+  ]
+ },
  "ev_a400483dd877": {
   "evidence": [
    {
@@ -18739,6 +19072,32 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Performer not recognized beyond these listings.",
    "No time or price in the captured text."
+  ]
+ },
+ "ev_a54989bab6ba": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Sarah Cahill – No Ordinary Light",
+    "url": "https://www.oldfirstconcerts.org/performance/sarah-cahill-no-ordinary-light-friday-january-22-at-8-pm/"
+   }
+  ],
+  "fingerprint": "4b1b42dde66b",
+  "fit": 48,
+  "performers": [
+   {
+    "known_for": "New-music pianist, Terry Riley collaborator (background knowledge)",
+    "name": "Sarah Cahill",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Pianist Sarah Cahill presents No Ordinary Light at Old First Church in SF on 22 Jan. (Background knowledge: Cahill is the Bay Area's leading new-music pianist, a longtime Terry Riley and Lou Harrison collaborator known for The Future is Female project.) Adventurous and intimate, though contemporary classical rather than his core genres; program not captured.",
+  "researched_at": "2026-12-09T22:43:37+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Program and repertoire unknown; listing had no description."
   ]
  },
  "ev_a5620129eb93": {
@@ -19336,6 +19695,32 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Performers not recognized; judged from listing text only."
+  ]
+ },
+ "ev_a9c731ff6171": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: details tba",
+    "url": "https://birdbeckett.com/event/glen-park-history-project-with-evelyn-rose/"
+   }
+  ],
+  "fingerprint": "c18a43fb66f1",
+  "fit": 15,
+  "performers": [
+   {
+    "known_for": "Glen Park neighborhood historian (background knowledge, uncertain)",
+    "name": "Evelyn Rose",
+    "significance": "local"
+   }
+  ],
+  "reason": "A Glen Park History Project event with Evelyn Rose at Bird & Beckett bookstore in SF, details TBA. Appears to be a neighborhood history talk rather than a performance.",
+  "researched_at": "2026-12-09T22:43:37+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Format unknown; may not involve music."
   ]
  },
  "ev_aa02d62c8ac6": {
@@ -20092,6 +20477,37 @@
    "Godwaffle lineup for this date unknown"
   ]
  },
+ "ev_b04d1f9b8273": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Local band showcase, featuring Top Secret Robot Alliance, Buzzed Lightbeer, Electric Machine Gun Tits, Sutros, Varona, The Ific, Luke Sweeney, Henry Thayer, Matt Jaffe, & Ari Vais (of The Campbell Apartment)",
+    "url": "https://dice.fm/event/6ad56c4503bb5b0001c5d890"
+   }
+  ],
+  "fingerprint": "ba510bd1c10b",
+  "fit": 25,
+  "performers": [
+   {
+    "known_for": "SF psych-pop songwriter (background knowledge, uncertain)",
+    "name": "Luke Sweeney",
+    "significance": "local"
+   },
+   {
+    "known_for": "SF singer-songwriter (background knowledge, uncertain)",
+    "name": "Matt Jaffe",
+    "significance": "local"
+   }
+  ],
+  "reason": "A ten-act local band showcase at Bottom of the Hill on 26 Dec, mostly rock and pop-punk names. (Background knowledge: Luke Sweeney is an SF psych-pop songwriter and Matt Jaffe an SF singer-songwriter.) A grab bag with short sets; little for his taste.",
+  "researched_at": "2026-12-09T22:43:37+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Most acts not identified."
+  ]
+ },
  "ev_b0a705ffb0f0": {
   "evidence": [
    {
@@ -20619,6 +21035,31 @@
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_b40aa5b9eae8": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Pineapple Thief at August Hall at 2026-12-09T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43163208-pineapple-thief-at-august-hall"
+   }
+  ],
+  "fingerprint": "405e9d04b897",
+  "fit": 22,
+  "performers": [
+   {
+    "known_for": "UK progressive rock band (background knowledge)",
+    "name": "The Pineapple Thief",
+    "significance": "notable"
+   }
+  ],
+  "reason": "The Pineapple Thief at August Hall in SF on 9 Dec. (Background knowledge: an English progressive rock band led by Bruce Soord, with King Crimson/Porcupine Tree drummer Gavin Harrison.) Skilled prog rock, but nothing in it touches his roots, jazz, hip-hop or theater interests.",
+  "researched_at": "2026-12-09T22:43:37+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
@@ -21450,6 +21891,25 @@
   "tier": "low",
   "uncertainties": [
    "Primary event page not reachable this run; date, venue and lineup taken from the radar's captured listing text."
+  ]
+ },
+ "ev_bc6901ebabe7": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Every Sunday from 4- 7 pm , Age: 21 and over jam- The Lucky Horseshoe Bar (453 Cortland, SF) hosts an intermediate \"performance\" bluegrass jam",
+    "url": "https://californiabluegrass.org/event/horseshoe-jam/2027-01-31/"
+   }
+  ],
+  "fingerprint": "429dc5a10188",
+  "fit": 20,
+  "performers": [],
+  "reason": "The weekly Sunday afternoon performance bluegrass jam at the Lucky Horseshoe in SF, where players must lead a song on stage. A participatory jam rather than a show.",
+  "researched_at": "2026-12-09T22:43:37+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_bc7481cecbad": {
@@ -23109,6 +23569,43 @@
    "Whether all five perform full sets or this is a package show is unknown."
   ]
  },
+ "ev_c8e3379b3dbc": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Banjo. Drums. Harp. Huh? To be sure, the new all-star trio of Béla Fleck , harpist Edmar Castañeda and drummer Antonio Sánchez features instrumentation that might safely be called uncommon.",
+    "url": "https://www.kuumbwajazz.org/calendar/bela-fleck-trio-700-pm/"
+   }
+  ],
+  "fingerprint": "1b312ab7b458",
+  "fit": 86,
+  "performers": [
+   {
+    "known_for": "19-time Grammy winning banjo innovator (listing; background knowledge for career)",
+    "name": "Béla Fleck",
+    "significance": "foundational"
+   },
+   {
+    "known_for": "Colombian jazz harpist (background knowledge)",
+    "name": "Edmar Castañeda",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Jazz drummer, Pat Metheny Group, Birdman score (background knowledge)",
+    "name": "Antonio Sánchez",
+    "significance": "major"
+   }
+  ],
+  "reason": "Béla Fleck's all-star trio with Colombian jazz harpist Edmar Castañeda and drummer Antonio Sánchez plays the roughly 200-seat Kuumbwa Jazz Center in Santa Cruz on 20 May. (Background knowledge: Fleck is the most important banjo innovator of his generation, from New Grass Revival to the Flecktones; Sánchez is Pat Metheny's longtime drummer and scored Birdman; Castañeda is a virtuoso of the Colombian llanera harp.) A seed artist in an intimate jazz room is rare; only the Thursday drive to Santa Cruz keeps it below exceptional, and a Bay Area stop on the same tour may appear.",
+  "researched_at": "2026-12-09T22:43:37+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Santa Cruz is about 90 minutes from Oakland on a weeknight.",
+   "Whether the trio also books a Bay Area date is unknown."
+  ]
+ },
  "ev_c938e6227534": {
   "evidence": [
    {
@@ -23883,6 +24380,37 @@
    "Guest lineup ('a variety of friends') not named."
   ]
  },
+ "ev_d0bf1567e5d2": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Humidors at Sweetwater Music Hall on Jan 2, 2027",
+    "url": "https://sweetwatermusichall.org/event/the-humidors-with-cytrus/sweetwater-music-hall/mill-valley-california/"
+   }
+  ],
+  "fingerprint": "6aefd11c00ba",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "The Humidors",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Cytrus",
+    "significance": "none"
+   }
+  ],
+  "reason": "The Humidors with Cytrus at Sweetwater Music Hall in Mill Valley on 2 Jan. I do not recognize either act and the captured listing has no description, so this stays unresolved until genre and lineup are known.",
+  "researched_at": "2026-12-09T22:43:37+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No description or genre in the captured listing."
+  ]
+ },
  "ev_d1235863041d": {
   "evidence": [
    {
@@ -24650,43 +25178,23 @@
     "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/"
    }
   ],
-  "fingerprint": "6d892b66285c",
+  "fingerprint": "720593f4c9bb",
   "fit": 35,
   "performers": [
    {
-    "known_for": "Bay Area jazz/soul vocalist (background knowledge, not verified)",
+    "known_for": "Bay Area jazz/soul vocalist (background knowledge, uncertain)",
     "name": "Courtney Knott",
     "significance": "local"
-   },
-   {
-    "known_for": "Not identified",
-    "name": "John Palowitch",
-    "significance": "none"
-   },
-   {
-    "known_for": "Not identified",
-    "name": "Jonah Levine",
-    "significance": "none"
-   },
-   {
-    "known_for": "Not identified",
-    "name": "Andy McCauley",
-    "significance": "none"
-   },
-   {
-    "known_for": "Not identified",
-    "name": "Malachi Whitson",
-    "significance": "none"
    }
   ],
-  "reason": "Black Cat holiday soul/jazz residency with vocalist Courtney Knott and a band (Palowitch, Levine, McCauley, Whitson); the same lineup is listed Dec 10 through 13 at Black Cat SF. (Background knowledge: Knott is a Bay Area jazz and soul singer; the others are not identified.) Polished supper-club holiday set rather than the adventurous improvised jazz he seeks, so a low priority.",
-  "researched_at": "2026-12-05T22:43:13+00:00",
+  "reason": "Black Cat holiday soul/jazz residency with vocalist Courtney Knott and a band (Palowitch, Levine, McCauley, Whitson), running 10 to 13 Dec. A polished supper-club holiday set rather than the adventurous improvised jazz he seeks, so a low priority.",
+  "researched_at": "2026-12-09T22:43:37+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "low",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
-   "Duplicate night of the Dec 10 to 13 run; same lineup."
+   "Band members other than the singer are not identified."
   ]
  },
  "ev_d9d9318ed607": {
@@ -25915,6 +26423,32 @@
    "Opener not listed."
   ]
  },
+ "ev_e0db22a1e912": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Three time GRAMMY® winning ensemble",
+    "url": "https://yoshis.com/events/buy-tickets/spanish-harlem-orchestra-4/detail"
+   }
+  ],
+  "fingerprint": "9b9d14e654d5",
+  "fit": 35,
+  "performers": [
+   {
+    "known_for": "Grammy-winning NY salsa orchestra (listing; genre from background knowledge)",
+    "name": "Spanish Harlem Orchestra",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Spanish Harlem Orchestra, the three-time Grammy-winning New York salsa big band, at Yoshi's Oakland on 8 Dec. Excellent musicianship, but salsa dance music is outside his taste, and this date has already passed.",
+  "researched_at": "2026-12-09T22:43:37+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Date (8 Dec) is before this run."
+  ]
+ },
  "ev_e15fb5c84d6f": {
   "evidence": [
    {
@@ -26682,6 +27216,31 @@
    "Exact venue not given."
   ]
  },
+ "ev_e8900fe4b613": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: OneUs at Palace of Fine Arts at 2026-12-09T19:30:00-0800",
+    "url": "https://www.songkick.com/concerts/43391627-oneus-at-palace-of-fine-arts"
+   }
+  ],
+  "fingerprint": "8c3ee9c1b6ec",
+  "fit": 5,
+  "performers": [
+   {
+    "known_for": "K-pop group (background knowledge)",
+    "name": "OneUs",
+    "significance": "notable"
+   }
+  ],
+  "reason": "OneUs at the Palace of Fine Arts on 9 Dec. (Background knowledge: a K-pop boy group.) Not a fit.",
+  "researched_at": "2026-12-09T22:43:37+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_e8baac679bee": {
   "evidence": [
    {
@@ -26959,6 +27518,32 @@
    "Current lineup and tour context unknown."
   ]
  },
+ "ev_eb7186cc1bc9": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: - Dec. 17: Art & Music Gallery, Petaluma",
+    "url": "https://www.bgsignal.com/concerts--festivals.html"
+   }
+  ],
+  "fingerprint": "518657d08e69",
+  "fit": 72,
+  "performers": [
+   {
+    "known_for": "Galax-winning Blue Ridge old-time/bluegrass band (background knowledge)",
+    "name": "The Alum Ridge Boys & Ashlee",
+    "significance": "notable"
+   }
+  ],
+  "reason": "The Alum Ridge Boys & Ashlee, a young Floyd, Virginia old-time/bluegrass band with Galax contest wins, play the Art & Music Gallery in Petaluma on 17 Dec. Same touring band rated strong for its Fifth Street Farms Berkeley show the night before (16 Dec), which is the much easier trip from Oakland; this Petaluma date is the backup.",
+  "researched_at": "2026-12-09T22:43:37+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Band background carried from earlier research of the 16 Dec show (background knowledge)."
+  ]
+ },
  "ev_eb8b74842789": {
   "evidence": [
    {
@@ -26987,6 +27572,32 @@
   "uncertainties": [
    "Rules penalty for 'happy hour' and theater match on 'Beckett' are both spurious.",
    "Date, venue and lineup not confirmed against a fetched primary page this run."
+  ]
+ },
+ "ev_eb99dd03a712": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: WHY? at Swedish American Hall at 2026-12-08",
+    "url": "https://www.songkick.com/concerts/43350798-why-at-swedish-american-hall"
+   }
+  ],
+  "fingerprint": "1d4a12d61e12",
+  "fit": 52,
+  "performers": [
+   {
+    "known_for": "Yoni Wolf's anticon.-rooted indie hip-hop/folk project (background knowledge)",
+    "name": "WHY?",
+    "significance": "notable"
+   }
+  ],
+  "reason": "WHY? at Swedish American Hall in SF on 8 Dec. (Background knowledge: Yoni Wolf's project grew out of the Oakland-based anticon. collective and cLOUDDEAD, blending underground hip-hop cadence with indie folk; an influential cult act.) A real link to Bay Area underground hip-hop history in a lovely small hall, but this date has passed.",
+  "researched_at": "2026-12-09T22:43:37+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Date is before this run."
   ]
  },
  "ev_ec184d87eead": {
