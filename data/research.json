@@ -1144,6 +1144,43 @@
    "Tribute format; quality depends entirely on who plays."
   ]
  },
+ "ev_0bbfd9bffab2": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Keys Jazz Bistro: 7pm Janice Maxie Reid; 9pm Fog City Swing; 10:30pm Simon Rowe Organ Trio",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "2ac634c87184",
+  "fit": 48,
+  "performers": [
+   {
+    "known_for": "Bay Area jazz vocalist (background knowledge)",
+    "name": "Janice Maxie Reid",
+    "significance": "local"
+   },
+   {
+    "known_for": "Swing band (inferred from name)",
+    "name": "Fog City Swing",
+    "significance": "local"
+   },
+   {
+    "known_for": "Pianist and jazz educator (background knowledge, moderate confidence)",
+    "name": "Simon Rowe",
+    "significance": "local"
+   }
+  ],
+  "reason": "A three-set jazz night at Keys Jazz Bistro in North Beach: vocalist Janice Maxie Reid, the swing band Fog City Swing, and a late Simon Rowe Organ Trio set. (Background knowledge, moderate confidence: Simon Rowe is a pianist and jazz educator; Reid is a Bay Area jazz singer.) Solid, intimate supper-club jazz, more standards than adventurous improvisation; the late organ trio is the most likely draw.",
+  "researched_at": "2026-12-10T22:42:31+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Simon Rowe identification is from background knowledge and not confirmed.",
+   "Organ trio personnel not named."
+  ]
+ },
  "ev_0c0c679c2d4b": {
   "evidence": [
    {
@@ -3111,6 +3148,47 @@
    "Show time and price unknown."
   ]
  },
+ "ev_1e538f8fc579": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Allman Betts Family Revival and The Allman Betts Band at The Fillmore at 2026-12-19T19:30:00-0800",
+    "url": "https://www.songkick.com/concerts/43373157-allman-betts-family-revival-at-fillmore"
+   }
+  ],
+  "fingerprint": "48cdc797d2f2",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "Sons of Allman Brothers members; lead the revue (background knowledge)",
+    "name": "Devon Allman and Duane Betts",
+    "significance": "notable"
+   },
+   {
+    "known_for": "North Mississippi Allstars guitarist, hill-country blues (background knowledge)",
+    "name": "Luther Dickinson",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Sacred steel guitarist (background knowledge)",
+    "name": "Robert Randolph",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Guitarist, plays Frank Zappa repertoire (background knowledge)",
+    "name": "Dweezil Zappa",
+    "significance": "notable"
+   }
+  ],
+  "reason": "The Allman Betts Family Revival, an all-star Allman Brothers tribute revue, plays the Fillmore with Dweezil Zappa, Robert Randolph, Luther and Cody Dickinson, Larry McCray and others. (Background knowledge: the Dickinsons of North Mississippi Allstars carry Mississippi hill-country blues lineage, and Randolph is a sacred-steel player.) Great players, but it is a tribute jam in a big room; the second night (20 Dec) is the same show.",
+  "researched_at": "2026-12-10T22:42:31+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Final lineup per night not confirmed; such revues often vary."
+  ]
+ },
  "ev_1e72cf52c774": {
   "evidence": [
    {
@@ -4024,11 +4102,11 @@
  "ev_27affeded30b": {
   "evidence": [
    {
-    "finding": "Dec 18: East Bay Square Dance - Hillside Club, Berkeley; Band: Round Top Stringband; Caller: Evie Ladin; preceded by an old time jam.",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Dec. 18: East Bay Square Dance - Hillside Club, Berkeley; ​Band: Round Top Stringband; Caller: Evie Ladin; ​preceded by an old time jam",
     "url": "https://www.bgsignal.com/concerts--festivals.html"
    }
   ],
-  "fingerprint": "8e36c76c44ed",
+  "fingerprint": "f311e18b4860",
   "fit": 60,
   "performers": [
    {
@@ -4043,11 +4121,12 @@
    }
   ],
   "reason": "The monthly East Bay Square Dance at the Hillside Club, with live old-time music from Round Top Stringband, Evie Ladin calling, and an old-time jam beforehand. A warm community dance in the local old-time scene; on-taste, low stakes.",
-  "researched_at": "2026-10-28T23:05:00+00:00",
-  "researcher": "Claude daily research task",
+  "researched_at": "2026-12-10T22:42:31+00:00",
+  "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "possible",
   "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
    "Round Top Stringband members not identified.",
    "Time and price not confirmed."
   ]
@@ -7929,6 +8008,42 @@
    "Date far out (April 2027); may change."
   ]
  },
+ "ev_48129dcea0ab": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Hillside Club: The Weeds Trio, Marisa Gilman, Amelia Hogan",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "3268e0df63d0",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "The Weeds Trio",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Marisa Gilman",
+    "significance": "none"
+   },
+   {
+    "known_for": "Possibly an Irish traditional singer (background knowledge, low confidence)",
+    "name": "Amelia Hogan",
+    "significance": "local"
+   }
+  ],
+  "reason": "Hillside Club in Berkeley hosts The Weeds Trio, Marisa Gilman and Amelia Hogan. (Background knowledge, low confidence: Amelia Hogan may be a Bay Area singer of Irish traditional song.) The room is a good fit for acoustic and traditional music, but none of the acts can be confirmed from the listing alone.",
+  "researched_at": "2026-12-10T22:42:31+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "None of the performers confidently identified; genre not stated in the listing."
+  ]
+ },
  "ev_4813d08f10f8": {
   "evidence": [
    {
@@ -7936,7 +8051,7 @@
     "url": "https://www.bgsignal.com/concerts--festivals.html"
    }
   ],
-  "fingerprint": "bebf2b77c364",
+  "fingerprint": "27d0a0536503",
   "fit": 60,
   "performers": [
    {
@@ -7946,7 +8061,7 @@
    }
   ],
   "reason": "Barbara Higbie is (background knowledge) a Bay Area pianist, fiddler and songwriter from the Windham Hill and women's-music scenes, with a long history at the Freight. Her solstice show with friends is an annual-feeling acoustic gathering at a favorite room; the guests are what would make it special.",
-  "researched_at": "2026-11-10T22:43:34+00:00",
+  "researched_at": "2026-12-10T22:42:31+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "possible",
@@ -7954,6 +8069,26 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "\"Friends\" not named in the listing.",
    "Another Higbie date (Dec 19, Occidental) appears in the repo calendars."
+  ]
+ },
+ "ev_4886262a5c0d": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Sound Room: An Evening of Flamenco",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "163c3149bf3c",
+  "fit": 40,
+  "performers": [],
+  "reason": "An Evening of Flamenco at The Sound Room in Oakland, an intimate listening room. A traditional form in a good small room, but no artists are named and flamenco is outside his core lanes.",
+  "researched_at": "2026-12-10T22:42:31+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Performers not named."
   ]
  },
  "ev_48a31dde5ae9": {
@@ -10288,11 +10423,11 @@
  "ev_5bc8921d9e67": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: Sugar Candy Mountain / The Breathing Room / Marika Christine",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Sugar Candy Mountain at Bottom of the Hill at 2026-12-16T19:30:00-0800",
     "url": "http://www.bottomofthehill.com/20261216.html"
    }
   ],
-  "fingerprint": "5d13b83529af",
+  "fingerprint": "6c3d06f54b31",
   "fit": 50,
   "performers": [
    {
@@ -10312,7 +10447,7 @@
    }
   ],
   "reason": "Sugar Candy Mountain headline Bottom of the Hill on 16 Dec with The Breathing Room and Marika Christine. (Background knowledge: Sugar Candy Mountain is the Ash Reiter and Will Halsey psych-pop project with Oakland roots, warm and Tropicalia-tinged rather than folk.) A good-vibes psych night in a small room; not core roots or freak-folk despite the rules' 'psychedelic folk' match.",
-  "researched_at": "2026-11-17T22:43:00+00:00",
+  "researched_at": "2026-12-10T22:42:31+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "possible",
@@ -11454,6 +11589,32 @@
    "Instrumentation and style not stated in the listing."
   ]
  },
+ "ev_652b298fa32e": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Lost Church: Monica Nevi",
+    "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000DgVPhMAN"
+   }
+  ],
+  "fingerprint": "a6347eeaf275",
+  "fit": 35,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Monica Nevi",
+    "significance": "none"
+   }
+  ],
+  "reason": "Monica Nevi plays The Lost Church in San Francisco, a tiny listening room. The performer is not someone I recognize and the listing gives no genre or description, so fit cannot be judged.",
+  "researched_at": "2026-12-10T22:42:31+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Monica Nevi not recognized; genre unknown."
+  ]
+ },
  "ev_6541121cf7f2": {
   "evidence": [
    {
@@ -12195,6 +12356,26 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Performers not identified; genre inferred from the series title only."
+  ]
+ },
+ "ev_6ac68ffe2e4d": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Little Hill Lounge: Tuesday Bluesday",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "d70a2aee2cad",
+  "fit": 28,
+  "performers": [],
+  "reason": "Tuesday Bluesday, a recurring weekly blues night at Little Hill Lounge. No performers are named; likely a house band or jam rather than a show worth planning around.",
+  "researched_at": "2026-12-10T22:42:31+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Performers and format not listed."
   ]
  },
  "ev_6b446ee7652d": {
@@ -13051,11 +13232,11 @@
  "ev_7205859a819b": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: \"Two Gallants / The Wind-Ups\" at Bottom of the Hill, 2026-12-18; description: Two Gallants at Bottom of the Hill at 2026-12-18T20:00:00-0800",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Two Gallants at Bottom of the Hill at 2026-12-18T20:00:00-0800",
     "url": "https://www.songkick.com/concerts/43467341-two-gallants-at-bottom-of-the-hill"
    }
   ],
-  "fingerprint": "3d635c22bdd9",
+  "fingerprint": "46cbc24f7214",
   "fit": 58,
   "performers": [
    {
@@ -13070,7 +13251,7 @@
    }
   ],
   "reason": "Two Gallants, the San Francisco folk-punk and blues duo of Adam Stephens and Tyson Vogel, play a hometown show at Bottom of the Hill with The Wind-Ups. Background knowledge: their raw Saddle Creek records of the mid-2000s draw on murder ballads and old blues, a gritty cousin of the Americana he likes.",
-  "researched_at": "2026-11-22T22:43:07+00:00",
+  "researched_at": "2026-12-10T22:42:31+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "possible",
@@ -13685,6 +13866,33 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "No genre or bio text captured; needs a look at the venue page.",
    "Lineup wording changed since the last pass (now 'Gian Achen and Future Past')."
+  ]
+ },
+ "ev_76844403d876": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Little Hill Lounge: Space Jazz Night with Rewards Program",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "97010882602b",
+  "fit": 38,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Rewards Program",
+    "significance": "none"
+   }
+  ],
+  "reason": "Space Jazz Night at Little Hill Lounge, with Rewards Program listed as the act. The listing names no players, so there is no way to judge whether this is adventurous improvised music or a casual bar night.",
+  "researched_at": "2026-12-10T22:42:31+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Rewards Program not recognized; may be a band name or literally a venue promotion.",
+   "No musicians named."
   ]
  },
  "ev_768c7f638f49": {
@@ -14778,11 +14986,11 @@
  "ev_7f21a59dd4e4": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: \"Amigo the Devil\" at Great American Music Hall, 2026-12-16; description: Amigo the Devil at Great American Music Hall at 2026-12-16T20:00:00-0800",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Amigo the Devil at Great American Music Hall at 2026-12-16T20:00:00-0800",
     "url": "https://www.songkick.com/concerts/43477667-amigo-the-devil-at-great-american-music-hall"
    }
   ],
-  "fingerprint": "c47158017a31",
+  "fingerprint": "130d8223e058",
   "fit": 50,
   "performers": [
    {
@@ -14792,7 +15000,7 @@
    }
   ],
   "reason": "Amigo the Devil (Danny Kiranos) plays Great American Music Hall, apparently solo per the ticket link. Background knowledge: dark, macabre 'murderfolk' with banjo and acoustic guitar, adjacent to countercultural Americana but more goth-folk than his core lineage.",
-  "researched_at": "2026-11-22T22:43:07+00:00",
+  "researched_at": "2026-12-10T22:42:31+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "possible",
@@ -14956,6 +15164,38 @@
   "tier": "low",
   "uncertainties": [
    "Start time and price not confirmed"
+  ]
+ },
+ "ev_7fae53f6a4f5": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Jazz School: 12:30pm Dante Roberson on Gospel Legend Walter Hawkins",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "ed86215ea9e5",
+  "fit": 38,
+  "performers": [
+   {
+    "known_for": "Presenter; not identified",
+    "name": "Dante Roberson",
+    "significance": "none"
+   },
+   {
+    "known_for": "Subject of the talk: Oakland gospel composer and pastor (background knowledge)",
+    "name": "Walter Hawkins",
+    "significance": "foundational"
+   }
+  ],
+  "reason": "A 12:30pm talk at the Jazz School in Berkeley where Dante Roberson discusses Oakland gospel legend Walter Hawkins. (Background knowledge: Hawkins led the Love Center Church in Oakland and, with Edwin Hawkins, shaped modern gospel.) Interesting Oakland music history, but a weekday lecture rather than a show.",
+  "researched_at": "2026-12-10T22:42:31+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Format (lecture vs. lecture-performance) not confirmed.",
+   "Dante Roberson not identified."
   ]
  },
  "ev_7fe1940664e6": {
@@ -16099,6 +16339,47 @@
    "Three separately ticketed sets likely; supper-club minimums may apply."
   ]
  },
+ "ev_895f043e4bf2": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Allman Betts Family Revival and The Allman Betts Band at The Fillmore at 2026-12-20T19:30:00-0800",
+    "url": "https://www.songkick.com/concerts/43373369-allman-betts-family-revival-at-fillmore"
+   }
+  ],
+  "fingerprint": "079e195573d4",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "Sons of Allman Brothers members; lead the revue (background knowledge)",
+    "name": "Devon Allman and Duane Betts",
+    "significance": "notable"
+   },
+   {
+    "known_for": "North Mississippi Allstars guitarist, hill-country blues (background knowledge)",
+    "name": "Luther Dickinson",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Sacred steel guitarist (background knowledge)",
+    "name": "Robert Randolph",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Guitarist, plays Frank Zappa repertoire (background knowledge)",
+    "name": "Dweezil Zappa",
+    "significance": "notable"
+   }
+  ],
+  "reason": "The Allman Betts Family Revival, an all-star Allman Brothers tribute revue, plays the Fillmore with Dweezil Zappa, Robert Randolph, Luther and Cody Dickinson, Larry McCray and others. (Background knowledge: the Dickinsons of North Mississippi Allstars carry Mississippi hill-country blues lineage, and Randolph is a sacred-steel player.) Great players, but it is a tribute jam in a big room; this is the second night of the run (19 Dec is the first).",
+  "researched_at": "2026-12-10T22:42:31+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Final lineup per night not confirmed; such revues often vary."
+  ]
+ },
  "ev_8994dd2a9409": {
   "evidence": [
    {
@@ -16171,7 +16452,7 @@
     "url": "https://www.songkick.com/concerts/43526180-fred-barchetta-at-chapel"
    }
   ],
-  "fingerprint": "8307f7119225",
+  "fingerprint": "1891bdda356b",
   "fit": 3,
   "performers": [
    {
@@ -16181,7 +16462,7 @@
    }
   ],
   "reason": "Fred Barchetta is a Rush tribute act at The Chapel. Tribute shows are a hard pass for Erik.",
-  "researched_at": "2026-11-30T22:42:53+00:00",
+  "researched_at": "2026-12-10T22:42:31+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "low",
@@ -20252,6 +20533,42 @@
    "No description captured; genres unknown."
   ]
  },
+ "ev_af0b352e2dbc": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Little Hill Lounge: Palaces, Bobbing, E. Artifact",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "97b4bf850dec",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Palaces",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Bobbing",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "E. Artifact",
+    "significance": "none"
+   }
+  ],
+  "reason": "Palaces, Bobbing and E. Artifact at Little Hill Lounge. None of these acts are recognizable and the listing gives no genre; most likely a local indie or experimental bill.",
+  "researched_at": "2026-12-10T22:42:31+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No performer identified; genre unknown."
+  ]
+ },
  "ev_af0f6090b4d7": {
   "evidence": [
    {
@@ -20286,7 +20603,7 @@
     "url": "https://tickets.venuepilot.com/e/stu-allen-acoustic-2026-12-16-ashkenaz-music-dance-community-center-berkeley-4e8b5c"
    }
   ],
-  "fingerprint": "e22f7718dcba",
+  "fingerprint": "d73c0ce097e5",
   "fit": 36,
   "performers": [
    {
@@ -20296,7 +20613,7 @@
    }
   ],
   "reason": "Stu Allen plays Grateful Dead songs acoustically at Ashkenaz's long-running Grateful Dead Night in Berkeley. Allen is an acclaimed Dead interpreter (Phil Lesh and Friends, Melvin Seals and JGB per the listing), but this is essentially a tribute night, which his taste rules down-rank.",
-  "researched_at": "2026-12-05T22:43:13+00:00",
+  "researched_at": "2026-12-10T22:42:31+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "low",
@@ -20353,6 +20670,32 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Moves to a private home in December and January per the listing."
+  ]
+ },
+ "ev_afa96368de51": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Winter Holiday Jazz Celebration",
+    "url": "https://yoshis.com/events/buy-tickets/melba-s-kitchen-4/detail"
+   }
+  ],
+  "fingerprint": "41eba40b0554",
+  "fit": 38,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Melba's Kitchen",
+    "significance": "none"
+   }
+  ],
+  "reason": "Melba's Kitchen plays a Winter Holiday Jazz Celebration at Yoshi's Oakland. The act is not one I recognize, and 'holiday jazz celebration' suggests a seasonal program rather than adventurous improvisation.",
+  "researched_at": "2026-12-10T22:42:31+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Melba's Kitchen not identified; personnel unknown."
   ]
  },
  "ev_b0086939ec4f": {
@@ -21470,11 +21813,11 @@
  "ev_b8fdd113b99a": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: (no description captured; listing title: Jenner Fox Band)",
-    "url": "https://www.sffmc.org/community-folk-calendar/"
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Freight: A John Prine Christmas with Jenner Fox Band",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
    }
   ],
-  "fingerprint": "a1505af24c8c",
+  "fingerprint": "08d8cfa8c079",
   "fit": 46,
   "performers": [
    {
@@ -21484,7 +21827,7 @@
    }
   ],
   "reason": "Jenner Fox Band at Freight & Salvage. (Background knowledge, low confidence: Jenner Fox is a Bay Area folk/Americana singer-songwriter.) A pleasant local folk-rock night at his favorite kind of room, but nothing in the listing points to old-time, psych-folk or a special occasion.",
-  "researched_at": "2026-12-06T22:43:28+00:00",
+  "researched_at": "2026-12-10T22:42:31+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "possible",
@@ -23850,11 +24193,11 @@
  "ev_cc7d95ac0d4b": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: \"(no description; title only) Christopher Owens / Trinity Ace / Poor Image at Bottom of the Hill\"",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Trinity Ace at Bottom of the Hill at 2026-12-17T19:30:00-0800",
     "url": "https://dice.fm/event/6abb2e3d0afa8e0001168bc9"
    }
   ],
-  "fingerprint": "906d4f9c92d1",
+  "fingerprint": "60c6c269f1c0",
   "fit": 50,
   "performers": [
    {
@@ -23874,7 +24217,7 @@
    }
   ],
   "reason": "Christopher Owens, former frontman of Girls, headlines Bottom of the Hill with Trinity Ace and Poor Image. (background knowledge) Owens is a cult SF indie songwriter whose solo work leans into country, gospel and folk textures, so it brushes the Americana side of Erik's taste without being core.",
-  "researched_at": "2026-11-18T22:42:57+00:00",
+  "researched_at": "2026-12-10T22:42:31+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "possible",
@@ -23930,7 +24273,7 @@
     "url": "https://www.songkick.com/concerts/43322954-willi-carlisle-at-independent"
    }
   ],
-  "fingerprint": "198c966810d7",
+  "fingerprint": "abeb56e7a251",
   "fit": 82,
   "performers": [
    {
@@ -23940,7 +24283,7 @@
    }
   ],
   "reason": "Willi Carlisle, the Arkansas folksinger, banjo and fiddle player and poet, plays The Independent in San Francisco on Mon Dec 14. (Background knowledge: his Signature Sounds records Peculiar, Missouri and Critterland mix old-time ballads, square-dance tunes and wild countercultural storytelling, very much in the outsider-folk spirit Erik likes.) This is the easy way to catch him: SF the night before his Felton Music Hall date (ev_c47ed8e57f3c).",
-  "researched_at": "2026-12-01T22:44:04+00:00",
+  "researched_at": "2026-12-10T22:42:31+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "strong",
@@ -26881,6 +27224,26 @@
    "Performers, genre and time unknown; only a KALX listing line is in the repo."
   ]
  },
+ "ev_e420fefd6f39": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Hotel Utah: Open Bluegrass Jam",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "0a794451e608",
+  "fit": 35,
+  "performers": [],
+  "reason": "An open bluegrass jam at Hotel Utah in SoMa. On-genre, but a participatory pickers' jam rather than a performance, so it matters only if Erik wants to bring an instrument.",
+  "researched_at": "2026-12-10T22:42:31+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Host and time not listed."
+  ]
+ },
  "ev_e42a3f021ed6": {
   "evidence": [
    {
@@ -26905,6 +27268,48 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "No description or performers captured; format unknown."
+  ]
+ },
+ "ev_e56c99e40e76": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Hillside Club: 1pm Musaics of the Bay: A Musical Offering; 7pm Nicholas Wade, AZMYTH, Siamese Ziploc",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "8550604cd54b",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "Jazz trio (background knowledge, low confidence)",
+    "name": "AZMYTH",
+    "significance": "local"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Nicholas Wade",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Siamese Ziploc",
+    "significance": "none"
+   },
+   {
+    "known_for": "Bay Area chamber music series (inferred from listing)",
+    "name": "Musaics of the Bay",
+    "significance": "local"
+   }
+  ],
+  "reason": "Hillside Club in Berkeley has a 1pm Musaics of the Bay chamber program, then an evening bill of Nicholas Wade, AZMYTH and Siamese Ziploc. (Background knowledge, low confidence: AZMYTH is a young jazz trio working in a groove and hip-hop inflected instrumental style.) The evening could be an adventurous small-room jazz night, but the listing gives no detail; the 'musical' rules hit is a false match on 'A Musical Offering'.",
+  "researched_at": "2026-12-10T22:42:31+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "AZMYTH identification is low confidence.",
+   "Nicholas Wade and Siamese Ziploc not recognized."
   ]
  },
  "ev_e575ca0c3b47": {
@@ -27547,15 +27952,11 @@
  "ev_eb8b74842789": {
   "evidence": [
    {
-    "finding": "Primary page fetch blocked this run (fetch permission not granted); queue description collected by the pipeline from this page: Lynne Maes, rhythm guitar & vocals; Hank Maninger, lead guitar & vocals; Tim Wagar, bass guitar; Paul Revelli drums You're in for two sets in honky tonk heaven. Mainstays of the Bay Area Americana scene, and the Bird & Beckett bandstand, for nearly a decade, Nashville Honeymoon has traversed country",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Lynne Maes, rhythm guitar & vocals; Hank Maninger, lead guitar & vocals; Tim Wagar, bass guitar; Paul Revelli drums You're in for two sets in honky tonk heaven. Mainstays of the Bay Area Americana scene, and the Bird & Beckett bandstand, for nearly a decade, Nashville Honeymoon has traversed country, rockabilly, bluegrass, and pop across four albums, writing songs that uplift the tangled mess of d",
     "url": "https://birdbeckett.com/event/nashville-honeymoon_2026-12-13/"
-   },
-   {
-    "finding": "Listed on the Hicks With Sticks roots calendar (from queue sources).",
-    "url": "https://www.hickswithsticks.com/calendar/"
    }
   ],
-  "fingerprint": "7a11b0cc4a92",
+  "fingerprint": "6e303b6a05dd",
   "fit": 48,
   "performers": [
    {
@@ -27565,11 +27966,12 @@
    }
   ],
   "reason": "Nashville Honeymoon (Lynne Maes, Hank Maninger, Tim Wagar, Paul Revelli) are Bay Area honky-tonk mainstays who have played Bird & Beckett for nearly a decade, here for two sets on Sunday Dec 13. Bird & Beckett is a lovely intimate room, but this is a solid local country band rather than a must-see.",
-  "researched_at": "2026-11-04T22:49:18+00:00",
-  "researcher": "Claude daily research task",
+  "researched_at": "2026-12-10T22:42:31+00:00",
+  "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "possible",
   "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
    "Rules penalty for 'happy hour' and theater match on 'Beckett' are both spurious.",
    "Date, venue and lineup not confirmed against a fetched primary page this run."
   ]
@@ -29140,7 +29542,7 @@
     "url": "https://www.songkick.com/concerts/43456534-polish-ambassador-at-independent"
    }
   ],
-  "fingerprint": "1ff3bb007db5",
+  "fingerprint": "1c0c012acdc7",
   "fit": 15,
   "performers": [
    {
@@ -29150,7 +29552,7 @@
    }
   ],
   "reason": "The Polish Ambassador is David Sugalski's electronic and livetronica dance project, popular on the festival and permaculture-party circuit (background knowledge). Beat-driven dance music at the Independent is far from his roots, jazz and hip-hop lanes.",
-  "researched_at": "2026-12-07T22:43:05+00:00",
+  "researched_at": "2026-12-10T22:42:31+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "low",
