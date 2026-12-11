@@ -1,508 +1,24 @@
 {
- "backlog": 1104,
+ "backlog": 1065,
  "count": 40,
- "generated_at": "2026-12-11T06:44:10+00:00",
+ "generated_at": "2026-12-11T22:47:00+00:00",
  "items": [
   {
-   "city": "Berkeley",
-   "date": "2026-12-31",
-   "description": "Buy Tickets on Humanitix - Blues for a New Year: Mark Hummel & His All-Star Band + Sam Rudin hosted by The Back Room. The Back Room, 1984 Bonita Ave, Berkeley, CA 94704, USA. Thursday December 31st 2026. Find event information.",
-   "fingerprint": "b06a822eb03c",
-   "id": "ev_cef47cf81bed",
-   "other_urls": [],
-   "rules_score": 60.0,
-   "rules_tier": "strong",
-   "start": "2026-12-31T20:30:00-08:00",
-   "title": "Blues for a New Year: Mark Hummel & His All-Star Band + Sam Rudin",
-   "url": "https://events.humanitix.com/blues-for-a-new-year",
-   "venue": "The Back Room",
-   "why_rules": [
-    "roots_adjacent: blues (+10)",
-    "intimate room: The Back Room (+14)",
-    "booking signal: The Back Room (+8)",
-    "listed by a taste-aligned calendar (+8)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2026-12-18",
-   "description": "Please note – there is a delivery delay set for 2 weeks prior to show.",
-   "fingerprint": "c00b5603ae75",
-   "id": "ev_b3cda34661e6",
-   "other_urls": [
-    "https://apeconcerts.com/events/petey-usa-261218/",
-    "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
-   ],
-   "rules_score": 57.0,
-   "rules_tier": "strong",
-   "start": "2026-12-18T21:00:00-08:00",
-   "title": "Petey USA, Linus Hablot",
-   "url": "https://www.theindependentsf.com/tm-event/petey-usa/",
-   "venue": "The Independent",
-   "why_rules": [
-    "intimate room: The Independent (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "3 independent sources (+8)"
-   ]
-  },
-  {
-   "city": "Albany",
-   "date": "2026-12-19",
-   "description": "Tammy's Camaro at Ivy Room on Dec 19, 2026",
-   "fingerprint": "c7af9c64e9f0",
-   "id": "ev_256a7cfabe65",
-   "other_urls": [
-    "https://tickets.venuepilot.com/e/an-evening-w-tammy-s-camaro-2026-12-19-ivy-room-albany-1ef157",
-    "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
-   ],
-   "rules_score": 57.0,
-   "rules_tier": "strong",
-   "start": "2026-12-19T20:00:00-08:00",
-   "title": "Tammy's Camaro",
-   "url": "https://www.jambase.com/show/tammys-camaro-ivy-room-20261219",
-   "venue": "Ivy Room",
-   "why_rules": [
-    "intimate room: Ivy Room (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "3 independent sources (+8)"
-   ]
-  },
-  {
-   "city": "El Cerrito",
-   "date": "2027-01-09",
-   "description": "",
-   "fingerprint": "a646ae83840c",
-   "id": "ev_91a0ebfd6ab7",
-   "other_urls": [],
-   "rules_score": 50.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-09T20:00:00-08:00",
-   "title": "Maya Bennett, Mona Freda, and Lenore The Troubadour",
-   "url": "https://littlehillelcerrito.com/events/",
-   "venue": "Little Hill Lounge",
-   "why_rules": [
-    "intimate room: Little Hill Lounge (+14)",
-    "booking signal: Little Hill Lounge (+8)",
-    "listed by a taste-aligned calendar (+8)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2026-12-15",
-   "description": "Ruby Haunt at Rickshaw Stop at 2026-12-15T20:00:00-0800",
-   "fingerprint": "8a65ea9ed72a",
-   "id": "ev_357ddd77d588",
-   "other_urls": [
-    "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
-   ],
-   "rules_score": 53.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-15T20:00:00-08:00",
-   "title": "Ruby Haunt, vhs ghost, zz",
-   "url": "https://www.songkick.com/concerts/43325251-ruby-haunt-at-rickshaw-stop",
-   "venue": "Rickshaw Stop",
-   "why_rules": [
-    "intimate room: Rickshaw Stop (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "2 independent sources (+4)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-15",
-   "description": "SF Jazz Center: Henderson Lab: Deitch, Teitel, Fribush; Miner Auditorium: Stella Cole with the Del Sol Quartet",
-   "fingerprint": "6047222d8ffb",
-   "id": "ev_3d08b83ad0dc",
-   "other_urls": [],
-   "rules_score": 53.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-15T00:00:00-08:00",
-   "title": "Henderson Lab: Deitch, Teitel, Fribush; Miner Auditorium: Stella Cole with the Del Sol Quartet",
-   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
-   "venue": "SF Jazz Center",
-   "why_rules": [
-    "jazz_core: jazz (+18)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-16",
-   "description": "SF Jazz Center: Henderson Lab: Deitch, Teitel, Fribush; Miner Auditorium: The Queen's Cartoonists",
-   "fingerprint": "2adcf4cc72c7",
-   "id": "ev_54b06360af85",
-   "other_urls": [],
-   "rules_score": 53.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-16T00:00:00-08:00",
-   "title": "Henderson Lab: Deitch, Teitel, Fribush; Miner Auditorium: The Queen's Cartoonists",
-   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
-   "venue": "SF Jazz Center",
-   "why_rules": [
-    "jazz_core: jazz (+18)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "Albany",
-   "date": "2026-12-16",
-   "description": "with genre - showcase, variety | BANG THE BAY presents | Bang The Bay Presents WEDNESDAY DEC 16TH — BANG THE BAY! Feat. SPITERZ SELF STORAGE ELEGANT TRASH MESSYNESS NICK BANUELOS — Bang The Bay Presents Every First and Third Wednesday At The Ivy Room Early show!!!!!!!!!!!!!!!!!!!!!!!! Doors 6pm / Show 6:30pm $15 Admission / $25 VIP* (*VIP includes a grab bag full of 10 pieces of band merch!!! incl",
-   "fingerprint": "e8bab8bb2907",
-   "id": "ev_5f1ba4969f47",
-   "other_urls": [
-    "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
-   ],
-   "rules_score": 53.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-16T18:30:00-08:00",
-   "title": "BANG THE BAY! + SPITERZ + SELF STORAGE + ELEGANT TRASH + MESSYNESS + NICK BANUELOS",
-   "url": "https://tickets.venuepilot.com/e/bang-the-bay-spiterz-self-storage-elegant-trash-messyness-nick-banuelos-2026-12-16-ivy-room-albany-51ab17",
-   "venue": "Ivy Room",
-   "why_rules": [
-    "intimate room: Ivy Room (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "2 independent sources (+4)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2026-12-16",
-   "description": "Kilowatt: Thunder Boys, Whateverglades, Kilroy Rogers",
-   "fingerprint": "bfdeec43da81",
-   "id": "ev_6dfa06fd1af3",
-   "other_urls": [
-    "https://dice.fm/event/6aed470c59b3330001e7f40a"
-   ],
-   "rules_score": 53.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-16T00:00:00-08:00",
-   "title": "Thunder Boys, Whateverglades, Kilroy Rogers",
-   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
-   "venue": "Kilowatt",
-   "why_rules": [
-    "intimate room: Kilowatt (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "2 independent sources (+4)"
-   ]
-  },
-  {
-   "city": "Albany",
-   "date": "2026-12-17",
-   "description": "with Victor Krummenacher • Greg Lisher • David Immerglück • Michael Jerome • Willie Aron plus special guest Casey Neill | ivy room presents | IVY ROOM PRESENTS — THURSDAY DECEMBER 17TH — VAMPIRE CAN MATING OVEN Playing CVB / Monks of Doom catalog + covers Victor Krummenacher • Greg Lisher • David Immerglück • Michael Jerome • Willie Aron plus special guest CASEY NEILL — 7:00 PM DOORS / 7:300 PM SH",
-   "fingerprint": "2a6a5a96d3b2",
-   "id": "ev_5571e4643564",
-   "other_urls": [
-    "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
-   ],
-   "rules_score": 53.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-17T19:00:00-08:00",
-   "title": "Vampire Can Mating Oven, Victor Krummenacher, Greg Lisher, David Immerglück, Michael Jerome, Willie Aron, Casey Neill",
-   "url": "https://tickets.venuepilot.com/e/vampire-can-mating-oven-da96e9",
-   "venue": "Ivy Room",
-   "why_rules": [
-    "intimate room: Ivy Room (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "2 independent sources (+4)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2026-12-17",
-   "description": "Great American Music Hall: 82MAJOR",
-   "fingerprint": "6ce2a673d367",
-   "id": "ev_a6aad819d026",
-   "other_urls": [
-    "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
-   ],
-   "rules_score": 53.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-17T19:00:00-08:00",
-   "title": "82MAJOR",
-   "url": "https://www.ticketweb.com/event/2026-82major-82club-out-great-american-music-hall-tickets/14355784",
-   "venue": "Great American Music Hall",
-   "why_rules": [
-    "intimate room: Great American Music Hall (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "2 independent sources (+4)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2026-12-17",
-   "description": "Kilowatt: Unresolved Band, The Mosswood Project, Echomarine",
-   "fingerprint": "ca10f5fe1ab3",
-   "id": "ev_bc7f9aab003e",
-   "other_urls": [
-    "https://dice.fm/event/6aa86beafcb1030001a3e04a"
-   ],
-   "rules_score": 53.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-17T00:00:00-08:00",
-   "title": "Unresolved Band, The Mosswood Project, Echomarine",
-   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
-   "venue": "Kilowatt",
-   "why_rules": [
-    "intimate room: Kilowatt (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "2 independent sources (+4)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-18",
-   "description": "SF Jazz Center: Henderson Lab: Skylar Tang Quartet; Miner Auditorium: Cyrus Chestnut plays 'A Charlie Brown Christmas'",
-   "fingerprint": "f618244e9e07",
-   "id": "ev_26beea54df53",
-   "other_urls": [],
-   "rules_score": 53.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-18T00:00:00-08:00",
-   "title": "Henderson Lab: Skylar Tang Quartet; Miner Auditorium: Cyrus Chestnut plays 'A Charlie Brown Christmas'",
-   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
-   "venue": "SF Jazz Center",
-   "why_rules": [
-    "jazz_core: jazz (+18)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "Berkeley",
-   "date": "2026-12-18",
-   "description": "with A Grateful Dead Night | DOORS 7:30 SHOW 8 A tradition started back in the 20th century, Ashkenaz's Grateful Dead Night is always evolving. Led by acclaimed guitarist-singer Stu Allen (of Phil Lesh & Friends, Melvin Seals & JGB, Ghosts of Electricity), a revolving cast of incredibly talented musicians draw from the Grateful Dead's vast catalog to delight Deadheads and dancers of all generation",
-   "fingerprint": "7cb9107bf595",
-   "id": "ev_2b8233a561a3",
-   "other_urls": [
-    "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
-   ],
-   "rules_score": 53.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-18T20:00:00-08:00",
-   "title": "Stu Allen & Reflections",
-   "url": "https://tickets.venuepilot.com/e/stu-allen-reflections-2026-12-18-ashkenaz-music-dance-community-center-berkeley-ba8104",
-   "venue": "Ashkenaz",
-   "why_rules": [
-    "intimate room: Ashkenaz (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "2 independent sources (+4)"
-   ]
-  },
-  {
-   "city": "Santa Cruz",
-   "date": "2027-01-29",
-   "description": "An evening of original music, Peacoat Project is led by Peter Koht and features William Bates-Minou, Maisha Lani, Dan Robbins, Cody Walz, Jordan Zell, Ben Neville and Michael Matthews. Jazz, electronica and soul. Peacoat Project Instagram YouTube Playlist YouTube Channel info/tickets/questions: cbirns@gmail.com",
-   "fingerprint": "21a7fef3db85",
-   "id": "ev_b817490b2fa7",
-   "other_urls": [],
-   "rules_score": 60.0,
-   "rules_tier": "strong",
-   "start": "2027-01-29T20:00:00-08:00",
-   "title": "Peacoat Project",
-   "url": "https://www.kuumbwajazz.org/calendar/peacoat-project-2/",
-   "venue": "Kuumbwa Jazz",
-   "why_rules": [
-    "jazz_core: jazz (+18)",
-    "intimate room: Kuumbwa Jazz (+14)",
-    "booking signal: Kuumbwa Jazz (+8)"
-   ]
-  },
-  {
-   "city": "Albany",
-   "date": "2026-12-18",
-   "description": "with genre - new wave, proto-punk, goth, space rock | ivy room presents | IVY ROOM PRESENTS FRIDAY DECEMBER 18TH — BABY SNUFKIN BELA RUINO LUNAR MISTAKE - PLAYS SPINAL TAP — Doors 7pm / Show 8:00 pm ADVANCE TICKETS AVAILABLE — IVY ROOM 860 San Pablo Ave, Albany • 21+ — BABY SNUFKIN — Underground champions BABY SNUFKIN performed with reckless abandon across the US and Europe from '93-'01 in countle",
-   "fingerprint": "104b7b4b4e08",
-   "id": "ev_c6f1dc34f398",
-   "other_urls": [
-    "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
-   ],
-   "rules_score": 53.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-18T20:00:00-08:00",
-   "title": "Baby Snufkin, Bela Ruino, Lunar Mistake",
-   "url": "https://tickets.venuepilot.com/e/baby-snufkin-bela-ruino-lunar-mistake-2026-12-18-ivy-room-albany-bbe332",
-   "venue": "Ivy Room",
-   "why_rules": [
-    "intimate room: Ivy Room (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "2 independent sources (+4)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2026-12-18",
-   "description": "Milk & Bone at Rickshaw Stop at 2026-12-18T21:00:00-0800",
-   "fingerprint": "7d0638488842",
-   "id": "ev_e99437819710",
-   "other_urls": [
-    "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
-   ],
-   "rules_score": 53.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-18T21:00:00-08:00",
-   "title": "Milk & Bone, Chloe Saavedra, PRXZM",
-   "url": "https://www.songkick.com/concerts/43409494-milk-and-bone-at-rickshaw-stop",
-   "venue": "Rickshaw Stop",
-   "why_rules": [
-    "intimate room: Rickshaw Stop (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "2 independent sources (+4)"
-   ]
-  },
-  {
    "city": "",
    "date": "2026-12-19",
-   "description": "The Jazz School: Adam Shulman Trio plays A Charlie Brown Christmas",
-   "fingerprint": "7651a1d4b5dd",
-   "id": "ev_534e02d82342",
-   "other_urls": [],
-   "rules_score": 58.0,
-   "rules_tier": "strong",
-   "start": "2026-12-19T00:00:00-08:00",
-   "title": "Adam Shulman Trio plays A Charlie Brown Christmas",
-   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
-   "venue": "The Jazz School",
-   "why_rules": [
-    "jazz_core: jazz (+18)",
-    "intimacy: trio (+5)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "Berkeley",
-   "date": "2026-12-19",
-   "description": "with A Grateful Dead Night | Doors 7pm Show 8pm Stu is back again! A tradition started back in the 20th century, Ashkenaz's Grateful Dead Night is always evolving. Led by acclaimed guitarist-singer Allen (of Phil Lesh & Friends, Melvin Seals & JGB, Ghosts of Electricity), a revolving cast of incredibly talented musicians inhabits Mars Hotel, drawing from the Grateful Dead's vast catalog to delight",
-   "fingerprint": "cb27d357ac79",
-   "id": "ev_9424e0d5746f",
-   "other_urls": [
-    "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
-   ],
-   "rules_score": 53.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-19T20:00:00-08:00",
-   "title": "Stu Allen & Mars Hotel",
-   "url": "https://tickets.venuepilot.com/e/stu-allen-mars-hotel-2026-12-19-ashkenaz-music-dance-community-center-berkeley-f7e170",
-   "venue": "Ashkenaz",
-   "why_rules": [
-    "intimate room: Ashkenaz (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "2 independent sources (+4)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-19",
-   "description": "SF Jazz Center: Henderson Lab: David Murray Quartet; Miner Auditorium: Count Basie Orchestra",
-   "fingerprint": "e0e01ad4c44c",
-   "id": "ev_bfcad13f44e4",
-   "other_urls": [],
-   "rules_score": 53.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-19T00:00:00-08:00",
-   "title": "Henderson Lab: David Murray Quartet; Miner Auditorium: Count Basie Orchestra",
-   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
-   "venue": "SF Jazz Center",
-   "why_rules": [
-    "jazz_core: jazz (+18)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-14",
-   "description": "The Freight: 12pm Bobby McFerrin; 7:30pm Freight Singers Community Chorus",
-   "fingerprint": "2e6264c16f99",
-   "id": "ev_8c9bba0d0074",
-   "other_urls": [],
-   "rules_score": 57.0,
-   "rules_tier": "strong",
-   "start": "2026-12-14T00:00:00-08:00",
-   "title": "12pm Bobby McFerrin; 7:30pm Freight Singers Community Chorus",
-   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
-   "venue": "Freight & Salvage",
-   "why_rules": [
-    "intimate room: Freight & Salvage (+14)",
-    "booking signal: Freight & Salvage (+8)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-20",
-   "description": "SF Jazz Center: Henderson Lab: David Murray Quartet; Miner Auditorium: Count Basie Orchestra",
-   "fingerprint": "64237d3c94bc",
-   "id": "ev_e97bcf678aa8",
-   "other_urls": [],
-   "rules_score": 53.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-20T00:00:00-08:00",
-   "title": "Henderson Lab: David Murray Quartet; Miner Auditorium: Count Basie Orchestra",
-   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
-   "venue": "SF Jazz Center",
-   "why_rules": [
-    "jazz_core: jazz (+18)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2026-12-21",
-   "description": "",
-   "fingerprint": "343cd2b8ebdb",
-   "id": "ev_3617a4d059bc",
-   "other_urls": [],
-   "rules_score": 45.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-21T00:00:00-08:00",
-   "title": "Longest Night Party with The Tofanas & Mayya – SF",
-   "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000E8fFdMAJ",
-   "venue": "The Lost Church",
-   "why_rules": [
-    "intimate room: The Lost Church (+14)",
-    "booking signal: The Lost Church (+8)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-18",
-   "description": "The Sound Room: Jun Iida Group",
-   "fingerprint": "5509fc31f3c9",
-   "id": "ev_e07b442e25ef",
-   "other_urls": [],
-   "rules_score": 49.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-18T00:00:00-08:00",
-   "title": "Jun Iida Group",
-   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
-   "venue": "The Sound Room",
-   "why_rules": [
-    "intimate room: The Sound Room (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-19",
-   "description": "Sweetwater Music Hall: Josh Zee And Friends Holiday Edition",
-   "fingerprint": "2752da3d929f",
-   "id": "ev_013c5bf78ce4",
+   "description": "The Chapel: Ramones X, Living Eyes",
+   "fingerprint": "55708956093a",
+   "id": "ev_cac8c02c270c",
    "other_urls": [],
    "rules_score": 57.0,
    "rules_tier": "strong",
    "start": "2026-12-19T00:00:00-08:00",
-   "title": "Josh Zee And Friends Holiday Edition",
+   "title": "Ramones X, Living Eyes",
    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
-   "venue": "Sweetwater Music Hall",
+   "venue": "The Chapel",
    "why_rules": [
-    "intimate room: Sweetwater Music Hall (+14)",
-    "booking signal: Sweetwater Music Hall (+8)",
+    "intimate room: The Chapel (+14)",
+    "booking signal: The Chapel (+8)",
     "listed by a taste-aligned calendar (+12)",
     "location unresolved (no penalty)"
    ]
@@ -522,26 +38,6 @@
    "venue": "The Sound Room",
    "why_rules": [
     "intimate room: The Sound Room (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-19",
-   "description": "The Chapel: Ramones X, Living Eyes",
-   "fingerprint": "55708956093a",
-   "id": "ev_cac8c02c270c",
-   "other_urls": [],
-   "rules_score": 57.0,
-   "rules_tier": "strong",
-   "start": "2026-12-19T00:00:00-08:00",
-   "title": "Ramones X, Living Eyes",
-   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
-   "venue": "The Chapel",
-   "why_rules": [
-    "intimate room: The Chapel (+14)",
-    "booking signal: The Chapel (+8)",
     "listed by a taste-aligned calendar (+12)",
     "location unresolved (no penalty)"
    ]
@@ -683,6 +179,24 @@
    ]
   },
   {
+   "city": "Santa Rosa",
+   "date": "2026-12-20",
+   "description": "",
+   "fingerprint": "e2dbbcd677f7",
+   "id": "ev_84bf3bf01d4d",
+   "other_urls": [],
+   "rules_score": 45.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-20T00:00:00-08:00",
+   "title": "Monica Nevi – Santa Rosa",
+   "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000DgWqPMAV",
+   "venue": "The Lost Church",
+   "why_rules": [
+    "intimate room: The Lost Church (+14)",
+    "booking signal: The Lost Church (+8)"
+   ]
+  },
+  {
    "city": "",
    "date": "2026-12-14",
    "description": "The Starry Plough: Irish Céili (\"KAY-LEE\") Dance with live band",
@@ -794,6 +308,484 @@
     "intimate room: The Independent (+14)",
     "listed by a taste-aligned calendar (+12)",
     "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2026-12-23",
+   "description": "with Lady OFLO",
+   "fingerprint": "3dc69d4c5310",
+   "id": "ev_172fe206b447",
+   "other_urls": [],
+   "rules_score": 45.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-23T20:00:00-08:00",
+   "title": "The Fabulous Bud E. Luv Christmas Extravaganza",
+   "url": "https://wl.seetickets.us/event/the-fabulous-bud-e-luv-christmas-extravaganza/710438?afflky=TheChapel",
+   "venue": "The Chapel",
+   "why_rules": [
+    "intimate room: The Chapel (+14)",
+    "booking signal: The Chapel (+8)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2026-12-17",
+   "description": "Rickshaw Stop: Starcrawler, Starzdust, Tess & The Details",
+   "fingerprint": "6736ec70008f",
+   "id": "ev_248b07788450",
+   "other_urls": [],
+   "rules_score": 49.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-17T00:00:00-08:00",
+   "title": "Starcrawler, Starzdust, Tess & The Details",
+   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
+   "venue": "Rickshaw Stop",
+   "why_rules": [
+    "intimate room: Rickshaw Stop (+14)",
+    "listed by a taste-aligned calendar (+12)",
+    "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2026-12-17",
+   "description": "The Starry Plough: Free Funk Glory Jams",
+   "fingerprint": "df6e86ab1e87",
+   "id": "ev_83faca0e7fba",
+   "other_urls": [],
+   "rules_score": 49.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-17T00:00:00-08:00",
+   "title": "Free Funk Glory Jams",
+   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
+   "venue": "The Starry Plough",
+   "why_rules": [
+    "intimate room: The Starry Plough (+14)",
+    "listed by a taste-aligned calendar (+12)",
+    "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2026-12-11",
+   "description": "Trippie Redd at The Warfield at 2026-12-11T19:00:00-0800",
+   "fingerprint": "0ecbd3caf05f",
+   "id": "ev_96318ee2274f",
+   "other_urls": [
+    "https://kalx.berkeley.edu/event/events-december-7-13-2026/",
+    "https://www.jambase.com/show/trippie-redd-the-warfield-20261211"
+   ],
+   "rules_score": 43.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-11T19:00:00-08:00",
+   "title": "Trippie Redd, TopOppGen, K Suave, BalloutDaDon, Gigi Holland, Goldie",
+   "url": "https://www.songkick.com/concerts/43431276-trippie-redd-at-warfield",
+   "venue": "The Warfield",
+   "why_rules": [
+    "listed by a taste-aligned calendar (+12)",
+    "3 independent sources (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2026-12-23",
+   "description": "Ray at The Independent at 2026-12-23T20:00:00-0800",
+   "fingerprint": "7dae0bb6b2ff",
+   "id": "ev_bd7bf342dd59",
+   "other_urls": [
+    "https://www.theindependentsf.com/tm-event/ray-and-paul-2/",
+    "https://apeconcerts.com/events/ray-and-paul-261223/"
+   ],
+   "rules_score": 45.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-23T20:00:00-08:00",
+   "title": "Ray and Paul",
+   "url": "https://www.songkick.com/concerts/43465975-ray-at-independent",
+   "venue": "The Independent",
+   "why_rules": [
+    "intimate room: The Independent (+14)",
+    "3 independent sources (+8)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2026-12-17",
+   "description": "Thee Stork Club: Lotus Girl, Scissoring, 555, Moth Morgue, Bit Rot",
+   "fingerprint": "afa447990e19",
+   "id": "ev_d630d4d21184",
+   "other_urls": [],
+   "rules_score": 49.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-17T00:00:00-08:00",
+   "title": "Lotus Girl, Scissoring, 555, Moth Morgue, Bit Rot",
+   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
+   "venue": "Thee Stork Club",
+   "why_rules": [
+    "intimate room: Thee Stork Club (+14)",
+    "listed by a taste-aligned calendar (+12)",
+    "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2026-12-18",
+   "description": "Thee Stork Club: Lucifixion, Funeral Chant, Samiarus",
+   "fingerprint": "3dc2f65a6287",
+   "id": "ev_ba72eb03111f",
+   "other_urls": [],
+   "rules_score": 49.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-18T00:00:00-08:00",
+   "title": "Lucifixion, Funeral Chant, Samiarus",
+   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
+   "venue": "Thee Stork Club",
+   "why_rules": [
+    "intimate room: Thee Stork Club (+14)",
+    "listed by a taste-aligned calendar (+12)",
+    "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2026-12-18",
+   "description": "Make Out Room: Fantasy, Sh*tty Sh*tty Band Band",
+   "fingerprint": "10ba68417823",
+   "id": "ev_ce41b7030388",
+   "other_urls": [],
+   "rules_score": 49.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-18T00:00:00-08:00",
+   "title": "Fantasy, Sh*tty Sh*tty Band Band",
+   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
+   "venue": "Make Out Room",
+   "why_rules": [
+    "intimate room: Make Out Room (+14)",
+    "listed by a taste-aligned calendar (+12)",
+    "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "El Cerrito",
+   "date": "2026-12-18",
+   "description": "Little Hill Lounge: Cacklemore Comedy",
+   "fingerprint": "eca535a0ae34",
+   "id": "ev_e6bde03c4415",
+   "other_urls": [
+    "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   ],
+   "rules_score": 36.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-18T20:00:00-08:00",
+   "title": "Cacklemore Comedy",
+   "url": "https://littlehillelcerrito.com/events/",
+   "venue": "Little Hill Lounge",
+   "why_rules": [
+    "noise_other: comedy (-25)",
+    "intimate room: Little Hill Lounge (+14)",
+    "booking signal: Little Hill Lounge (+8)",
+    "listed by a taste-aligned calendar (+12)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2026-12-19",
+   "description": "Thee Stork Club: Hot Goth Night",
+   "fingerprint": "be71b7985f80",
+   "id": "ev_11c424ab1a40",
+   "other_urls": [],
+   "rules_score": 49.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-19T00:00:00-08:00",
+   "title": "Hot Goth Night",
+   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
+   "venue": "Thee Stork Club",
+   "why_rules": [
+    "intimate room: Thee Stork Club (+14)",
+    "listed by a taste-aligned calendar (+12)",
+    "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2026-12-19",
+   "description": "Kilowatt: 1pm Bad Camper, The Lighting Section, Benny La Mar",
+   "fingerprint": "645adc0b2ef2",
+   "id": "ev_66c02c3d628a",
+   "other_urls": [],
+   "rules_score": 49.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-19T00:00:00-08:00",
+   "title": "1pm Bad Camper, The Lighting Section, Benny La Mar",
+   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
+   "venue": "Kilowatt",
+   "why_rules": [
+    "intimate room: Kilowatt (+14)",
+    "listed by a taste-aligned calendar (+12)",
+    "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2026-12-19",
+   "description": "The Starry Plough: Faisal and Alia's Hafla with Nemat Battah & Aubree Hill",
+   "fingerprint": "37c7335e8376",
+   "id": "ev_a058a908649b",
+   "other_urls": [],
+   "rules_score": 49.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-19T00:00:00-08:00",
+   "title": "Faisal and Alia's Hafla with Nemat Battah & Aubree Hill",
+   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
+   "venue": "The Starry Plough",
+   "why_rules": [
+    "intimate room: The Starry Plough (+14)",
+    "listed by a taste-aligned calendar (+12)",
+    "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2026-12-19",
+   "description": "Make Out Room: The Aerosols, Tarnation",
+   "fingerprint": "6de8e90ff758",
+   "id": "ev_b58f9cdb5672",
+   "other_urls": [],
+   "rules_score": 49.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-19T00:00:00-08:00",
+   "title": "The Aerosols, Tarnation",
+   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
+   "venue": "Make Out Room",
+   "why_rules": [
+    "intimate room: Make Out Room (+14)",
+    "listed by a taste-aligned calendar (+12)",
+    "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2026-12-20",
+   "description": "Make Out Room: Recliner, Vices, Kicking Rocks",
+   "fingerprint": "61ea4359617f",
+   "id": "ev_1817daa5f806",
+   "other_urls": [],
+   "rules_score": 49.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-20T00:00:00-08:00",
+   "title": "Recliner, Vices, Kicking Rocks",
+   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
+   "venue": "Make Out Room",
+   "why_rules": [
+    "intimate room: Make Out Room (+14)",
+    "listed by a taste-aligned calendar (+12)",
+    "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2026-12-20",
+   "description": "Great American Music Hall: 2pm The Mother Hips, Anna Hillburg",
+   "fingerprint": "0acf804f2a6f",
+   "id": "ev_62eeadcaf263",
+   "other_urls": [],
+   "rules_score": 49.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-20T00:00:00-08:00",
+   "title": "2pm The Mother Hips, Anna Hillburg",
+   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
+   "venue": "Great American Music Hall",
+   "why_rules": [
+    "intimate room: Great American Music Hall (+14)",
+    "listed by a taste-aligned calendar (+12)",
+    "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2026-12-20",
+   "description": "The Starry Plough: Irish Session",
+   "fingerprint": "539c7d4e3e1e",
+   "id": "ev_80f014b73297",
+   "other_urls": [],
+   "rules_score": 49.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-20T00:00:00-08:00",
+   "title": "Irish Session",
+   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
+   "venue": "The Starry Plough",
+   "why_rules": [
+    "intimate room: The Starry Plough (+14)",
+    "listed by a taste-aligned calendar (+12)",
+    "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "Oakland",
+   "date": "2026-12-14",
+   "description": "Mike Stern at Yoshi's at 2026-12-14T19:30:00-0800",
+   "fingerprint": "e54dbd14beea",
+   "id": "ev_de1eb7ae1d72",
+   "other_urls": [
+    "https://yoshis.com/events/buy-tickets/mike-stern/detail",
+    "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   ],
+   "rules_score": 43.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-14T19:30:00-08:00",
+   "title": "Mike Stern",
+   "url": "https://www.songkick.com/concerts/43434296-mike-stern-at-yoshis",
+   "venue": "Yoshi's Oakland",
+   "why_rules": [
+    "listed by a taste-aligned calendar (+12)",
+    "3 independent sources (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2026-12-15",
+   "description": "Bernadette Peters and San Francisco Symphony at Davies Symphony Hall at 2026-12-15T19:30:00-0800",
+   "fingerprint": "64af92240f81",
+   "id": "ev_8ed0fff123b3",
+   "other_urls": [
+    "https://www.jambase.com/show/bernadette-peters-davies-symphony-hall-20261215",
+    "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   ],
+   "rules_score": 43.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-15T19:30:00-08:00",
+   "title": "Bernadette Peters and the San Francisco Symphony",
+   "url": "https://www.songkick.com/concerts/43364802-bernadette-peters-at-davies-symphony-hall",
+   "venue": "Davies Symphony Hall",
+   "why_rules": [
+    "listed by a taste-aligned calendar (+12)",
+    "3 independent sources (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2026-12-15",
+   "description": "Syd at Castro Theatre at 2026-12-15T20:00:00-0800",
+   "fingerprint": "f52bf2fab6ff",
+   "id": "ev_a56b4396af8b",
+   "other_urls": [
+    "https://apeconcerts.com/events/syd-261215/",
+    "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   ],
+   "rules_score": 43.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-15T20:00:00-08:00",
+   "title": "Syd",
+   "url": "https://www.songkick.com/concerts/43417017-syd-at-castro-theatre",
+   "venue": "Castro Theatre",
+   "why_rules": [
+    "listed by a taste-aligned calendar (+12)",
+    "3 independent sources (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2026-12-15",
+   "description": "Live Nation presents Doors 7 PM · Show 8 PM Cafe du Nord · Downstairs All ages Tickets $28.30 Tickets: https://www.ticketweb.com/event/josie-edwards-cafe-du-nord-tickets/14296744?pl=cafedunord&REFID=clientsitewp https://cafedunord.com/shows/2026-12-15-josie-edwards",
+   "fingerprint": "09cca17ea5f6",
+   "id": "ev_b447925ff432",
+   "other_urls": [
+    "https://www.songkick.com/concerts/43406769-josie-edwards-at-cafe-du-nord",
+    "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   ],
+   "rules_score": 43.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-15T19:00:00-08:00",
+   "title": "Josie Edwards at Cafe du Nord",
+   "url": "https://cafedunord.com/shows/2026-12-15-josie-edwards",
+   "venue": "Cafe du Nord, 2174 Market St, San Francisco, CA 94114",
+   "why_rules": [
+    "listed by a taste-aligned calendar (+12)",
+    "3 independent sources (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2026-12-16",
+   "description": "Yung Gravy and Terror Reid at The Fillmore at 2026-12-16T20:00:00-0800",
+   "fingerprint": "739467657b33",
+   "id": "ev_1e2b0c53f1cc",
+   "other_urls": [
+    "https://www.ticketmaster.com/yung-gravy-the-joyrider-tour-san-francisco-california-12-16-2026/event/1C006515F563DE3C",
+    "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   ],
+   "rules_score": 43.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-16T20:00:00-08:00",
+   "title": "Yung Gravy, Terror Reid",
+   "url": "https://www.songkick.com/concerts/43381780-yung-gravy-at-fillmore",
+   "venue": "The Fillmore",
+   "why_rules": [
+    "listed by a taste-aligned calendar (+12)",
+    "3 independent sources (+8)"
+   ]
+  },
+  {
+   "city": "Oakland",
+   "date": "2026-12-17",
+   "description": "Robert Glasper at Yoshi's at 2026-12-17T21:30:00-0800",
+   "fingerprint": "d087dc672884",
+   "id": "ev_188993437b21",
+   "other_urls": [
+    "https://yoshis.com/events/buy-tickets/robert-glasper-24/detail",
+    "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   ],
+   "rules_score": 43.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-17T21:30:00-08:00",
+   "title": "Robert Glasper",
+   "url": "https://www.songkick.com/concerts/43434298-robert-glasper-at-yoshis",
+   "venue": "Yoshi's Oakland",
+   "why_rules": [
+    "listed by a taste-aligned calendar (+12)",
+    "3 independent sources (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2026-12-18",
+   "description": "Venna (UK) and K.Hall at Castro Theatre at 2026-12-18T20:00:00-0800",
+   "fingerprint": "f80837615e2b",
+   "id": "ev_1e7f04ed0ad4",
+   "other_urls": [
+    "https://apeconcerts.com/events/venna-261218/",
+    "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   ],
+   "rules_score": 43.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-18T20:00:00-08:00",
+   "title": "Venna (UK)",
+   "url": "https://www.songkick.com/concerts/43361901-venna-uk-at-castro-theatre",
+   "venue": "Castro Theatre",
+   "why_rules": [
+    "listed by a taste-aligned calendar (+12)",
+    "3 independent sources (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2026-12-18",
+   "description": "Death Angel - Another 11th Annual Death Angel Xmas Show 2026 at The Fillmore at 2026-12-18T20:00:00-0800",
+   "fingerprint": "1c34bd96a44d",
+   "id": "ev_25215426536e",
+   "other_urls": [
+    "https://www.ticketmaster.com/death-angel-another-11th-annual-death-san-francisco-california-12-18-2026/event/1C00651CBAE1F3E6",
+    "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   ],
+   "rules_score": 43.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-18T20:00:00-08:00",
+   "title": "Death Angel - Another 11th Annual Death Angel Xmas Show 2026",
+   "url": "https://www.songkick.com/festivals/3803406-death-angel-another-11th-annual-death-angel-xmas-show/id/43393988-death-angel--another-11th-annual-death-angel-xmas-show-2026",
+   "venue": "The Fillmore",
+   "why_rules": [
+    "listed by a taste-aligned calendar (+12)",
+    "3 independent sources (+8)"
    ]
   }
  ]
