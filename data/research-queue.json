@@ -1,7 +1,7 @@
 {
- "backlog": 1087,
+ "backlog": 1104,
  "count": 40,
- "generated_at": "2026-12-10T22:44:41+00:00",
+ "generated_at": "2026-12-11T06:44:10+00:00",
  "items": [
   {
    "city": "Berkeley",
@@ -65,6 +65,25 @@
     "intimate room: Ivy Room (+14)",
     "listed by a taste-aligned calendar (+12)",
     "3 independent sources (+8)"
+   ]
+  },
+  {
+   "city": "El Cerrito",
+   "date": "2027-01-09",
+   "description": "",
+   "fingerprint": "a646ae83840c",
+   "id": "ev_91a0ebfd6ab7",
+   "other_urls": [],
+   "rules_score": 50.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-09T20:00:00-08:00",
+   "title": "Maya Bennett, Mona Freda, and Lenore The Troubadour",
+   "url": "https://littlehillelcerrito.com/events/",
+   "venue": "Little Hill Lounge",
+   "why_rules": [
+    "intimate room: Little Hill Lounge (+14)",
+    "booking signal: Little Hill Lounge (+8)",
+    "listed by a taste-aligned calendar (+8)"
    ]
   },
   {
@@ -206,6 +225,27 @@
    "venue": "Great American Music Hall",
    "why_rules": [
     "intimate room: Great American Music Hall (+14)",
+    "listed by a taste-aligned calendar (+12)",
+    "2 independent sources (+4)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2026-12-17",
+   "description": "Kilowatt: Unresolved Band, The Mosswood Project, Echomarine",
+   "fingerprint": "ca10f5fe1ab3",
+   "id": "ev_bc7f9aab003e",
+   "other_urls": [
+    "https://dice.fm/event/6aa86beafcb1030001a3e04a"
+   ],
+   "rules_score": 53.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-17T00:00:00-08:00",
+   "title": "Unresolved Band, The Mosswood Project, Echomarine",
+   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
+   "venue": "Kilowatt",
+   "why_rules": [
+    "intimate room: Kilowatt (+14)",
     "listed by a taste-aligned calendar (+12)",
     "2 independent sources (+4)"
    ]
@@ -625,6 +665,24 @@
    ]
   },
   {
+   "city": "San Francisco",
+   "date": "2026-12-31",
+   "description": "",
+   "fingerprint": "b54ce9247235",
+   "id": "ev_0c13b1eb7cac",
+   "other_urls": [],
+   "rules_score": 42.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-31T00:00:00-08:00",
+   "title": "The Setup – San Francisco",
+   "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000EWcIDMA1",
+   "venue": "The Lost Church",
+   "why_rules": [
+    "intimate room: The Lost Church (+14)",
+    "booking signal: The Lost Church (+8)"
+   ]
+  },
+  {
    "city": "",
    "date": "2026-12-14",
    "description": "The Starry Plough: Irish Céili (\"KAY-LEE\") Dance with live band",
@@ -734,62 +792,6 @@
    "venue": "The Independent",
    "why_rules": [
     "intimate room: The Independent (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2026-12-23",
-   "description": "with Lady OFLO",
-   "fingerprint": "3dc69d4c5310",
-   "id": "ev_172fe206b447",
-   "other_urls": [],
-   "rules_score": 45.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-23T20:00:00-08:00",
-   "title": "The Fabulous Bud E. Luv Christmas Extravaganza",
-   "url": "https://wl.seetickets.us/event/the-fabulous-bud-e-luv-christmas-extravaganza/710438?afflky=TheChapel",
-   "venue": "The Chapel",
-   "why_rules": [
-    "intimate room: The Chapel (+14)",
-    "booking signal: The Chapel (+8)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-17",
-   "description": "Rickshaw Stop: Starcrawler, Starzdust, Tess & The Details",
-   "fingerprint": "6736ec70008f",
-   "id": "ev_248b07788450",
-   "other_urls": [],
-   "rules_score": 49.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-17T00:00:00-08:00",
-   "title": "Starcrawler, Starzdust, Tess & The Details",
-   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
-   "venue": "Rickshaw Stop",
-   "why_rules": [
-    "intimate room: Rickshaw Stop (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-17",
-   "description": "The Starry Plough: Free Funk Glory Jams",
-   "fingerprint": "df6e86ab1e87",
-   "id": "ev_83faca0e7fba",
-   "other_urls": [],
-   "rules_score": 49.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-17T00:00:00-08:00",
-   "title": "Free Funk Glory Jams",
-   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
-   "venue": "The Starry Plough",
-   "why_rules": [
-    "intimate room: The Starry Plough (+14)",
     "listed by a taste-aligned calendar (+12)",
     "location unresolved (no penalty)"
    ]
