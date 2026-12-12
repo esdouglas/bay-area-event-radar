@@ -716,6 +716,26 @@
    "Which ensembles play each night is not listed."
   ]
  },
+ "ev_05af86714ace": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Jazz School: Adult Student Performances",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "b09539d92849",
+  "fit": 8,
+  "performers": [],
+  "reason": "Adult student recital at The Jazz School (California Jazz Conservatory). A student showcase, not a concert he would seek out. Skip.",
+  "researched_at": "2026-12-12T22:43:12+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Format inferred from title."
+  ]
+ },
  "ev_0622a565b20b": {
   "evidence": [
    {
@@ -1265,6 +1285,32 @@
    "Septet lineup not listed."
   ]
  },
+ "ev_0c13b1eb7cac": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Setup – San Francisco",
+    "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000EWcIDMA1"
+   }
+  ],
+  "fingerprint": "b54ce9247235",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "The Setup",
+    "significance": "none"
+   }
+  ],
+  "reason": "The Setup at The Lost Church in San Francisco on New Year's Eve. The listing has no description and I do not recognize the act, so there is nothing to judge it on.",
+  "researched_at": "2026-12-12T22:43:12+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No listing description captured; genre unknown."
+  ]
+ },
  "ev_0c9707ba9df0": {
   "evidence": [
    {
@@ -1356,6 +1402,42 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Performers not named.",
    "One of three nights (Dec 4-6)."
+  ]
+ },
+ "ev_0e02be932717": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: UC Theatre: Ben Harper and the Innocent Criminals, Adam Met",
+    "url": "https://www.theuctheatre.org/shows/ben-harper-and-the-innocent-criminals-17-dec"
+   }
+  ],
+  "fingerprint": "22fe91d359e2",
+  "fit": 55,
+  "performers": [
+   {
+    "known_for": "Lap-steel roots, blues and soul rock (background knowledge)",
+    "name": "Ben Harper and the Innocent Criminals",
+    "significance": "major"
+   },
+   {
+    "known_for": "Bassist of AJR (per listing)",
+    "name": "Adam Met",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "The Gilman Project",
+    "significance": "none"
+   }
+  ],
+  "reason": "Ben Harper and the Innocent Criminals play a benefit at The UC Theatre in Berkeley, with The Gilman Project and Adam Met of AJR. (Background knowledge: Harper is a Weissenborn lap-steel player whose roots-blues-soul catalog spans three decades.) A big name in a mid-size room close to home, but more mainstream roots-rock than his core traditions, and benefit pricing is likely high.",
+  "researched_at": "2026-12-12T22:43:12+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Ticket price for a benefit not known."
   ]
  },
  "ev_0e6e6b0f16fd": {
@@ -2304,6 +2386,36 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Recurring jam, not a performance."
+  ]
+ },
+ "ev_172fe206b447": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: with Lady OFLO",
+    "url": "https://wl.seetickets.us/event/the-fabulous-bud-e-luv-christmas-extravaganza/710438?afflky=TheChapel"
+   }
+  ],
+  "fingerprint": "3dc69d4c5310",
+  "fit": 15,
+  "performers": [
+   {
+    "known_for": "SF lounge-singer persona act (background knowledge)",
+    "name": "Bud E. Luv",
+    "significance": "local"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Lady OFLO",
+    "significance": "none"
+   }
+  ],
+  "reason": "The Fabulous Bud E. Luv Christmas Extravaganza at The Chapel, with Lady OFLO. (Background knowledge: Bud E. Luv is a long-running SF lounge-singer persona act.) A campy holiday revue rather than music he seeks out.",
+  "researched_at": "2026-12-12T22:43:12+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_173a06af46ca": {
@@ -3754,6 +3866,41 @@
    "Unclear whether this is the same Sangwoo profiled by KEXP"
   ]
  },
+ "ev_248b07788450": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Rickshaw Stop: Starcrawler, Starzdust, Tess & The Details",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "6736ec70008f",
+  "fit": 22,
+  "performers": [
+   {
+    "known_for": "LA glam-punk band (background knowledge)",
+    "name": "Starcrawler",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Starzdust",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Tess & The Details",
+    "significance": "none"
+   }
+  ],
+  "reason": "Starcrawler with Starzdust and Tess and The Details at Rickshaw Stop. (Background knowledge: Starcrawler is an LA glam-punk band.) Energetic, but outside his roots, jazz and hip-hop interests.",
+  "researched_at": "2026-12-12T22:43:12+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_24c57f344789": {
   "evidence": [
    {
@@ -4993,6 +5140,47 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Afternoon start on a Friday per listing; check it fits his schedule.",
    "Whether the full trio or only the duo appears; listing says duo."
+  ]
+ },
+ "ev_2d86f579f19a": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Independent: Labiahead, Charlene Kaye, Lena Hall, Meg Toohey",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "b28625bbadfc",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "Tony-winning Broadway actor and singer (background knowledge)",
+    "name": "Lena Hall",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Singer-songwriter (background knowledge, uncertain)",
+    "name": "Charlene Kaye",
+    "significance": "local"
+   },
+   {
+    "known_for": "Guitarist and songwriter with Broadway credits (background knowledge)",
+    "name": "Meg Toohey",
+    "significance": "local"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Labiahead",
+    "significance": "none"
+   }
+  ],
+  "reason": "Labiahead, Charlene Kaye, Lena Hall and Meg Toohey at The Independent in SF. (Background knowledge: Lena Hall won a Tony for 'Hedwig and the Angry Inch', and Meg Toohey is a Broadway-connected guitarist, so this is a Broadway-adjacent rock bill.) More for his partner's love of musicals and stage stars than his own taste.",
+  "researched_at": "2026-12-12T22:43:12+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Whether this is a band, a revue or separate sets is not stated."
   ]
  },
  "ev_2d96d87856a4": {
@@ -6688,6 +6876,32 @@
   "tier": "low",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_3a92ef4217d2": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: DINNER SHOW WITH LOWATTERS The LoWatters are Ethan Okamura, Steve Trivelpiece, and Jason Loeks. The band formed in the fall of 2014 and almost immediately started performing intimate shows near their home in Northern California. In the summer of 2015 they recorded their debut album live at Skywalker Sound. The album was voted by the Marin Independent Journal as one of the top 10 local albums of 20",
+    "url": "https://ranchonicasio.com/event/lowatters-8/"
+   }
+  ],
+  "fingerprint": "9cb77af009a6",
+  "fit": 46,
+  "performers": [
+   {
+    "known_for": "Marin Americana trio (per listing)",
+    "name": "The LoWatters",
+    "significance": "local"
+   }
+  ],
+  "reason": "The LoWatters, a Marin Americana trio (Ethan Okamura, Steve Trivelpiece, Jason Loeks) formed in 2014, play a Rancho Nicasio dinner show. Their debut was recorded live at Skywalker Sound and named a top local album by the Marin Independent Journal. Pleasant local roots fare rather than anything tied to his core traditions, and a long drive from Oakland.",
+  "researched_at": "2026-12-12T22:43:12+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No background knowledge of the band beyond the listing."
   ]
  },
  "ev_3af054fcf565": {
@@ -10896,6 +11110,43 @@
    "Listing text is a single line; set length and guests unknown."
   ]
  },
+ "ev_5cae0d9e3e15": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Make Out Room: Karl Evangelista, Grex, Rent Romus",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "2648cfd21e5a",
+  "fit": 72,
+  "performers": [
+   {
+    "known_for": "Bay Area improvising guitarist; recorded with Andrew Cyrille and William Parker (background knowledge)",
+    "name": "Karl Evangelista",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Evangelista and Rei Scampavia's avant-rock/jazz duo (background knowledge)",
+    "name": "Grex",
+    "significance": "local"
+   },
+   {
+    "known_for": "Bay Area free-jazz saxophonist, Edgetone Records (background knowledge)",
+    "name": "Rent Romus",
+    "significance": "local"
+   }
+  ],
+  "reason": "Karl Evangelista, Grex and Rent Romus play the Make Out Room in SF, a core Bay Area free-improv bill. (Background knowledge: guitarist Karl Evangelista leads Grex with Rei Scampavia and has worked with Andrew Cyrille and William Parker; saxophonist Rent Romus runs the Edgetone label and the Outsound scene.) Adventurous, emotionally intense improvised music in a small room for a cover around $10 to $15.",
+  "researched_at": "2026-12-12T22:43:12+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Set order and whether Evangelista plays solo or with a group not stated.",
+   "Price is an estimate."
+  ]
+ },
  "ev_5d01694156f2": {
   "evidence": [
    {
@@ -12146,6 +12397,42 @@
   "tier": "low",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_66c02c3d628a": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Kilowatt: 1pm Bad Camper, The Lighting Section, Benny La Mar",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "645adc0b2ef2",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Bad Camper",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "The Lighting Section",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Benny La Mar",
+    "significance": "none"
+   }
+  ],
+  "reason": "A 1pm bill of Bad Camper, The Lighting Section and Benny La Mar at Kilowatt in SF. I do not recognize these acts and the listing gives no genre, so I cannot judge fit. Kilowatt daytime shows are usually local indie or punk.",
+  "researched_at": "2026-12-12T22:43:12+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No genre or description in the listing; performers unrecognized."
   ]
  },
  "ev_67231502fe04": {
@@ -13466,6 +13753,32 @@
    "No description captured; band identity from background knowledge."
   ]
  },
+ "ev_710d0825add3": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The DeLuxe: DeLuxe Jazz Collective",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "2f05e77c3fdd",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "DeLuxe Jazz Collective",
+    "significance": "none"
+   }
+  ],
+  "reason": "DeLuxe Jazz Collective at The DeLuxe. I do not recognize the group and the listing gives only the name, so I cannot tell if this is a house jam or a featured band.",
+  "researched_at": "2026-12-12T22:43:12+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Venue location and lineup unknown."
+  ]
+ },
  "ev_71677d822430": {
   "evidence": [
    {
@@ -14193,6 +14506,32 @@
    "No genre or description captured."
   ]
  },
+ "ev_75fef3f97a70": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: DINNER SHOW WITH DON BASSEY & FRIENDS Rancho Debut! Don Bassey and Friends celebrate the release of their album \"Play Nice Together\" on Westaire Records. Don is bringing an All-Star Band along with some very special guests to Rancho!",
+    "url": "https://ranchonicasio.com/event/don-bassey-friends-rancho-debut/"
+   }
+  ],
+  "fingerprint": "e394f554e142",
+  "fit": 35,
+  "performers": [
+   {
+    "known_for": "Not identified; album 'Play Nice Together' (per listing)",
+    "name": "Don Bassey",
+    "significance": "none"
+   }
+  ],
+  "reason": "Don Bassey and Friends make their Rancho Nicasio debut celebrating the album 'Play Nice Together' on Westaire Records, with an all-star band and special guests. I do not know Bassey and the listing does not give a genre, so fit cannot be judged; the 'play' theater match is a false positive.",
+  "researched_at": "2026-12-12T22:43:12+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Genre and band members not stated."
+  ]
+ },
  "ev_76252e3eefa7": {
   "evidence": [
    {
@@ -14477,6 +14816,32 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Artist details are background knowledge."
+  ]
+ },
+ "ev_77ba2b621fa9": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Buy Tickets on Humanitix - Dirty Cello hosted by The Back Room. The Back Room, 1984 Bonita Ave, Berkeley, CA 94704, USA. Friday January 8th 2027. Find event information.",
+    "url": "https://events.humanitix.com/dirty-cello"
+   }
+  ],
+  "fingerprint": "0a001a09bec0",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "Rebecca Roudman's cello-led blues/bluegrass band from SF (background knowledge)",
+    "name": "Dirty Cello",
+    "significance": "local"
+   }
+  ],
+  "reason": "Dirty Cello plays The Back Room in Berkeley, a small listening room. (Background knowledge: Dirty Cello is cellist Rebecca Roudman's San Francisco band, playing blues, bluegrass and rock on cello with a high-energy, fiddle-tune feel.) A fun, nearby, intimate show with some string-band DNA, though more novelty-crossover than deep tradition.",
+  "researched_at": "2026-12-12T22:43:12+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Listing text names no lineup or style; identification is from background knowledge."
   ]
  },
  "ev_77d61cd5629a": {
@@ -15281,6 +15646,32 @@
    "Listing is a JamBase stub; current lineup not named."
   ]
  },
+ "ev_7da81d57621b": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Dinner Show with LE JAZZ HOT QUARTET – French Gypsy Jazz Bring your sweetheart Sunday night, Feb. 14th for a romantic evening with live music, fabulous food & drink!",
+    "url": "https://ranchonicasio.com/event/valentines-day-dinner-show-with-le-jazz-hot-quartet-2026-2/"
+   }
+  ],
+  "fingerprint": "7ab27056acd8",
+  "fit": 35,
+  "performers": [
+   {
+    "known_for": "Gypsy jazz quartet (per listing)",
+    "name": "Le Jazz Hot Quartet",
+    "significance": "local"
+   }
+  ],
+  "reason": "Le Jazz Hot Quartet plays French gypsy jazz at a Valentine's Day dinner show at Rancho Nicasio. It is a romantic dinner-music booking rather than an adventurous improvised set. Could work as a date night with his partner, but not a priority show.",
+  "researched_at": "2026-12-12T22:43:12+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Could not identify the players."
+  ]
+ },
  "ev_7de89341bff6": {
   "evidence": [
    {
@@ -15857,6 +16248,33 @@
    "Location of The DeLuxe not stated in the listing."
   ]
  },
+ "ev_812f76affbb7": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Sound Room: Kenny Washington Quartet",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "dc7e1a74f539",
+  "fit": 55,
+  "performers": [
+   {
+    "known_for": "Bay Area jazz vocalist, or the NYC drummer of the same name (background knowledge)",
+    "name": "Kenny Washington",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Kenny Washington Quartet at The Sound Room, Oakland's small listening-room jazz club. (Background knowledge: most likely Kenny Washington the Bay Area jazz vocalist, a scat-heavy, swinging singer with a strong local following; there is also a noted New York drummer of the same name.) Close to home and intimate, though straight-ahead vocal jazz rather than adventurous improvisation.",
+  "researched_at": "2026-12-12T22:43:12+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Which Kenny Washington is not stated in the listing.",
+   "Sound Room location assumed to be Oakland."
+  ]
+ },
  "ev_81ff9def79ca": {
   "evidence": [
    {
@@ -16040,6 +16458,26 @@
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
+ "ev_83faca0e7fba": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Starry Plough: Free Funk Glory Jams",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "df6e86ab1e87",
+  "fit": 20,
+  "performers": [],
+  "reason": "Free Funk Glory Jams at The Starry Plough in Berkeley. An open funk jam night rather than a featured performer. Skip unless he wants a casual neighborhood night.",
+  "researched_at": "2026-12-12T22:43:12+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Hosts not named."
+  ]
+ },
  "ev_847cdb0aaf87": {
   "evidence": [
    {
@@ -16099,6 +16537,33 @@
    "Style description is background knowledge.",
    "Time and price not captured.",
    "Primary event page not reachable this run; date, venue and lineup taken from the radar's captured listing text."
+  ]
+ },
+ "ev_84bf3bf01d4d": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Monica Nevi – Santa Rosa",
+    "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000DgWqPMAV"
+   }
+  ],
+  "fingerprint": "e2dbbcd677f7",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Monica Nevi",
+    "significance": "none"
+   }
+  ],
+  "reason": "Monica Nevi at The Lost Church in Santa Rosa. The listing has no description and I do not recognize the performer, so fit cannot be judged.",
+  "researched_at": "2026-12-12T22:43:12+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No listing description captured; genre unknown.",
+   "Santa Rosa is far from Oakland."
   ]
  },
  "ev_84dff7547020": {
@@ -17274,6 +17739,52 @@
   "tier": "low",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_8beb0fd6cee6": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Black Cat: Joe Warner, Dante \"Taz\" Robinson, Michael \"Tiny\" Lindsey PLUS Special Guests Eddie M. & Charles McNeal",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "ee86a702751f",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "Bay Area keyboardist (background knowledge, uncertain)",
+    "name": "Joe Warner",
+    "significance": "local"
+   },
+   {
+    "known_for": "Saxophonist associated with Prince (background knowledge)",
+    "name": "Eddie M.",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Bay Area saxophonist (background knowledge)",
+    "name": "Charles McNeal",
+    "significance": "local"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Dante \"Taz\" Robinson",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Michael \"Tiny\" Lindsey",
+    "significance": "none"
+   }
+  ],
+  "reason": "Soul Sessions at Black Cat in SF: keyboardist Joe Warner, Dante 'Taz' Robinson and drummer Michael 'Tiny' Lindsey, with special guests Eddie M. and Charles McNeal. (Background knowledge: Eddie M. is the saxophonist from Prince's New Power Generation era, and Charles McNeal is a well-regarded Bay Area tenor saxophonist.) A soul/R&B jam in an intimate supper club, more groove than adventurous jazz.",
+  "researched_at": "2026-12-12T22:43:12+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Identifications of the guests are from background knowledge and could be different people."
   ]
  },
  "ev_8c6f973834bf": {
@@ -18979,6 +19490,25 @@
    "Date is past."
   ]
  },
+ "ev_9d9dbeb07759": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Thee Stork Club: Obby Lobby (Drag, Dance, Craft)",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "bfd06f799eb0",
+  "fit": 5,
+  "performers": [],
+  "reason": "Obby Lobby, a drag, dance and craft night at Thee Stork Club. Not a music show in his taste. Skip.",
+  "researched_at": "2026-12-12T22:43:12+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_9ddb530547f8": {
   "evidence": [
    {
@@ -19105,6 +19635,26 @@
   "tier": "low",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_9fc6cf67c797": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Starry Plough: Irish Céili (\"KAY-LEE\") Dance with live band",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "3332af6a0f10",
+  "fit": 30,
+  "performers": [],
+  "reason": "An Irish céilí dance with a live band at The Starry Plough in Berkeley. A participatory social dance night with traditional music; nice neighborhood option but not a listening show.",
+  "researched_at": "2026-12-12T22:43:12+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Band not named."
   ]
  },
  "ev_a107ea61e5b2": {
@@ -22780,6 +23330,87 @@
    "Primary event page not reachable this run; date, venue and lineup taken from the radar's captured listing text."
   ]
  },
+ "ev_bbcee6f4f3ae": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Thee Stork Club: Spike Einbinder",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "8760afe4bedc",
+  "fit": 10,
+  "performers": [
+   {
+    "known_for": "Comedian and actor (background knowledge)",
+    "name": "Spike Einbinder",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Spike Einbinder at Thee Stork Club in Oakland. (Background knowledge: Einbinder is a comedian and actor, so this is likely a comedy set.) Comedy is outside his taste.",
+  "researched_at": "2026-12-12T22:43:12+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Show format not stated in the listing."
+  ]
+ },
+ "ev_bc23b558d089": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Shabaka is a multi-instrumentalist and composer who came to prominence within the London scene playing bands Sons of Kemet, the Comet is Coming, and Shabaka and the Ancestors. At the start of 2024, he announced a hiatus from the saxophone, and since then has been composing material for the various flutes he is engaged in studying. Collaboration and the idea of developmental change being central to",
+    "url": "https://www.kuumbwajazz.org/calendar/an-evening-with-shabaka/"
+   }
+  ],
+  "fingerprint": "81859bdb0281",
+  "fit": 88,
+  "performers": [
+   {
+    "known_for": "Sons of Kemet, The Comet Is Coming, Shabaka and the Ancestors; flute-focused solo work since 2024",
+    "name": "Shabaka",
+    "significance": "major"
+   }
+  ],
+  "reason": "Shabaka Hutchings, a seed artist, plays an intimate evening at Kuumbwa Jazz in Santa Cruz. He came up in London through Sons of Kemet, The Comet Is Coming and Shabaka and the Ancestors, and since 2024 has set the saxophone aside to compose for flutes, so this is his current, more meditative flute-centred music. One of the most important figures in recent improvised music in a roughly 200-seat room is worth the drive from Oakland.",
+  "researched_at": "2026-12-12T22:43:12+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "exceptional",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Band lineup for this date not stated.",
+   "Kuumbwa is in Santa Cruz, about 1.5 hours from Oakland.",
+   "Room size from background knowledge."
+  ]
+ },
+ "ev_bc5f32f0f1c7": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: DINNER SHOW WITH ROBERT POWELL After a long hiatus, ever-intrepid Marin County musician, producer, singer-songwriter Robert M. Powell plays Rancho Nicasio accompanied by a stellar group of Bay Area musicians and special guests. Deeply rooted in traditional American musical forms, Powell's songs also incorporate styles from around the globe, often infused with otherworldly atmospherics. Many of his",
+    "url": "https://ranchonicasio.com/event/robert-m-powell/"
+   }
+  ],
+  "fingerprint": "3e80f3a66aaf",
+  "fit": 52,
+  "performers": [
+   {
+    "known_for": "Marin County singer-songwriter and producer (per listing)",
+    "name": "Robert M. Powell",
+    "significance": "local"
+   }
+  ],
+  "reason": "Marin musician, producer and singer-songwriter Robert M. Powell returns from a long hiatus for a Rancho Nicasio dinner show with Bay Area players and special guests. The listing calls his songs deeply rooted in traditional American forms with global styles and 'otherworldly atmospherics', which leans toward his countercultural Americana interests. I could not place Powell from background knowledge with confidence, so this rests on the listing; Nicasio is a long drive from Oakland.",
+  "researched_at": "2026-12-12T22:43:12+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Could not identify Powell's lineage or collaborators from background knowledge.",
+   "The 'special guests' are not named."
+  ]
+ },
  "ev_bc6901ebabe7": {
   "evidence": [
    {
@@ -24708,6 +25339,37 @@
    "Horsepower not identified."
   ]
  },
+ "ev_cac8c02c270c": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Chapel: Ramones X, Living Eyes",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "55708956093a",
+  "fit": 8,
+  "performers": [
+   {
+    "known_for": "Apparent Ramones tribute (inferred from name)",
+    "name": "Ramones X",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not confidently identified",
+    "name": "Living Eyes",
+    "significance": "none"
+   }
+  ],
+  "reason": "Ramones X with Living Eyes at The Chapel. Ramones X appears to be a Ramones tribute act, which is outside his taste. Skip.",
+  "researched_at": "2026-12-12T22:43:12+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Tribute status inferred from the name only."
+  ]
+ },
  "ev_cadee8918518": {
   "evidence": [
    {
@@ -26089,6 +26751,47 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Whether this is the large Miner Auditorium or the smaller Joe Henderson Lab is unknown.",
    "Pairing with Hanahan on the same bill not confirmed."
+  ]
+ },
+ "ev_d87f21bfc732": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Independent: Labiahead, Charlene Kaye, Lena Hall, Meg Toohey",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "50f426421a51",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "Tony-winning Broadway actor and singer (background knowledge)",
+    "name": "Lena Hall",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Singer-songwriter (background knowledge, uncertain)",
+    "name": "Charlene Kaye",
+    "significance": "local"
+   },
+   {
+    "known_for": "Guitarist and songwriter with Broadway credits (background knowledge)",
+    "name": "Meg Toohey",
+    "significance": "local"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Labiahead",
+    "significance": "none"
+   }
+  ],
+  "reason": "Second night of Labiahead, Charlene Kaye, Lena Hall and Meg Toohey at The Independent in SF. (Background knowledge: Lena Hall won a Tony for 'Hedwig and the Angry Inch', and Meg Toohey is a Broadway-connected guitarist.) A Broadway-adjacent rock bill better suited to his partner's tastes than his own.",
+  "researched_at": "2026-12-12T22:43:12+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Whether this is a band, a revue or separate sets is not stated."
   ]
  },
  "ev_d881f4b18f2e": {
@@ -30072,6 +30775,37 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Bands for this edition not listed."
+  ]
+ },
+ "ev_f7a92f45c655": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Chapel: Ramones X, Living Eyes",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "e44fed65a8e4",
+  "fit": 8,
+  "performers": [
+   {
+    "known_for": "Apparent Ramones tribute (inferred from name)",
+    "name": "Ramones X",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not confidently identified",
+    "name": "Living Eyes",
+    "significance": "none"
+   }
+  ],
+  "reason": "Second night of Ramones X with Living Eyes at The Chapel. Ramones X appears to be a Ramones tribute act, which is outside his taste. Skip.",
+  "researched_at": "2026-12-12T22:43:12+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Tribute status inferred from the name only."
   ]
  },
  "ev_f7b5d24432da": {
