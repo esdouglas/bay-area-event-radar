@@ -1740,6 +1740,26 @@
    "Mill Valley is a long Monday-night trip from Oakland."
   ]
  },
+ "ev_11c424ab1a40": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Thee Stork Club: Hot Goth Night",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "be71b7985f80",
+  "fit": 5,
+  "performers": [],
+  "reason": "Hot Goth Night at Thee Stork Club in Oakland on Sat 19 Dec. This reads as a themed goth DJ/dance night rather than a concert, which is outside his taste.",
+  "researched_at": "2026-12-13T22:43:38+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Could include live bands; none are named."
+  ]
+ },
  "ev_1206a6de9280": {
   "evidence": [
    {
@@ -2623,6 +2643,42 @@
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
+ "ev_1817daa5f806": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Make Out Room: Recliner, Vices, Kicking Rocks",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "61ea4359617f",
+  "fit": 22,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Recliner",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Vices",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Kicking Rocks",
+    "significance": "none"
+   }
+  ],
+  "reason": "Recliner, Vices and Kicking Rocks at the Make Out Room in San Francisco on Sun 20 Dec. I do not recognize these acts and the listing gives no genre; the names suggest a local rock or punk bill.",
+  "researched_at": "2026-12-13T22:43:38+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Genre not stated in the listing."
+  ]
+ },
  "ev_18267766d86a": {
   "evidence": [
    {
@@ -2742,6 +2798,33 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Genres unknown; no description captured."
+  ]
+ },
+ "ev_188993437b21": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Robert Glasper at Yoshi's at 2026-12-17T21:30:00-0800",
+    "url": "https://www.songkick.com/concerts/43434298-robert-glasper-at-yoshis"
+   }
+  ],
+  "fingerprint": "d087dc672884",
+  "fit": 80,
+  "performers": [
+   {
+    "known_for": "Jazz pianist, Black Radio, jazz/hip-hop fusion (background knowledge)",
+    "name": "Robert Glasper",
+    "significance": "major"
+   }
+  ],
+  "reason": "Pianist Robert Glasper plays Yoshi's in Oakland on Thu 17 Dec (9:30pm set). (Background knowledge: Glasper is a multiple-Grammy-winning jazz pianist whose Black Radio records fuse jazz with hip-hop and R&B, with deep ties to Mos Def, Q-Tip, Common and the J Dilla tradition.) He sits right where Erik's improvised-jazz and classic hip-hop tastes overlap, in a club-sized room close to home.",
+  "researched_at": "2026-12-13T22:43:38+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Likely part of a multi-night run; band and guests not listed.",
+   "Late set; check whether an earlier set exists."
   ]
  },
  "ev_18dfb9ff978a": {
@@ -3287,6 +3370,36 @@
    "Show time and price unknown."
   ]
  },
+ "ev_1e2b0c53f1cc": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Yung Gravy and Terror Reid at The Fillmore at 2026-12-16T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43381780-yung-gravy-at-fillmore"
+   }
+  ],
+  "fingerprint": "739467657b33",
+  "fit": 6,
+  "performers": [
+   {
+    "known_for": "Contemporary novelty rap (background knowledge)",
+    "name": "Yung Gravy",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Contemporary rapper",
+    "name": "Terror Reid",
+    "significance": "none"
+   }
+  ],
+  "reason": "Yung Gravy with Terror Reid at The Fillmore on Wed 16 Dec. (Background knowledge: Yung Gravy is a novelty-leaning contemporary rapper.) Nothing to do with golden-age or Bay Area underground hip-hop.",
+  "researched_at": "2026-12-13T22:43:38+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_1e538f8fc579": {
   "evidence": [
    {
@@ -3345,6 +3458,38 @@
   "tier": "low",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_1e7f04ed0ad4": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Venna (UK) and K.Hall at Castro Theatre at 2026-12-18T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43361901-venna-uk-at-castro-theatre"
+   }
+  ],
+  "fingerprint": "f80837615e2b",
+  "fit": 46,
+  "performers": [
+   {
+    "known_for": "London saxophonist and producer (background knowledge, uncertain)",
+    "name": "Venna",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "K.Hall",
+    "significance": "none"
+   }
+  ],
+  "reason": "UK saxophonist and producer Venna headlines the Castro Theatre on Fri 18 Dec with K.Hall. (Background knowledge, held loosely: Venna comes out of the London jazz and R&B scene and is known for groove-based sax-led productions.) Could appeal on the jazz side, but it is likely a polished crossover show in a large theater.",
+  "researched_at": "2026-12-13T22:43:38+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "My identification of Venna is not certain.",
+   "K.Hall not identified."
   ]
  },
  "ev_1f31486c43b2": {
@@ -3980,6 +4125,31 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Identity of this Zoe Lewis is inferred from the folk-calendar listing."
+  ]
+ },
+ "ev_25215426536e": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Death Angel - Another 11th Annual Death Angel Xmas Show 2026 at The Fillmore at 2026-12-18T20:00:00-0800",
+    "url": "https://www.songkick.com/festivals/3803406-death-angel-another-11th-annual-death-angel-xmas-show/id/43393988-death-angel--another-11th-annual-death-angel-xmas-show-2026"
+   }
+  ],
+  "fingerprint": "1c34bd96a44d",
+  "fit": 8,
+  "performers": [
+   {
+    "known_for": "Bay Area thrash metal (background knowledge)",
+    "name": "Death Angel",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Death Angel's annual Christmas show at The Fillmore on Fri 18 Dec. (Background knowledge: Death Angel is a veteran Bay Area thrash metal band.) Thrash metal is outside his taste.",
+  "researched_at": "2026-12-13T22:43:38+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_256a7cfabe65": {
@@ -6851,6 +7021,32 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Band members not named."
+  ]
+ },
+ "ev_3913413fcfe6": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Jordan Tice--brilliant Americana guitar and vocals | Thu Feb 11, 2027 7:00 PM - 10:00 PM | Fifth Street Farms, 94710",
+    "url": "https://www.tickettailor.com/events/fifthstreetfarms/2582913"
+   }
+  ],
+  "fingerprint": "41117e3bfb17",
+  "fit": 85,
+  "performers": [
+   {
+    "known_for": "Guitarist in Hawktail, progressive bluegrass flatpicker and songwriter (background knowledge)",
+    "name": "Jordan Tice",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Jordan Tice, one of his seed artists, plays a solo-ish Americana guitar and songs set at Fifth Street Farms in Berkeley on Thu 11 Feb ($32.50 per captured listing). (Background knowledge: Tice is the guitarist in Hawktail with Brittany Haas, Paul Kowert and Dominick Leslie, a Punch Brothers-circle flatpicker and a wry songwriter with several solo records.) A top-tier progressive acoustic player in a backyard-sized room is close to ideal.",
+  "researched_at": "2026-12-13T22:43:38+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Whether he plays solo or with guests is not stated."
   ]
  },
  "ev_3a82fe39b420": {
@@ -12035,6 +12231,38 @@
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
+ "ev_62eeadcaf263": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Great American Music Hall: 2pm The Mother Hips, Anna Hillburg",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "0acf804f2a6f",
+  "fit": 55,
+  "performers": [
+   {
+    "known_for": "California cosmic-Americana rock band (background knowledge)",
+    "name": "The Mother Hips",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Anna Hillburg",
+    "significance": "none"
+   }
+  ],
+  "reason": "The Mother Hips play a 2pm matinee at the Great American Music Hall on Sun 20 Dec with Anna Hillburg. (Background knowledge: the Mother Hips are a long-running California cosmic-Americana rock band led by Tim Bluhm and Greg Loiacono, with a devoted Bay Area following and a tradition of December hometown shows.) Good-natured California country-rock in a classic room, more a pleasant afternoon than a must-see.",
+  "researched_at": "2026-12-13T22:43:38+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Matinee format may be a family or holiday show.",
+   "Anna Hillburg not identified."
+  ]
+ },
  "ev_632d4268583b": {
   "evidence": [
    {
@@ -14787,6 +15015,32 @@
    "Their Jan 2026 Kuumbwa show sold out (inference: buy early)."
   ]
  },
+ "ev_774e60037bc6": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (no description captured; title only) Cooler Heads presents: Ashkon",
+    "url": "https://littlehillelcerrito.com/events/"
+   }
+  ],
+  "fingerprint": "35f10408dbbd",
+  "fit": 22,
+  "performers": [
+   {
+    "known_for": "Bay Area pop singer, viral Giants parody song (background knowledge)",
+    "name": "Ashkon",
+    "significance": "local"
+   }
+  ],
+  "reason": "Cooler Heads presents Ashkon at Little Hill Lounge in El Cerrito on Sat 26 Dec. (Background knowledge: Ashkon Davaran is a Bay Area pop singer best known for a viral 2010 SF Giants parody of 'Don't Stop Believin'.) A local pop/novelty act is outside his taste.",
+  "researched_at": "2026-12-13T22:43:38+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "The listing has no description, so this may be a different Ashkon."
+  ]
+ },
  "ev_77b202408001": {
   "evidence": [
    {
@@ -15473,6 +15727,42 @@
    "The queue description belongs to a different event (the late organ trio set)."
   ]
  },
+ "ev_7c7e5a0b64c5": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (no description captured; title only) Lucy London & Ernest Tom + Lucas Lawson – San Francisco",
+    "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000EjLBVMA3"
+   }
+  ],
+  "fingerprint": "95f9c912a9b1",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Lucy London",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Ernest Tom",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Lucas Lawson",
+    "significance": "none"
+   }
+  ],
+  "reason": "Lucy London & Ernest Tom plus Lucas Lawson play The Lost Church in San Francisco on Wed 6 Jan. I do not recognize these performers and the listing has no description, so there is no basis to judge genre or fit.",
+  "researched_at": "2026-12-13T22:43:38+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No description captured; genre unknown."
+  ]
+ },
  "ev_7c9f31bbeee0": {
   "evidence": [
    {
@@ -16147,6 +16437,26 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Listing text says 'SUNDAY NOVEMBER 17TH' while the event date is 2027-01-17; the date may be mis-parsed or stale.",
    "No information on the two support acts; need sound samples or a fuller bio to judge."
+  ]
+ },
+ "ev_80f014b73297": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Starry Plough: Irish Session",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "539c7d4e3e1e",
+  "fit": 38,
+  "performers": [],
+  "reason": "The recurring Irish session at the Starry Plough in Berkeley, listed for Sun 20 Dec. It is a participatory pub session of traditional tunes rather than a featured show, so it is a casual drop-in at most.",
+  "researched_at": "2026-12-13T22:43:38+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Players vary week to week."
   ]
  },
  "ev_80ff8779e936": {
@@ -17787,6 +18097,43 @@
    "Identifications of the guests are from background knowledge and could be different people."
   ]
  },
+ "ev_8c3e8b0d11df": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: https://www.tickettailor.com/events/colincottermusic/2528609",
+    "url": "https://littlehillelcerrito.com/events/"
+   }
+  ],
+  "fingerprint": "980327466744",
+  "fit": 72,
+  "performers": [
+   {
+    "known_for": "Not identified; appears to be the billed leader",
+    "name": "Colin Cotter",
+    "significance": "none"
+   },
+   {
+    "known_for": "Fiddler in Scottish, Cape Breton and old-time styles (background knowledge)",
+    "name": "Sumaia Jackson",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Hammered dulcimer (background knowledge)",
+    "name": "Simon Chrisman",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Fiddler Sumaia Jackson and hammered dulcimer player Simon Chrisman join Colin Cotter at Little Hill Lounge in El Cerrito on Fri 8 Jan. (Background knowledge: Jackson is a Berklee-trained fiddler rooted in Scottish, Cape Breton and old-time styles, and Chrisman is one of the leading young hammered dulcimer players in the acoustic string scene; the two have performed as a duo.) Fiddle-tradition players of this caliber in a small bar is a likely fit, though I cannot place Colin Cotter.",
+  "researched_at": "2026-12-13T22:43:38+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "I cannot identify Colin Cotter or confirm what instrument or style he brings.",
+   "Listing is only a Ticket Tailor link, so billing order and format are unknown."
+  ]
+ },
  "ev_8c6f973834bf": {
   "evidence": [
    {
@@ -17958,6 +18305,33 @@
    "Marin Bluegrass Sessions format and performers not listed."
   ]
  },
+ "ev_8da24febc8d4": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (no description captured; title only) The Musers (Matinée) – SR",
+    "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000EBXQPMA5"
+   }
+  ],
+  "fingerprint": "7c2474c90794",
+  "fit": 28,
+  "performers": [
+   {
+    "known_for": "Not identified; North Bay band per earlier listings",
+    "name": "The Musers",
+    "significance": "local"
+   }
+  ],
+  "reason": "The Musers play a matinee at The Lost Church in Santa Rosa on Sun 10 Jan. I do not recognize the act and the listing has no description; the repo shows they also played Sebastopol in October, so they look like a North Bay local band.",
+  "researched_at": "2026-12-13T22:43:38+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No description captured; genre unknown.",
+   "Santa Rosa is a long trip from Oakland."
+  ]
+ },
  "ev_8e0049bd174c": {
   "evidence": [
    {
@@ -18008,6 +18382,37 @@
   "tier": "low",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_8ed0fff123b3": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Bernadette Peters and San Francisco Symphony at Davies Symphony Hall at 2026-12-15T19:30:00-0800",
+    "url": "https://www.songkick.com/concerts/43364802-bernadette-peters-at-davies-symphony-hall"
+   }
+  ],
+  "fingerprint": "64af92240f81",
+  "fit": 62,
+  "performers": [
+   {
+    "known_for": "Broadway star, Sondheim interpreter (background knowledge)",
+    "name": "Bernadette Peters",
+    "significance": "major"
+   },
+   {
+    "known_for": "Orchestra",
+    "name": "San Francisco Symphony",
+    "significance": "major"
+   }
+  ],
+  "reason": "Broadway legend Bernadette Peters sings with the San Francisco Symphony at Davies Symphony Hall on Tue 15 Dec. (Background knowledge: Peters is a Tony winner and one of the defining Sondheim interpreters.) Mostly a pick for his partner, who likes musicals and star-cast productions; a big-hall pops concert rather than his own kind of show.",
+  "researched_at": "2026-12-13T22:43:38+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Program not captured; likely Broadway and Sondheim songs with orchestra."
   ]
  },
  "ev_8ed19403b104": {
@@ -19657,6 +20062,42 @@
    "Band not named."
   ]
  },
+ "ev_a058a908649b": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Starry Plough: Faisal and Alia's Hafla with Nemat Battah & Aubree Hill",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "37c7335e8376",
+  "fit": 40,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Faisal and Alia",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Nemat Battah",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Aubree Hill",
+    "significance": "none"
+   }
+  ],
+  "reason": "A hafla (an Arabic music and dance party) hosted by Faisal and Alia with Nemat Battah and Aubree Hill at the Starry Plough in Berkeley on Sat 19 Dec. I cannot identify the performers; it could be live Arabic music with belly dance, which might appeal to his partner's love of dance, but the listing says too little to judge.",
+  "researched_at": "2026-12-13T22:43:38+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Performers not identified; unclear whether musicians are live or it is mainly a dance party."
+  ]
+ },
  "ev_a107ea61e5b2": {
   "evidence": [
    {
@@ -20077,34 +20518,39 @@
     "url": "https://www.tickettailor.com/events/fifthstreetfarms/2575977"
    }
   ],
-  "fingerprint": "00fdb6f512d4",
-  "fit": 82,
+  "fingerprint": "ac8d215d9730",
+  "fit": 78,
   "performers": [
    {
-    "known_for": "Mandolinist; trio leader (per listing)",
+    "known_for": "Mandolin and vocals; listing ties him to Sam Grisman Project/The Onlies/Bay Rounders/Blue Summit",
     "name": "Jesse Appelman",
     "significance": "local"
    },
    {
-    "known_for": "Fiddler; listing ties members to The Onlies and others",
+    "known_for": "Fiddle; associated with The Onlies (background knowledge)",
     "name": "Sami Braman",
     "significance": "notable"
    },
    {
-    "known_for": "Guitarist (per listing)",
+    "known_for": "Guitar",
     "name": "Jesse Fichman",
+    "significance": "local"
+   },
+   {
+    "known_for": "Bass",
+    "name": "Helen Foley",
     "significance": "local"
    }
   ],
-  "reason": "Mandolinist Jesse Appelman leads a trio with fiddler Sami Braman and guitarist Jesse Fichman, playing original and traditional tunes; the listing ties them to Sam Grisman Project, The Onlies, Bay Rounders and Blue Summit. A young, well-connected string-band trio in the Fifth Street Farms house room in Berkeley is squarely his kind of night. (Background knowledge: The Onlies are a young old-time band and Sam Grisman Project carries the David Grisman/Garcia acoustic lineage; I have not confirmed which player belongs to which group.)",
-  "researched_at": "2026-12-09T22:43:37+00:00",
+  "reason": "Mandolinist Jesse Appelman leads a string quartet with fiddler Sami Braman, guitarist Jesse Fichman and bassist Helen Foley at Fifth Street Farms in Berkeley on Sat 13 Feb, playing original and traditional tunes. The listing says the players come from Sam Grisman Project, The Onlies, Bay Rounders and Blue Summit, which puts this squarely in the young West Coast old-time and newgrass scene (background knowledge: The Onlies are a young old-time fiddle band, and Sam Grisman leads a Garcia/Grisman repertoire band). A tune-forward band of strong young players in a tiny room is exactly the kind of show he tends to like.",
+  "researched_at": "2026-12-13T22:43:38+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "strong",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
-   "Which member plays in which of the named bands is not confirmed.",
-   "Listing price captured as 32.5 USD; not verified."
+   "Exact band memberships not verified; I am relying on the listing for who plays in which band.",
+   "Captured cache text calls it a Trio (Braman, Fichman); the queue title adds Helen Foley on bass as a Quartet. Lineup may have changed."
   ]
  },
  "ev_a400483dd877": {
@@ -20415,6 +20861,31 @@
   ],
   "reason": "Strawberry Guy is Welsh bedroom-pop songwriter Alex Stephens (background knowledge), with Jean-Luc Eldenwood opening at the Fillmore. Soft indie pop with no tie to his lanes.",
   "researched_at": "2026-12-07T22:43:05+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_a56b4396af8b": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Syd at Castro Theatre at 2026-12-15T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43417017-syd-at-castro-theatre"
+   }
+  ],
+  "fingerprint": "f52bf2fab6ff",
+  "fit": 32,
+  "performers": [
+   {
+    "known_for": "Singer of The Internet, Odd Future alum (background knowledge)",
+    "name": "Syd",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Syd plays the Castro Theatre in San Francisco on Tue 15 Dec. (Background knowledge: Syd is the singer of The Internet and came up in the Odd Future collective, making moody contemporary R&B.) Contemporary R&B rather than classic hip-hop, so a weak fit.",
+  "researched_at": "2026-12-13T22:43:38+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "low",
@@ -22475,6 +22946,32 @@
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
+ "ev_b447925ff432": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Live Nation presents Doors 7 PM · Show 8 PM Cafe du Nord · Downstairs All ages Tickets $28.30",
+    "url": "https://cafedunord.com/shows/2026-12-15-josie-edwards"
+   }
+  ],
+  "fingerprint": "09cca17ea5f6",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Josie Edwards",
+    "significance": "none"
+   }
+  ],
+  "reason": "Josie Edwards plays Cafe du Nord in San Francisco on Tue 15 Dec ($28.30, Live Nation). I do not recognize the artist and the listing gives no genre.",
+  "researched_at": "2026-12-13T22:43:38+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Performer and genre not identified."
+  ]
+ },
  "ev_b48fb4ff7812": {
   "evidence": [
    {
@@ -22548,6 +23045,38 @@
   "tier": "low",
   "uncertainties": [
    "Primary event page not reachable this run; date, venue and lineup taken from the radar's captured listing text."
+  ]
+ },
+ "ev_b58f9cdb5672": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Make Out Room: The Aerosols, Tarnation",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "6de8e90ff758",
+  "fit": 55,
+  "performers": [
+   {
+    "known_for": "Paula Frazer's 1990s SF gothic country band, if the same act (background knowledge)",
+    "name": "Tarnation",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "The Aerosols",
+    "significance": "none"
+   }
+  ],
+  "reason": "Tarnation plays the Make Out Room in San Francisco on Sat 19 Dec with The Aerosols. (Background knowledge: if this is Paula Frazer's Tarnation, it is the 1990s San Francisco gothic country band whose 4AD album 'Gentle Creatures' is a cult touchstone of haunted, reverb-soaked Americana.) A cult countercultural-Americana act in a small room would be worth a look, but I cannot confirm it is that band.",
+  "researched_at": "2026-12-13T22:43:38+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Not confirmed that this Tarnation is Paula Frazer's band.",
+   "The Aerosols not identified."
   ]
  },
  "ev_b5a4e79e8e76": {
@@ -23166,6 +23695,42 @@
    "Billing order suggests Secret Chiefs 3 supports."
   ]
  },
+ "ev_ba72eb03111f": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Thee Stork Club: Lucifixion, Funeral Chant, Samiarus",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "3dc2f65a6287",
+  "fit": 8,
+  "performers": [
+   {
+    "known_for": "Bay Area black/death metal (background knowledge)",
+    "name": "Funeral Chant",
+    "significance": "local"
+   },
+   {
+    "known_for": "Not identified; name suggests metal",
+    "name": "Lucifixion",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Samiarus",
+    "significance": "none"
+   }
+  ],
+  "reason": "Lucifixion, Funeral Chant and Samiarus at Thee Stork Club in Oakland on Fri 18 Dec. (Background knowledge: Funeral Chant is a Bay Area black/death metal band.) Extreme metal is outside his taste.",
+  "researched_at": "2026-12-13T22:43:38+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Did not confirm the other two bands' genre."
+  ]
+ },
  "ev_ba87f6c1c0ae": {
   "evidence": [
    {
@@ -23614,6 +24179,32 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Cancellation taken from the listing title only."
+  ]
+ },
+ "ev_bd7bf342dd59": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Ray at The Independent at 2026-12-23T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43465975-ray-at-independent"
+   }
+  ],
+  "fingerprint": "7dae0bb6b2ff",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Ray and Paul",
+    "significance": "none"
+   }
+  ],
+  "reason": "'Ray and Paul' at The Independent in San Francisco on Wed 23 Dec. The captured text only says 'Ray at The Independent', and I cannot tell who this act is.",
+  "researched_at": "2026-12-13T22:43:38+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Performer identity unclear; the listing title and description disagree ('Ray and Paul' vs 'Ray')."
   ]
  },
  "ev_bdb6a5883918": {
@@ -25695,6 +26286,37 @@
    "Date, venue and lineup not confirmed against a fetched primary page this run."
   ]
  },
+ "ev_ce41b7030388": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Make Out Room: Fantasy, Sh*tty Sh*tty Band Band",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "10ba68417823",
+  "fit": 25,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Fantasy",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Sh*tty Sh*tty Band Band",
+    "significance": "none"
+   }
+  ],
+  "reason": "Fantasy and Sh*tty Sh*tty Band Band at the Make Out Room in San Francisco on Fri 18 Dec. I do not recognize either act and the listing gives no genre.",
+  "researched_at": "2026-12-13T22:43:38+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Genre not stated in the listing."
+  ]
+ },
  "ev_ce8111121ef1": {
   "evidence": [
    {
@@ -26487,6 +27109,52 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Performer not recognized; collaborators and style not stated."
+  ]
+ },
+ "ev_d630d4d21184": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Thee Stork Club: Lotus Girl, Scissoring, 555, Moth Morgue, Bit Rot",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "afa447990e19",
+  "fit": 22,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Lotus Girl",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Scissoring",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "555",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Moth Morgue",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Bit Rot",
+    "significance": "none"
+   }
+  ],
+  "reason": "A five-band bill at Thee Stork Club in Oakland on Thu 17 Dec: Lotus Girl, Scissoring, 555, Moth Morgue and Bit Rot. I do not recognize these acts; a stacked Stork Club bill like this is usually local punk, noise or indie, which rarely fits his taste.",
+  "researched_at": "2026-12-13T22:43:38+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Genre not stated in the listing."
   ]
  },
  "ev_d653043fd3cb": {
@@ -27723,6 +28391,32 @@
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
+ "ev_de1eb7ae1d72": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Mike Stern at Yoshi's at 2026-12-14T19:30:00-0800",
+    "url": "https://www.songkick.com/concerts/43434296-mike-stern-at-yoshis"
+   }
+  ],
+  "fingerprint": "e54dbd14beea",
+  "fit": 52,
+  "performers": [
+   {
+    "known_for": "Jazz-fusion guitarist, Miles Davis 1981-83 band (background knowledge)",
+    "name": "Mike Stern",
+    "significance": "major"
+   }
+  ],
+  "reason": "Fusion guitarist Mike Stern plays Yoshi's in Oakland on Mon 14 Dec. (Background knowledge: Stern played in Miles Davis's early-1980s comeback band and with the Brecker Brothers and Jaco Pastorius, and is a fixture of electric jazz-fusion.) A real jazz lineage in an Oakland club, though high-chops fusion is less his speed than intimate, emotional improvised jazz.",
+  "researched_at": "2026-12-13T22:43:38+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Band lineup not listed."
+  ]
+ },
  "ev_de1f24a2216a": {
   "evidence": [
    {
@@ -28866,6 +29560,31 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Only of interest if he plays bluegrass himself, which is not known."
+  ]
+ },
+ "ev_e6bde03c4415": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Little Hill Lounge: Cacklemore Comedy",
+    "url": "https://littlehillelcerrito.com/events/"
+   }
+  ],
+  "fingerprint": "eca535a0ae34",
+  "fit": 5,
+  "performers": [
+   {
+    "known_for": "Comedy showcase",
+    "name": "Cacklemore Comedy",
+    "significance": "none"
+   }
+  ],
+  "reason": "Cacklemore Comedy at Little Hill Lounge in El Cerrito on Fri 18 Dec. A comedy night, which he does not want.",
+  "researched_at": "2026-12-13T22:43:38+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_e700aedd2eb9": {
