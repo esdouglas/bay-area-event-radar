@@ -1,7 +1,7 @@
 {
- "backlog": 1022,
+ "backlog": 1027,
  "count": 40,
- "generated_at": "2026-12-12T22:46:41+00:00",
+ "generated_at": "2026-12-13T05:19:12+00:00",
  "items": [
   {
    "city": "Berkeley",
@@ -45,6 +45,80 @@
     "roots_adjacent: americana (+10)",
     "intimate room: Fifth Street Farms (+14)",
     "booking signal: Fifth Street Farms (+8)"
+   ]
+  },
+  {
+   "city": "El Cerrito",
+   "date": "2026-12-26",
+   "description": "",
+   "fingerprint": "35f10408dbbd",
+   "id": "ev_774e60037bc6",
+   "other_urls": [],
+   "rules_score": 53.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-26T19:00:00-08:00",
+   "title": "Cooler Heads presents: Ashkon",
+   "url": "https://littlehillelcerrito.com/events/",
+   "venue": "Little Hill Lounge",
+   "why_rules": [
+    "intimate room: Little Hill Lounge (+14)",
+    "booking signal: Little Hill Lounge (+8)",
+    "listed by a taste-aligned calendar (+8)"
+   ]
+  },
+  {
+   "city": "El Cerrito",
+   "date": "2027-01-08",
+   "description": "<a href=\"https://www.tickettailor.com/events/colincottermusic/2528609\" target=\"_blank\">https://www.tickettailor.com/<wbr />events/colincottermusic/<wbr />2528609</a>",
+   "fingerprint": "980327466744",
+   "id": "ev_8c3e8b0d11df",
+   "other_urls": [],
+   "rules_score": 50.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-08T20:00:00-08:00",
+   "title": "Colin Cotter, Sumaia Jackson, & Simon Chrisman",
+   "url": "https://littlehillelcerrito.com/events/",
+   "venue": "Little Hill Lounge",
+   "why_rules": [
+    "intimate room: Little Hill Lounge (+14)",
+    "booking signal: Little Hill Lounge (+8)",
+    "listed by a taste-aligned calendar (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-01-06",
+   "description": "",
+   "fingerprint": "95f9c912a9b1",
+   "id": "ev_7c7e5a0b64c5",
+   "other_urls": [],
+   "rules_score": 42.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-06T00:00:00-08:00",
+   "title": "Lucy London & Ernest Tom + Lucas Lawson – San Francisco",
+   "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000EjLBVMA3",
+   "venue": "The Lost Church",
+   "why_rules": [
+    "intimate room: The Lost Church (+14)",
+    "booking signal: The Lost Church (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-01-10",
+   "description": "",
+   "fingerprint": "7c2474c90794",
+   "id": "ev_8da24febc8d4",
+   "other_urls": [],
+   "rules_score": 42.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-10T00:00:00-08:00",
+   "title": "The Musers (Matinée) – SR",
+   "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000EBXQPMA5",
+   "venue": "The Lost Church",
+   "why_rules": [
+    "intimate room: The Lost Church (+14)",
+    "booking signal: The Lost Church (+8)"
    ]
   },
   {
@@ -529,6 +603,28 @@
    ]
   },
   {
+   "city": "San Francisco",
+   "date": "2027-01-08",
+   "description": "Yes to the dance this month!! We can have the dance AND then go to the CBA Camp and Festival... EVERY 2nd FRIDAY of the MONTH ~ at the Polish Club, 3040 22nd St @ Shotwell, in SF. Bike & Bart friendly and ALL are welcome!! Dance @8:00 Always a live String Band & our Dance Caller teaches all the dances ! Pre-dance beginners lesson and Old-time jam. Come with or without a partner, bring your pals! d",
+   "fingerprint": "8df182422105",
+   "id": "ev_214b4c78ea29",
+   "other_urls": [
+    "https://sites.google.com/site/davbrown2/oldtimesf"
+   ],
+   "rules_score": 45.5,
+   "rules_tier": "inventory",
+   "start": "2027-01-08T20:00:00-08:00",
+   "title": "Feral Friday Square Dance at Polish Club",
+   "url": "https://californiabluegrass.org/event/__trashed/2027-01-08/",
+   "venue": "The Polish Club",
+   "why_rules": [
+    "roots_core: old-time, old time, string band, square dance (+38)",
+    "noise_other: lesson, camp (-25)",
+    "listed by a taste-aligned calendar (+8)",
+    "2 independent sources (+4)"
+   ]
+  },
+  {
    "city": "Sonoma",
    "date": "2027-01-11",
    "description": "At the Sonoma Community Center 6:30 – 8:30pm on the 2nd and 4th Monday of each month. 276 E. Napa St. room 210, Sonoma All bluegrass instruments and levels are welcome to come and pick! (Formerly called the Reel Roadhouse jam.)",
@@ -702,100 +798,6 @@
    "why_rules": [
     "roots_core: bluegrass (+22)",
     "listed by a taste-aligned calendar (+8)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-15",
-   "description": "Dec. 15 (5 pm): Skillet Licorice (and guests) - The Page, SF",
-   "fingerprint": "e9603fddef63",
-   "id": "ev_4f42d10f9fed",
-   "other_urls": [],
-   "rules_score": 41.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-15T00:00:00-08:00",
-   "title": "Skillet Licorice (and guests)",
-   "url": "https://www.bgsignal.com/concerts--festivals.html",
-   "venue": "The Page, SF",
-   "why_rules": [
-    "listed by a taste-aligned calendar (+18)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-02-19",
-   "description": "Sun Ra Arkestra at The Chapel at 2027-02-19T20:30:00-0800",
-   "fingerprint": "523dbf504ca6",
-   "id": "ev_ea54e7dde8c0",
-   "other_urls": [],
-   "rules_score": 67.0,
-   "rules_tier": "strong",
-   "start": "2027-02-19T20:30:00-08:00",
-   "title": "Sun Ra Arkestra",
-   "url": "https://www.songkick.com/concerts/43555479-sun-ra-arkestra-at-chapel",
-   "venue": "The Chapel",
-   "why_rules": [
-    "seed artist: Sun Ra Arkestra (+25)",
-    "intimate room: The Chapel (+14)",
-    "booking signal: The Chapel (+8)"
-   ]
-  },
-  {
-   "city": "Santa Cruz",
-   "date": "2026-12-19",
-   "description": "Moe's Alley presents jackrabbit featuring brothers Dermot and Kiernan Mulroney! Saturday, December 19, 2026 Doors: 7pm // Show: 8pm $30 in advance // $35 day of the show 21+ * No Refunds | All sales are final * Avoid scams! Only purchase tickets from moesalley.com or ticketweb.com * Tickets requested by email will be delivered 3 days prior to the event * Will Call tickets will be available at the ",
-   "fingerprint": "7b096bbb053a",
-   "id": "ev_c24930acf8ba",
-   "other_urls": [],
-   "rules_score": 49.5,
-   "rules_tier": "inventory",
-   "start": "2026-12-19T20:00:00-08:00",
-   "title": "Moe's Alley Presents: jackrabbit (featuring Dermot Mulroney)",
-   "url": "https://moesalley.com/tm-event/moes-alley-presents-jackrabbit-featuring-dermot-mulroney/",
-   "venue": "Moe's Alley",
-   "why_rules": [
-    "roots_adjacent: americana, country (+12)",
-    "intimate room: Moe's Alley (+14)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-29",
-   "description": "",
-   "fingerprint": "d555f313d178",
-   "id": "ev_ad1b2ad29436",
-   "other_urls": [],
-   "rules_score": 48.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-29T20:00:00-08:00",
-   "title": "The Klezmatics",
-   "url": "https://www.sffmc.org/community-folk-calendar/",
-   "venue": "Freight & Salvage",
-   "why_rules": [
-    "intimate room: Freight & Salvage (+14)",
-    "booking signal: Freight & Salvage (+8)",
-    "listed by a taste-aligned calendar (+14)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-12",
-   "description": "Biscuits and Blues: Gunhild Carling's Holiday Spectacular",
-   "fingerprint": "09930aad8119",
-   "id": "ev_0b6b3dc70185",
-   "other_urls": [],
-   "rules_score": 45.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-12T00:00:00-08:00",
-   "title": "Gunhild Carling's Holiday Spectacular",
-   "url": "https://kalx.berkeley.edu/event/events-december-7-13-2026/",
-   "venue": "Biscuits and Blues",
-   "why_rules": [
-    "roots_adjacent: blues (+10)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
    ]
   }
  ]
