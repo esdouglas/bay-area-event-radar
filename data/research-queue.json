@@ -1,7 +1,7 @@
 {
- "backlog": 964,
+ "backlog": 967,
  "count": 40,
- "generated_at": "2026-12-13T22:46:39+00:00",
+ "generated_at": "2026-12-14T04:32:07+00:00",
  "items": [
   {
    "city": "Berkeley",
@@ -20,6 +20,43 @@
     "intimate room: The Back Room (+14)",
     "booking signal: The Back Room (+8)",
     "listed by a taste-aligned calendar (+8)"
+   ]
+  },
+  {
+   "city": "Berkeley",
+   "date": "2027-01-15",
+   "description": "Buy Tickets on Humanitix - Zoe FitzGerald Carter Band hosted by The Back Room. The Back Room, 1984 Bonita Ave, Berkeley, CA 94704, USA. Friday January 15th 2027. Find event information.",
+   "fingerprint": "850896cf9e37",
+   "id": "ev_817f0e5b29e2",
+   "other_urls": [],
+   "rules_score": 50.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-15T20:00:00-08:00",
+   "title": "Zoe FitzGerald Carter Band",
+   "url": "https://events.humanitix.com/zoe-fitzgerald-carter-band",
+   "venue": "The Back Room",
+   "why_rules": [
+    "intimate room: The Back Room (+14)",
+    "booking signal: The Back Room (+8)",
+    "listed by a taste-aligned calendar (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-01-07",
+   "description": "",
+   "fingerprint": "ce43d2eb3e3c",
+   "id": "ev_51029153b770",
+   "other_urls": [],
+   "rules_score": 42.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-07T00:00:00-08:00",
+   "title": "You're Going to Die – SF",
+   "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000EjMynMAF",
+   "venue": "The Lost Church",
+   "why_rules": [
+    "intimate room: The Lost Church (+14)",
+    "booking signal: The Lost Church (+8)"
    ]
   },
   {
@@ -755,43 +792,6 @@
     "roots_core: old-time, old time, bluegrass (+33)",
     "listed by a taste-aligned calendar (+8)",
     "outside the core Bay Area (-6)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-14",
-   "description": "Spats: Monday Night Blues",
-   "fingerprint": "d8a22c2913d3",
-   "id": "ev_35da5a1a10d2",
-   "other_urls": [],
-   "rules_score": 45.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-14T00:00:00-08:00",
-   "title": "Monday Night Blues",
-   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
-   "venue": "Spats",
-   "why_rules": [
-    "roots_adjacent: blues (+10)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-21",
-   "description": "Dec. 21: Eric Yates Band - Blondie's, SF",
-   "fingerprint": "e88f9843fbf9",
-   "id": "ev_20d10cd8a52f",
-   "other_urls": [],
-   "rules_score": 41.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-21T00:00:00-08:00",
-   "title": "Eric Yates Band",
-   "url": "https://www.bgsignal.com/concerts--festivals.html",
-   "venue": "Blondie's, SF",
-   "why_rules": [
-    "listed by a taste-aligned calendar (+18)",
-    "location unresolved (no penalty)"
    ]
   }
  ]
