@@ -1,8 +1,66 @@
 {
- "backlog": 930,
+ "backlog": 931,
  "count": 40,
- "generated_at": "2026-12-14T22:46:09+00:00",
+ "generated_at": "2026-12-15T10:56:54+00:00",
  "items": [
+  {
+   "city": "Santa Cruz",
+   "date": "2027-05-13",
+   "description": "GoGo Penguin , the Manchester trio who inspirationally blend jazz, classical, and electronic influences, return with a powerful new album – Necessary Fictions – which finds pianist Chris Illingworth , bassist Nick Blacka , and drummer Jon Scott digging deep internally to reach \"what we think are our integral, authentic qualities at this moment in time.\" It's a powerful driver for some of their bol",
+   "fingerprint": "3861eb254700",
+   "id": "ev_a2e734822826",
+   "other_urls": [],
+   "rules_score": 75.0,
+   "rules_tier": "strong",
+   "start": "2027-05-13T19:00:00-07:00",
+   "title": "GoGo Penguin",
+   "url": "https://www.kuumbwajazz.org/calendar/gogo-penguin/",
+   "venue": "Kuumbwa Jazz",
+   "why_rules": [
+    "roots_adjacent: acoustic (+10)",
+    "jazz_core: jazz (+18)",
+    "intimacy: trio (+5)",
+    "intimate room: Kuumbwa Jazz (+14)"
+   ]
+  },
+  {
+   "city": "Berkeley",
+   "date": "2027-01-16",
+   "description": "",
+   "fingerprint": "a53594697810",
+   "id": "ev_2d41b327a283",
+   "other_urls": [],
+   "rules_score": 72.0,
+   "rules_tier": "strong",
+   "start": "2027-01-16T00:00:00-08:00",
+   "title": "Peter Rowan Bluegrass Music & Book Release Event at The Freight",
+   "url": "https://allevents.in/berkeley/peter-rowan-bluegrass-music-and-book-release-event-at-the-freight/200031222728817",
+   "venue": "2020 Addison St, Berkeley, CA, United States, California 94704",
+   "why_rules": [
+    "seed artist: Peter Rowan (+30)",
+    "roots_core: bluegrass (+22)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2026-12-29",
+   "description": "",
+   "fingerprint": "d555f313d178",
+   "id": "ev_ad1b2ad29436",
+   "other_urls": [],
+   "rules_score": 51.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-29T20:00:00-08:00",
+   "title": "The Klezmatics",
+   "url": "https://www.sffmc.org/community-folk-calendar/",
+   "venue": "Freight & Salvage",
+   "why_rules": [
+    "intimate room: Freight & Salvage (+14)",
+    "booking signal: Freight & Salvage (+8)",
+    "listed by a taste-aligned calendar (+14)",
+    "location unresolved (no penalty)"
+   ]
+  },
   {
    "city": "Berkeley",
    "date": "2026-12-28",
@@ -19,6 +77,46 @@
    "why_rules": [
     "intimate room: Freight & Salvage (+14)",
     "booking signal: Freight & Salvage (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-01-28",
+   "description": "details tba",
+   "fingerprint": "9b76a4fee395",
+   "id": "ev_7b034a89ff53",
+   "other_urls": [],
+   "rules_score": 42.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-28T19:30:00-08:00",
+   "title": "Ray Skjelbred Quartet – \"The Hot Corner\"",
+   "url": "https://birdbeckett.com/event/ray-skjelbred-trio/",
+   "venue": "Bird & Beckett",
+   "why_rules": [
+    "intimate room: Bird & Beckett (+14)",
+    "booking signal: Bird & Beckett (+8)"
+   ]
+  },
+  {
+   "city": "Santa Cruz",
+   "date": "2026-12-15",
+   "description": "Moe's Alley presents the El Vez y Los Centuries Christmas Show! Tuesday, December 15, 2026 Doors: 7pm // Show: 8pm $20 in advance // $25 day of the show 21+ * No Refunds | All sales are final * Avoid scams! Only purchase tickets from moesalley.com or ticketweb.com * Tickets requested by email will be delivered 3 days prior to the event * Will Call tickets will be available at the door on the day o",
+   "fingerprint": "8f284b59592d",
+   "id": "ev_0ede8f0a219e",
+   "other_urls": [
+    "https://www.hickswithsticks.com/calendar/",
+    "https://www.songkick.com/concerts/43529316-el-vez-at-moes-alley",
+    "https://www.jambase.com/show/el-vez-moes-alley-20261215"
+   ],
+   "rules_score": 49.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-15T20:00:00-08:00",
+   "title": "El Vez y Los Centuries Christmas Show",
+   "url": "https://moesalley.com/tm-event/el-vez-y-los-centuries-christmas-show/",
+   "venue": "Moe's Alley",
+   "why_rules": [
+    "intimate room: Moe's Alley (+14)",
+    "4 independent sources (+12)"
    ]
   },
   {
@@ -56,26 +154,6 @@
    "why_rules": [
     "roots_adjacent: americana, country (+12)",
     "intimate room: Moe's Alley (+14)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-29",
-   "description": "",
-   "fingerprint": "d555f313d178",
-   "id": "ev_ad1b2ad29436",
-   "other_urls": [],
-   "rules_score": 48.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-29T20:00:00-08:00",
-   "title": "The Klezmatics",
-   "url": "https://www.sffmc.org/community-folk-calendar/",
-   "venue": "Freight & Salvage",
-   "why_rules": [
-    "intimate room: Freight & Salvage (+14)",
-    "booking signal: Freight & Salvage (+8)",
-    "listed by a taste-aligned calendar (+14)",
-    "location unresolved (no penalty)"
    ]
   },
   {
@@ -175,21 +253,38 @@
    ]
   },
   {
-   "city": "",
-   "date": "2026-12-14",
-   "description": "Spats: Monday Night Blues",
-   "fingerprint": "d8a22c2913d3",
-   "id": "ev_35da5a1a10d2",
+   "city": "Berkeley",
+   "date": "2027-02-11",
+   "description": "",
+   "fingerprint": "10c71ac687f8",
+   "id": "ev_f2d5f68b8e30",
    "other_urls": [],
-   "rules_score": 45.0,
+   "rules_score": 42.0,
    "rules_tier": "inventory",
-   "start": "2026-12-14T00:00:00-08:00",
-   "title": "Monday Night Blues",
-   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
-   "venue": "Spats",
+   "start": "2027-02-11T00:00:00-08:00",
+   "title": ", solo",
+   "url": "https://buytickets.at/fifthstreetfarms/2582913",
+   "venue": "Fifth Street Farms",
    "why_rules": [
-    "roots_adjacent: blues (+10)",
-    "listed by a taste-aligned calendar (+12)",
+    "intimate room: Fifth Street Farms (+14)",
+    "booking signal: Fifth Street Farms (+8)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2026-12-21",
+   "description": "Dec. 21: Eric Yates Band - Blondie's, SF",
+   "fingerprint": "e88f9843fbf9",
+   "id": "ev_20d10cd8a52f",
+   "other_urls": [],
+   "rules_score": 41.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-21T00:00:00-08:00",
+   "title": "Eric Yates Band",
+   "url": "https://www.bgsignal.com/concerts--festivals.html",
+   "venue": "Blondie's, SF",
+   "why_rules": [
+    "listed by a taste-aligned calendar (+18)",
     "location unresolved (no penalty)"
    ]
   },
@@ -210,6 +305,45 @@
     "jazz_core: jazz (+18)",
     "intimate room: Kuumbwa Jazz (+14)",
     "booking signal: Kuumbwa Jazz (+8)"
+   ]
+  },
+  {
+   "city": "Santa Cruz",
+   "date": "2027-02-25",
+   "description": "\"A Brazilian-born genius with a blistering voice\" ( JazzTimes ), Rio-born and GRAMMY-nominated Claudia Villela has developed a reputation as a singularly unique singer, pianist and composer, lending her five-octave voice to work with jazz luminaries including Kenny Werner, Michael Brecker and Toots Thielemans. Villela began singing professionally as a teen and eventually moved to the Bay Area. A s",
+   "fingerprint": "185879ee3013",
+   "id": "ev_5ca29de2f109",
+   "other_urls": [],
+   "rules_score": 52.0,
+   "rules_tier": "inventory",
+   "start": "2027-02-25T19:00:00-08:00",
+   "title": "Claudia Villela & Romero Lubambo – 100 Years of Jobim",
+   "url": "https://www.kuumbwajazz.org/calendar/claudia-villela-romero-lubambo/",
+   "venue": "Kuumbwa Jazz",
+   "why_rules": [
+    "jazz_core: jazz (+18)",
+    "legacy: legendary (+14)",
+    "noise_genre: teen (-22)",
+    "intimate room: Kuumbwa Jazz (+14)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2026-12-15",
+   "description": "Biscuits and Blues: The West Coast Blues Revue",
+   "fingerprint": "d5609a3f10f3",
+   "id": "ev_67551e0d0b9c",
+   "other_urls": [],
+   "rules_score": 45.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-15T00:00:00-08:00",
+   "title": "The West Coast Blues Revue",
+   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
+   "venue": "Biscuits and Blues",
+   "why_rules": [
+    "roots_adjacent: blues (+10)",
+    "listed by a taste-aligned calendar (+12)",
+    "location unresolved (no penalty)"
    ]
   },
   {
@@ -293,6 +427,26 @@
    ]
   },
   {
+   "city": "Orangevale",
+   "date": "2027-06-13",
+   "description": "The California State Old Time Fiddlers Association District 5 meets on the 2nd Sunday of every Month from 1-4. Join us Sunday, August 13 for a fun musical time. We'll have a jam session of musicians of all levels playing. We're dedicated to preserving and playing authentic old-time fiddle tunes from many traditions, including Old Time, Bluegrass, Celtic, Americana, folk. Admission is free, family ",
+   "fingerprint": "2399f22208da",
+   "id": "ev_b646d7ef3fa6",
+   "other_urls": [],
+   "rules_score": 68.0,
+   "rules_tier": "strong",
+   "start": "2027-06-13T13:00:00-07:00",
+   "title": "California State Old Time Fiddler's Association Jam",
+   "url": "https://californiabluegrass.org/event/california-state-old-time-fiddlers-association-jam/2027-06-13/",
+   "venue": "Orangevale Grange Hall",
+   "why_rules": [
+    "roots_core: old-time, old time, bluegrass, fiddle (+38)",
+    "roots_adjacent: folk, americana (+12)",
+    "theater_core: musical (+14)",
+    "noise_other: jam session (-25)"
+   ]
+  },
+  {
    "city": "San Francisco",
    "date": "2027-04-19",
    "description": "The ACTION SEQUENCE TOUR | Please note – there is a delivery delay set for 2 weeks prior to show. VIP Package Includes: -\"The TWRP Show Live: Live!\" – An Read More",
@@ -312,63 +466,6 @@
     "jazz_core: jazz (+18)",
     "intimate room: The Independent (+14)",
     "3 independent sources (+8)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-21",
-   "description": "Dec. 21: Eric Yates Band - Blondie's, SF",
-   "fingerprint": "e88f9843fbf9",
-   "id": "ev_20d10cd8a52f",
-   "other_urls": [],
-   "rules_score": 41.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-21T00:00:00-08:00",
-   "title": "Eric Yates Band",
-   "url": "https://www.bgsignal.com/concerts--festivals.html",
-   "venue": "Blondie's, SF",
-   "why_rules": [
-    "listed by a taste-aligned calendar (+18)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "Santa Cruz",
-   "date": "2027-02-25",
-   "description": "\"A Brazilian-born genius with a blistering voice\" ( JazzTimes ), Rio-born and GRAMMY-nominated Claudia Villela has developed a reputation as a singularly unique singer, pianist and composer, lending her five-octave voice to work with jazz luminaries including Kenny Werner, Michael Brecker and Toots Thielemans. Villela began singing professionally as a teen and eventually moved to the Bay Area. A s",
-   "fingerprint": "185879ee3013",
-   "id": "ev_5ca29de2f109",
-   "other_urls": [],
-   "rules_score": 52.0,
-   "rules_tier": "inventory",
-   "start": "2027-02-25T19:00:00-08:00",
-   "title": "Claudia Villela & Romero Lubambo – 100 Years of Jobim",
-   "url": "https://www.kuumbwajazz.org/calendar/claudia-villela-romero-lubambo/",
-   "venue": "Kuumbwa Jazz",
-   "why_rules": [
-    "jazz_core: jazz (+18)",
-    "legacy: legendary (+14)",
-    "noise_genre: teen (-22)",
-    "intimate room: Kuumbwa Jazz (+14)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-15",
-   "description": "Biscuits and Blues: The West Coast Blues Revue",
-   "fingerprint": "d5609a3f10f3",
-   "id": "ev_67551e0d0b9c",
-   "other_urls": [],
-   "rules_score": 45.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-15T00:00:00-08:00",
-   "title": "The West Coast Blues Revue",
-   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
-   "venue": "Biscuits and Blues",
-   "why_rules": [
-    "roots_adjacent: blues (+10)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
    ]
   },
   {
@@ -685,102 +782,6 @@
    "why_rules": [
     "roots_core: bluegrass (+22)",
     "listed by a taste-aligned calendar (+8)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2026-12-31",
-   "description": "6pm-Your VIP ticket includes a champagne reception and all three shows.(7pm, 9pm and 11pm) 7pm,9pm,11pm: Tickets are also available for each show. Buy tickets for each show (7pm, 9pm & 11pm) or join us for a champagne reception at 6pm and spend your whole evening with us at Keys! Ring in the New Year like [...]",
-   "fingerprint": "3436e86a3d27",
-   "id": "ev_b9035f98b4b4",
-   "other_urls": [],
-   "rules_score": 34.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-31T23:00:00-08:00",
-   "title": "New Year's Eve at \"El Matador!\" with Lavay Smith and her Red Hot Skillet Lickers!",
-   "url": "https://keysjazzbistro.com/event/new-years-eve-at-el-matador-with-lavay-smith-and-her-red-hot-skillet-lickers/",
-   "venue": "Keys Jazz Bistro",
-   "why_rules": [
-    "intimate room: Keys Jazz Bistro (+14)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2026-12-31",
-   "description": "Thievery Corporation at The Independent at 2026-12-31T21:00:00-0800",
-   "fingerprint": "33e85892635f",
-   "id": "ev_d69a7c5f4934",
-   "other_urls": [
-    "https://www.theindependentsf.com/tm-event/thievery-corporation/",
-    "https://apeconcerts.com/events/thievery-corporation-261231/"
-   ],
-   "rules_score": 42.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-31T21:00:00-08:00",
-   "title": "Thievery Corporation",
-   "url": "https://www.songkick.com/concerts/43490019-thievery-corporation-at-independent",
-   "venue": "The Independent",
-   "why_rules": [
-    "intimate room: The Independent (+14)",
-    "3 independent sources (+8)"
-   ]
-  },
-  {
-   "city": "Sonoma",
-   "date": "2027-01-25",
-   "description": "At the Sonoma Community Center 6:30 – 8:30pm on the 2nd and 4th Monday of each month. 276 E. Napa St. room 210, Sonoma All bluegrass instruments and levels are welcome to come and pick! (Formerly called the Reel Roadhouse jam.)",
-   "fingerprint": "7bb8e53d6090",
-   "id": "ev_30acc8bf1f5e",
-   "other_urls": [],
-   "rules_score": 54.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-25T18:30:00-08:00",
-   "title": "Sonoma Town Bluegrass Jam",
-   "url": "https://californiabluegrass.org/event/sonoma-town-bluegrass-jam-formerly-the-reel-roadhouse-jamnew-time-and-place/2027-01-25/",
-   "venue": "Sonoma Community Center",
-   "why_rules": [
-    "roots_core: bluegrass (+22)",
-    "listed by a taste-aligned calendar (+8)",
-    "2 independent sources (+4)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2027-02-18",
-   "description": "John Showman & Chris Coole (Lonesome Ace Brothers) | Hillside Club, Berkeley | https://www.eventbrite.com/e/hillside-echoes-presents-showman-and-coole-the-lonesome-ace-brothers-tickets-2004147225301",
-   "fingerprint": "3f009091137a",
-   "id": "ev_5fba73f09b0d",
-   "other_urls": [],
-   "rules_score": 42.0,
-   "rules_tier": "inventory",
-   "start": "2027-02-18T00:00:00-08:00",
-   "title": "John Showman & Chris Coole (Lonesome Ace Brothers)",
-   "url": "https://sites.google.com/site/davbrown2/oldtimesf",
-   "venue": "Hillside Club",
-   "why_rules": [
-    "intimate room: Hillside Club (+14)",
-    "booking signal: Hillside Club (+8)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2026-12-26",
-   "description": "Jerry's Middle Finger at Great American Music Hall at 2026-12-26T20:00:00-0800",
-   "fingerprint": "cf8dabae49a6",
-   "id": "ev_69f849ece794",
-   "other_urls": [
-    "https://wl.seetickets.us/event/jerrys-middle-finger/701372?afflky=GreatAmericanMusicHall"
-   ],
-   "rules_score": 41.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-26T20:00:00-08:00",
-   "title": "Jerry's Middle Finger",
-   "url": "https://www.songkick.com/concerts/43373840-jerrys-middle-finger-at-great-american-music-hall",
-   "venue": "Great American Music Hall",
-   "why_rules": [
-    "intimate room: Great American Music Hall (+14)",
-    "2 independent sources (+4)"
    ]
   }
  ]
