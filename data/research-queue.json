@@ -1,8 +1,47 @@
 {
- "backlog": 985,
+ "backlog": 975,
  "count": 40,
- "generated_at": "2026-12-16T22:46:19+00:00",
+ "generated_at": "2026-12-17T18:35:08+00:00",
  "items": [
+  {
+   "city": "Berkeley",
+   "date": "2027-01-06",
+   "description": "Buy Tickets on Humanitix - Erik Deutsch, Scott Amendola & Michael Manring. The Back Room, 1984 Bonita Ave, Berkeley, CA 94704, USA. Wednesday January 6th 2027. Find event information.",
+   "fingerprint": "dc02e6086cc7",
+   "id": "ev_1ff7a2f53044",
+   "other_urls": [],
+   "rules_score": 50.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-06T20:00:00-08:00",
+   "title": "Erik Deutsch, Scott Amendola & Michael Manring",
+   "url": "https://events.humanitix.com/erik-deutsch-scott-amendola-and-michael-manring",
+   "venue": "The Back Room",
+   "why_rules": [
+    "intimate room: The Back Room (+14)",
+    "booking signal: The Back Room (+8)",
+    "listed by a taste-aligned calendar (+8)"
+   ]
+  },
+  {
+   "city": "Berkeley",
+   "date": "2027-01-08",
+   "description": "with Reggae | Doors 7:30 | Show 8pm Native Elements are a San Francisco Bay Area reggae powerhouse with nearly three decades of musical history. Known for their soulful harmonies, powerful horn arrangements, and energetic live performances, the band blends traditional roots reggae with lovers rock, rock, jazz, and soul. They have shared stages with reggae legends Luciano and JBoog and continue to ",
+   "fingerprint": "c4cab6bcc270",
+   "id": "ev_a97928e57286",
+   "other_urls": [],
+   "rules_score": 54.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-08T20:00:00-08:00",
+   "title": "Native Elements",
+   "url": "https://tickets.venuepilot.com/e/native-elements-2027-01-08-ashkenaz-music-dance-community-center-berkeley-8b1f08",
+   "venue": "Ashkenaz",
+   "why_rules": [
+    "roots_adjacent: roots (+10)",
+    "jazz_core: jazz (+18)",
+    "theater_core: musical (+14)",
+    "noise_genre: reggae (-22)"
+   ]
+  },
   {
    "city": "Albany",
    "date": "2027-04-14",
@@ -21,6 +60,25 @@
     "jazz_core: jazz (+18)",
     "intimacy: trio (+5)",
     "intimate room: Ivy Room (+14)"
+   ]
+  },
+  {
+   "city": "Nicasio",
+   "date": "2027-02-14",
+   "description": "Rancho is partnering with Russian River Brewing Company and will have the highly anticipated super-hoppy triple India Pale Ale Pliny the Younger on tap. Kick off your Superbowl/ Valentine's Day festivities with an EXCLUSIVE pre-party outdoor brunch at Rancho Nicasio featuring a PLINY the YOUNGER TASTING! Sunday February 14 11:00am-2pm featuring Rancho Nicasio Super Bowl/Valentine's Day Brunch PLIN",
+   "fingerprint": "024e43fd5a6b",
+   "id": "ev_211c622ed4a3",
+   "other_urls": [],
+   "rules_score": 56.0,
+   "rules_tier": "strong",
+   "start": "2027-02-14T00:00:00-08:00",
+   "title": "PLINY THE YOUNGER- Valentine's Day/Super Bowl/Pliny Tasting & Brunch 2027",
+   "url": "https://ranchonicasio.com/event/pliny-the-younger-valentines-day-super-bowl-pliny-tasting-brunch-2027/",
+   "venue": "Rancho Nicasio",
+   "why_rules": [
+    "legacy: exclusive (+14)",
+    "intimate room: Rancho Nicasio (+14)",
+    "booking signal: Rancho Nicasio (+8)"
    ]
   },
   {
@@ -63,25 +121,6 @@
   },
   {
    "city": "",
-   "date": "2026-12-21",
-   "description": "The DeLuxe: DeLuxe Jazz Collective",
-   "fingerprint": "4ac72b712616",
-   "id": "ev_7804c3a4d5fd",
-   "other_urls": [],
-   "rules_score": 53.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-21T00:00:00-08:00",
-   "title": "DeLuxe Jazz Collective",
-   "url": "https://kalx.berkeley.edu/event/events-december-21-27-2026/",
-   "venue": "The DeLuxe",
-   "why_rules": [
-    "jazz_core: jazz (+18)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "",
    "date": "2026-12-27",
    "description": "Black Cat: Natanya Montgomery presents Queens of Soul",
    "fingerprint": "6b98aa453b45",
@@ -95,6 +134,25 @@
    "venue": "Black Cat SF",
    "why_rules": [
     "intimate room: Black Cat SF (+14)",
+    "listed by a taste-aligned calendar (+12)",
+    "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2026-12-21",
+   "description": "The DeLuxe: DeLuxe Jazz Collective",
+   "fingerprint": "4ac72b712616",
+   "id": "ev_7804c3a4d5fd",
+   "other_urls": [],
+   "rules_score": 53.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-21T00:00:00-08:00",
+   "title": "DeLuxe Jazz Collective",
+   "url": "https://kalx.berkeley.edu/event/events-december-21-27-2026/",
+   "venue": "The DeLuxe",
+   "why_rules": [
+    "jazz_core: jazz (+18)",
     "listed by a taste-aligned calendar (+12)",
     "location unresolved (no penalty)"
    ]
@@ -145,16 +203,16 @@
   },
   {
    "city": "Berkeley",
-   "date": "2026-12-16",
-   "description": "Shubhendra Rao at The Freight on Dec 16, 2026",
-   "fingerprint": "82cc629a958c",
-   "id": "ev_1219a69bd741",
+   "date": "2026-12-17",
+   "description": "Margaret Belton at The Freight on Dec 17, 2026",
+   "fingerprint": "ddae1bbdbe17",
+   "id": "ev_1cfc9489de1a",
    "other_urls": [],
    "rules_score": 45.0,
    "rules_tier": "inventory",
-   "start": "2026-12-16T20:00:00-08:00",
-   "title": "East Marries West: Pt. Shubhendra Rao (Sitar) & Saskia Rao-de Haas (Indian Cello",
-   "url": "https://www.jambase.com/show/shubhendra-rao-the-freight-20261216",
+   "start": "2026-12-17T00:00:00-08:00",
+   "title": "For the Love of Dolly",
+   "url": "https://www.jambase.com/show/margaret-belton-the-freight-20261217",
    "venue": "Freight & Salvage",
    "why_rules": [
     "intimate room: Freight & Salvage (+14)",
@@ -219,27 +277,6 @@
    ]
   },
   {
-   "city": "San Francisco",
-   "date": "2026-12-16",
-   "description": "Robber Robber at 4 Star Theater at 2026-12-16T19:00:00-0800",
-   "fingerprint": "945a54bc3874",
-   "id": "ev_d9d82fe348c1",
-   "other_urls": [
-    "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
-    "https://www.jambase.com/show/robber-robber-4-star-theater-20261216"
-   ],
-   "rules_score": 43.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-16T19:00:00-08:00",
-   "title": "Robber Robber, Bloodsports",
-   "url": "https://www.songkick.com/concerts/43470621-robber-robber-at-4-star-theater",
-   "venue": "4 Star Theater",
-   "why_rules": [
-    "listed by a taste-aligned calendar (+12)",
-    "3 independent sources (+8)"
-   ]
-  },
-  {
    "city": "",
    "date": "2026-12-23",
    "description": "Make Out Room: Winter Wonderland ~ Love For Lotusland ~ Karina Denike, Meryl Press, Daniel Fabricant, Matt Edwards, Jenny Edwards, Joe Goldring, Desmond Shea, & More",
@@ -260,6 +297,27 @@
   },
   {
    "city": "San Francisco",
+   "date": "2026-12-18",
+   "description": "The Lab: Whitney Johnson, Lia Kohl, Macie Stewart, Marguerite Brown",
+   "fingerprint": "27ecbf0ff98f",
+   "id": "ev_43fbb21ef8fc",
+   "other_urls": [
+    "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
+    "https://www.jambase.com/show/matchess-the-lab-20261218"
+   ],
+   "rules_score": 43.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-18T20:00:00-08:00",
+   "title": "Whitney Johnson, Lia Kohl, Macie Stewart, Marguerite Brown",
+   "url": "https://dice.fm/event/6ab4608d8b15560001f9f84b",
+   "venue": "The Lab",
+   "why_rules": [
+    "listed by a taste-aligned calendar (+12)",
+    "3 independent sources (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
    "date": "2026-12-30",
    "description": "2nd Show Added by Popular Demand! | Please note – there is a delivery delay set for 2 weeks prior to show.",
    "fingerprint": "b5ad636a12bc",
@@ -273,6 +331,65 @@
    "start": "2026-12-30T21:00:00-08:00",
    "title": "Thievery Corporation",
    "url": "https://www.theindependentsf.com/tm-event/thievery-corporation-2/",
+   "venue": "The Independent",
+   "why_rules": [
+    "intimate room: The Independent (+14)",
+    "3 independent sources (+8)"
+   ]
+  },
+  {
+   "city": "Oakland",
+   "date": "2026-12-18",
+   "description": "Robert Glasper at Yoshi's at 2026-12-18T21:30:00-0800",
+   "fingerprint": "2db695858bea",
+   "id": "ev_6fa4b542ad0c",
+   "other_urls": [
+    "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
+    "https://www.jambase.com/show/robert-glasper-yoshis-20261218"
+   ],
+   "rules_score": 43.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-18T21:30:00-08:00",
+   "title": "Robert Glasper Experiment",
+   "url": "https://www.songkick.com/concerts/43434299-robert-glasper-at-yoshis",
+   "venue": "Yoshi's Oakland",
+   "why_rules": [
+    "listed by a taste-aligned calendar (+12)",
+    "3 independent sources (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2026-12-31",
+   "description": "6pm-Your VIP ticket includes a champagne reception and all three shows.(7pm, 9pm and 11pm) 7pm,9pm,11pm: Tickets are also available for each show. Buy tickets for each show (7pm, 9pm & 11pm) or join us for a champagne reception at 6pm and spend your whole evening with us at Keys! Ring in the New Year like [...]",
+   "fingerprint": "3436e86a3d27",
+   "id": "ev_b9035f98b4b4",
+   "other_urls": [],
+   "rules_score": 37.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-31T23:00:00-08:00",
+   "title": "New Year's Eve at \"El Matador!\" with Lavay Smith and her Red Hot Skillet Lickers!",
+   "url": "https://keysjazzbistro.com/event/new-years-eve-at-el-matador-with-lavay-smith-and-her-red-hot-skillet-lickers/",
+   "venue": "Keys Jazz Bistro",
+   "why_rules": [
+    "intimate room: Keys Jazz Bistro (+14)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2026-12-31",
+   "description": "Thievery Corporation at The Independent at 2026-12-31T21:00:00-0800",
+   "fingerprint": "33e85892635f",
+   "id": "ev_d69a7c5f4934",
+   "other_urls": [
+    "https://www.theindependentsf.com/tm-event/thievery-corporation/",
+    "https://apeconcerts.com/events/thievery-corporation-261231/"
+   ],
+   "rules_score": 45.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-31T21:00:00-08:00",
+   "title": "Thievery Corporation",
+   "url": "https://www.songkick.com/concerts/43490019-thievery-corporation-at-independent",
    "venue": "The Independent",
    "why_rules": [
     "intimate room: The Independent (+14)",
@@ -435,25 +552,6 @@
    "why_rules": [
     "intimate room: Rickshaw Stop (+14)",
     "2 independent sources (+4)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-16",
-   "description": "Biscuits and Blues: Jonn Del Toro Richardson",
-   "fingerprint": "af6940d84b88",
-   "id": "ev_46223e04ac8b",
-   "other_urls": [],
-   "rules_score": 45.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-16T00:00:00-08:00",
-   "title": "Jonn Del Toro Richardson",
-   "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
-   "venue": "Biscuits and Blues",
-   "why_rules": [
-    "roots_adjacent: blues (+10)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
    ]
   },
   {
@@ -690,101 +788,6 @@
    "why_rules": [
     "roots_core: bluegrass (+22)",
     "listed by a taste-aligned calendar (+8)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2026-12-31",
-   "description": "6pm-Your VIP ticket includes a champagne reception and all three shows.(7pm, 9pm and 11pm) 7pm,9pm,11pm: Tickets are also available for each show. Buy tickets for each show (7pm, 9pm & 11pm) or join us for a champagne reception at 6pm and spend your whole evening with us at Keys! Ring in the New Year like [...]",
-   "fingerprint": "3436e86a3d27",
-   "id": "ev_b9035f98b4b4",
-   "other_urls": [],
-   "rules_score": 34.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-31T23:00:00-08:00",
-   "title": "New Year's Eve at \"El Matador!\" with Lavay Smith and her Red Hot Skillet Lickers!",
-   "url": "https://keysjazzbistro.com/event/new-years-eve-at-el-matador-with-lavay-smith-and-her-red-hot-skillet-lickers/",
-   "venue": "Keys Jazz Bistro",
-   "why_rules": [
-    "intimate room: Keys Jazz Bistro (+14)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2026-12-31",
-   "description": "Thievery Corporation at The Independent at 2026-12-31T21:00:00-0800",
-   "fingerprint": "33e85892635f",
-   "id": "ev_d69a7c5f4934",
-   "other_urls": [
-    "https://www.theindependentsf.com/tm-event/thievery-corporation/",
-    "https://apeconcerts.com/events/thievery-corporation-261231/"
-   ],
-   "rules_score": 42.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-31T21:00:00-08:00",
-   "title": "Thievery Corporation",
-   "url": "https://www.songkick.com/concerts/43490019-thievery-corporation-at-independent",
-   "venue": "The Independent",
-   "why_rules": [
-    "intimate room: The Independent (+14)",
-    "3 independent sources (+8)"
-   ]
-  },
-  {
-   "city": "Sonoma",
-   "date": "2027-01-25",
-   "description": "At the Sonoma Community Center 6:30 – 8:30pm on the 2nd and 4th Monday of each month. 276 E. Napa St. room 210, Sonoma All bluegrass instruments and levels are welcome to come and pick! (Formerly called the Reel Roadhouse jam.)",
-   "fingerprint": "7bb8e53d6090",
-   "id": "ev_30acc8bf1f5e",
-   "other_urls": [],
-   "rules_score": 54.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-25T18:30:00-08:00",
-   "title": "Sonoma Town Bluegrass Jam",
-   "url": "https://californiabluegrass.org/event/sonoma-town-bluegrass-jam-formerly-the-reel-roadhouse-jamnew-time-and-place/2027-01-25/",
-   "venue": "Sonoma Community Center",
-   "why_rules": [
-    "roots_core: bluegrass (+22)",
-    "listed by a taste-aligned calendar (+8)",
-    "2 independent sources (+4)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2027-02-18",
-   "description": "John Showman & Chris Coole (Lonesome Ace Brothers) | Hillside Club, Berkeley | https://www.eventbrite.com/e/hillside-echoes-presents-showman-and-coole-the-lonesome-ace-brothers-tickets-2004147225301",
-   "fingerprint": "3f009091137a",
-   "id": "ev_5fba73f09b0d",
-   "other_urls": [],
-   "rules_score": 42.0,
-   "rules_tier": "inventory",
-   "start": "2027-02-18T00:00:00-08:00",
-   "title": "John Showman & Chris Coole (Lonesome Ace Brothers)",
-   "url": "https://sites.google.com/site/davbrown2/oldtimesf",
-   "venue": "Hillside Club",
-   "why_rules": [
-    "intimate room: Hillside Club (+14)",
-    "booking signal: Hillside Club (+8)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "Sacramento",
-   "date": "2027-01-31",
-   "description": "Weekly old time jam at Two Rivers Cider in Sacramento's Hollywood Park neighborhood. All levels welcome. Occasional bluegrass songs are called. The jam is moving to a private home during the month of December and January. Interested attendees can email the jam host for the address in December and January. The time on Sunday night, is the same. Please contact us at nfbrilliant@gmail.com",
-   "fingerprint": "b0794a0c2347",
-   "id": "ev_75f93f33393b",
-   "other_urls": [],
-   "rules_score": 55.0,
-   "rules_tier": "strong",
-   "start": "2027-01-31T18:00:00-08:00",
-   "title": "Two Rivers Cider Old Time Jam",
-   "url": "https://californiabluegrass.org/event/two-rivers-cider-old-time-jam/2027-01-31/",
-   "venue": "Two Rivers Cider",
-   "why_rules": [
-    "roots_core: old-time, old time, bluegrass (+33)",
-    "listed by a taste-aligned calendar (+8)",
-    "outside the core Bay Area (-6)"
    ]
   }
  ]
