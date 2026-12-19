@@ -1,6 +1,6 @@
 # Historical discoverability benchmark
 
-Generated 2026-12-19T17:46:51+00:00 (live Wayback checks: False).
+Generated 2026-12-19T22:46:34+00:00 (live Wayback checks: False).
 
 29 benchmark events: 18 proven discoverable by registered sources (median lead 114 days, range 14..245), 8 plausible via the venue's own feed, 2 reachable only through aggregators, 0 only via blocked sources, 1 unverifiable. Rules-only ranking would have put 13/29 in the digest/alert tiers and 0 in noise.
 
@@ -8,7 +8,7 @@ Evidence classes are defined in `benchmark/events.yaml`. 'Proven' lead times com
 
 ```
 event                                                      date       class         lead  rules tier        basis
-Berkeley Bluegrass Festival: Tatiana Hargreaves Band w/ Mi 2026-05-03 indirect            100.0 exceptional venue page is blocked/unregistered; only aggregators or calendars (bluegrass-signal, california-bluegrass-asso
+Berkeley Bluegrass Festival: Tatiana Hargreaves Band w/ Mi 2026-05-03 indirect            100.0 exceptional venue page is blocked/unregistered; only aggregators or calendars (california-bluegrass-association, songkick-
 Bedouine + Other Delights                                  2026-10-21 indirect             46.0 inventory   venue page is blocked/unregistered; only aggregators or calendars (songkick-bay-area) might carry it, and thei
 Kathy Kallick                                              2024-05-24 plausible            81.0 exceptional the venue's own feed (fifth-street-farms) is a healthy registry source; no pre-dated artifact captured
 The Lowest Pair                                            2024-11-23 plausible            56.0 strong      the venue's own feed (fifth-street-farms) is a healthy registry source; no pre-dated artifact captured
