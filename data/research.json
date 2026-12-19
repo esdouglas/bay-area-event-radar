@@ -3609,6 +3609,32 @@
    "No genre or band information in the listing; performers not recognized."
   ]
  },
+ "ev_1c9ccb42a385": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Joey Quinones at Great American Music Hall at 2026-12-30T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43570020-joey-quinones-at-great-american-music-hall"
+   }
+  ],
+  "fingerprint": "993d838387a5",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Retro soul singer-songwriter (background knowledge, unconfirmed)",
+    "name": "Joey Quinones",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Joey Quiñones plays Great American Music Hall on 30 Dec. (Background knowledge: a Southern California singer-songwriter working in a retro soul and oldies style.) Not a clear fit for his roots, jazz or hip-hop interests.",
+  "researched_at": "2026-12-19T22:43:17+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Identity from background knowledge; listing has no description."
+  ]
+ },
  "ev_1cb7fa673c4a": {
   "evidence": [
    {
@@ -4382,6 +4408,33 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Description mentions an August date, likely stale recurring text."
+  ]
+ },
+ "ev_217c8441099b": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Dec. 28: Tom Bekeny & Friends - Blondie's, SF",
+    "url": "https://www.bgsignal.com/concerts--festivals.html"
+   }
+  ],
+  "fingerprint": "b6fd93c536c0",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "Bay Area bluegrass fiddle and mandolin player (background knowledge)",
+    "name": "Tom Bekeny",
+    "significance": "local"
+   }
+  ],
+  "reason": "Tom Bekeny and friends play Blondie's in the Mission on 28 Dec, listed by the Bluegrass Signal calendar. (Background knowledge: Bekeny is a Bay Area bluegrass fiddler and mandolinist, long associated with the Kathy Kallick Band.) A casual neighborhood bar set by a respected local picker; cheap and low-stakes if he wants a bluegrass fix.",
+  "researched_at": "2026-12-19T22:43:17+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Bekeny's band history is from background knowledge.",
+   "Start time, cover and who the 'friends' are not listed."
   ]
  },
  "ev_2182bcac1bec": {
@@ -7008,6 +7061,31 @@
   ],
   "reason": "Pedro the Lion, David Bazan's long-running indie rock project, plays Bottom of the Hill with Karli Fairbanks opening. (Background knowledge.) Thoughtful songwriting, but slowcore and indie rock sit outside Erik's roots, jazz and hip-hop core.",
   "researched_at": "2026-11-20T22:43:24+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_335bc09743fb": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: It's the perfect way to wrap up your weekend with the finest bluegrass music around. Join Terry Brewer for \"Hooked On Bluegrass\" every Sunday night broadcasted live from California on thebluegrassjamboree.com",
+    "url": "https://californiabluegrass.org/event/hooked-on-bluegrass-with-terry-brewer/2027-01-24/"
+   }
+  ],
+  "fingerprint": "67e813845896",
+  "fit": 3,
+  "performers": [
+   {
+    "known_for": "Radio host (from listing text)",
+    "name": "Terry Brewer",
+    "significance": "none"
+   }
+  ],
+  "reason": "'Hooked On Bluegrass' is a weekly online radio broadcast hosted by Terry Brewer, not a live event he can attend.",
+  "researched_at": "2026-12-19T22:43:17+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "low",
@@ -10423,6 +10501,38 @@
    "Session leaders not named."
   ]
  },
+ "ev_4fa7f88cd54b": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Jinx Jones & the KingTones @ The Saloon, 1232 Grant Ave., SF 930pm tip jar",
+    "url": "https://www.hickswithsticks.com/calendar/"
+   }
+  ],
+  "fingerprint": "74bc7249f56e",
+  "fit": 32,
+  "performers": [
+   {
+    "known_for": "Bay Area rockabilly guitarist (background knowledge)",
+    "name": "Jinx Jones",
+    "significance": "local"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Stan Erhart",
+    "significance": "none"
+   }
+  ],
+  "reason": "Rockabilly guitarist Jinx Jones and the KingTones play The Saloon in North Beach tonight (19 Dec) at 9:30 pm for a tip jar. (Background knowledge: Jones is a well-regarded Bay Area rockabilly and twang guitarist.) Fun dive-bar night but rockabilly sits outside his core taste.",
+  "researched_at": "2026-12-19T22:43:17+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Identity from background knowledge.",
+   "Stan Erhart listed by one source; role unclear."
+  ]
+ },
  "ev_5018baea23ea": {
   "evidence": [
    {
@@ -11244,6 +11354,37 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Four-night run (Dec 10 to 13); any one night is equivalent."
+  ]
+ },
+ "ev_553235a6e274": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Takuya Nakamura at Regency Ballroom at 2026-12-19T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43405917-takuya-nakamura-at-regency-ballroom"
+   }
+  ],
+  "fingerprint": "e6b32e960f61",
+  "fit": 22,
+  "performers": [
+   {
+    "known_for": "Chicago footwork producer and DJ (background knowledge)",
+    "name": "RP Boo",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Takuya Nakamura",
+    "significance": "none"
+   }
+  ],
+  "reason": "Takuya Nakamura and Chicago footwork pioneer RP Boo play the Regency Ballroom tonight (19 Dec). (Background knowledge: RP Boo is a foundational footwork producer and DJ.) A dance-music night, outside his taste.",
+  "researched_at": "2026-12-19T22:43:17+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Billing and format (DJ set vs live) not confirmed."
   ]
  },
  "ev_5571e4643564": {
@@ -12875,6 +13016,25 @@
    "Styles of both sets not stated."
   ]
  },
+ "ev_5e714709c0b3": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Every Sunday from 4- 7 pm , Age: 21 and over jam- The Lucky Horseshoe Bar (453 Cortland, SF) hosts an intermediate \"performance\" bluegrass jam (on stage, playing into a mic and to a crowd) 4-7 pm. Must be able to lead a vocal or instrumental song.",
+    "url": "https://californiabluegrass.org/event/horseshoe-jam/2027-02-21/"
+   }
+  ],
+  "fingerprint": "042315861104",
+  "fit": 30,
+  "performers": [],
+  "reason": "A weekly Sunday 'performance' bluegrass jam at the Lucky Horseshoe in Bernal Heights, where pickers take the stage in turns. Pleasant neighborhood bluegrass, but it is a jam rather than a booked act.",
+  "researched_at": "2026-12-19T22:43:17+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_5ecd68e623cd": {
   "evidence": [
    {
@@ -13105,6 +13265,38 @@
    "The collector merged two listings: the venue field also contains a separate Nov 14 5:30 pm Keystone Canyon show at Depot Cafe & Bookstore, Mill Valley.",
    "Assumed Park Branch is the SF Public Library branch on Cole St.",
    "'The Big Twang' assumed to be a Hardly Strictly 25th-anniversary book or film; not confirmed."
+  ]
+ },
+ "ev_5fba73f09b0d": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: John Showman & Chris Coole (Lonesome Ace Brothers) | Hillside Club, Berkeley | https://www.eventbrite.com/e/hillside-echoes-presents-showman-and-coole-the-lonesome-ace-brothers-tickets-2004147225301",
+    "url": "https://sites.google.com/site/davbrown2/oldtimesf"
+   }
+  ],
+  "fingerprint": "3f009091137a",
+  "fit": 82,
+  "performers": [
+   {
+    "known_for": "Toronto fiddler; New Country Rehab, Foggy Hogtown Boys (background knowledge)",
+    "name": "John Showman",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Toronto clawhammer banjo player and singer; Foggy Hogtown Boys (background knowledge)",
+    "name": "Chris Coole",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Canadian old-time duo John Showman (fiddle) and Chris Coole (banjo), as the Lonesome Ace Brothers, play the Hillside Club in Berkeley on 18 Feb for the Hillside Echoes series. (Background knowledge: both are Toronto old-time and bluegrass mainstays, Coole from the Foggy Hogtown Boys and Showman from New Country Rehab, and the duo is a respected fiddle-banjo act on the old-time circuit.) Deep old-time fiddle and banjo in a small wooden hall is squarely his taste.",
+  "researched_at": "2026-12-19T22:43:17+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Band affiliations are from background knowledge.",
+   "Ticket price and capacity not known; the old-time calendar listed an Eventbrite link."
   ]
  },
  "ev_5fcdf5dae57c": {
@@ -15807,6 +15999,32 @@
    "Kirby's live band lineup not listed."
   ]
  },
+ "ev_73c854ffa486": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Devvy Dub at Café du Nord at 2027-02-19T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43475114-devvy-dub-at-cafe-du-nord"
+   }
+  ],
+  "fingerprint": "76744b996fdc",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Devvy Dub",
+    "significance": "none"
+   }
+  ],
+  "reason": "Devvy Dub plays Cafe du Nord on 19 Feb. I do not recognize this act and the listing gives no genre or description, so fit cannot be judged offline.",
+  "researched_at": "2026-12-19T22:43:17+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Genre, lineup and openers unknown; needs a look at the Cafe du Nord page."
+  ]
+ },
  "ev_73f7ce94c60a": {
   "evidence": [
    {
@@ -16195,6 +16413,26 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "No genre or description captured."
+  ]
+ },
+ "ev_75f93f33393b": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Weekly old time jam at Two Rivers Cider in Sacramento's Hollywood Park neighborhood. All levels welcome. Occasional bluegrass songs are called. The jam is moving to a private home during the month of December and January. Interested attendees can email the jam host for the address in December and January. The time on Sunday night, is the same. Please contact us at nfbrilliant@gmail.com",
+    "url": "https://californiabluegrass.org/event/two-rivers-cider-old-time-jam/2027-01-31/"
+   }
+  ],
+  "fingerprint": "b0794a0c2347",
+  "fit": 12,
+  "performers": [],
+  "reason": "A weekly participatory old-time jam in Sacramento, which the listing says has moved to a private home for December and January. It is a jam for players, far from Oakland, and not a show.",
+  "researched_at": "2026-12-19T22:43:17+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "The 31 Jan date falls in the period the listing says the jam is at a private home."
   ]
  },
  "ev_75fef3f97a70": {
@@ -17425,6 +17663,32 @@
    "Listing is a JamBase stub; current lineup not named."
   ]
  },
+ "ev_7d83e1716f0b": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Biscuits and Blues: Harrison Flynn",
+    "url": "https://kalx.berkeley.edu/event/events-december-21-27-2026/"
+   }
+  ],
+  "fingerprint": "b60dd9c8871c",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Harrison Flynn",
+    "significance": "none"
+   }
+  ],
+  "reason": "Harrison Flynn plays Biscuits and Blues on 23 Dec. I do not recognize the artist and the listing gives nothing beyond the name.",
+  "researched_at": "2026-12-19T22:43:17+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Genre and background unknown; the venue usually books blues and soul."
+  ]
+ },
  "ev_7da81d57621b": {
   "evidence": [
    {
@@ -17785,6 +18049,37 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Format (lecture vs. lecture-performance) not confirmed.",
    "Dante Roberson not identified."
+  ]
+ },
+ "ev_7fc0f7db4a04": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Saloon: The Blazers, Blues Power",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "d7c204c14ec1",
+  "fit": 28,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "The Blazers",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified; name suggests a covers-oriented blues band",
+    "name": "Blues Power",
+    "significance": "none"
+   }
+  ],
+  "reason": "A bar blues bill (The Blazers, Blues Power) at The Saloon in North Beach on 20 Dec. Neither act is identifiable from the listing, and bar blues bands are a weak fit for him.",
+  "researched_at": "2026-12-19T22:43:17+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Not clear whether 'The Blazers' is the East LA roots band or a local group of the same name."
   ]
  },
  "ev_7fe1940664e6": {
@@ -18217,6 +18512,33 @@
    "Identifications are from background knowledge."
   ]
  },
+ "ev_82ccbbbd4f56": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Guitarist Scott Foster performs with an ever evolving cast of collaborators on the 3rd Friday of every month. $20 cover charge; byob Students $10 For a reservation, call the bookshop at 415-586-3733",
+    "url": "https://birdbeckett.com/event/scott-foster_2027-02-19/"
+   }
+  ],
+  "fingerprint": "4cabacc2ed17",
+  "fit": 48,
+  "performers": [
+   {
+    "known_for": "Jazz guitarist with a 3rd-Friday residency at Bird & Beckett (from listing text)",
+    "name": "Scott Foster",
+    "significance": "local"
+   }
+  ],
+  "reason": "Guitarist Scott Foster's monthly combo, with a rotating cast of collaborators, plays Bird & Beckett bookshop on 19 Feb for a $20 cover. Bird & Beckett is one of the most intimate jazz rooms in SF; the fit depends on who joins him that night.",
+  "researched_at": "2026-12-19T22:43:17+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Collaborators for this date not listed.",
+   "Scott Foster not identified beyond the listing."
+  ]
+ },
  "ev_834f44852e00": {
   "evidence": [
    {
@@ -18441,6 +18763,32 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "No listing description captured; genre unknown.",
    "Santa Rosa is far from Oakland."
+  ]
+ },
+ "ev_84d9407ce519": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Biscuits and Blues: A Merry Soulful Christmas with Tia Carroll",
+    "url": "https://kalx.berkeley.edu/event/events-december-21-27-2026/"
+   }
+  ],
+  "fingerprint": "50faa995b5e1",
+  "fit": 35,
+  "performers": [
+   {
+    "known_for": "Bay Area blues and soul singer (background knowledge)",
+    "name": "Tia Carroll",
+    "significance": "local"
+   }
+  ],
+  "reason": "Bay Area blues and soul singer Tia Carroll does a Christmas Day show at Biscuits and Blues. (Background knowledge: Carroll is a strong local blues vocalist.) Solid but a holiday blues club set is not a priority for him.",
+  "researched_at": "2026-12-19T22:43:17+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Identity from background knowledge."
   ]
  },
  "ev_84dff7547020": {
@@ -19519,6 +19867,31 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Start time not in the listing."
+  ]
+ },
+ "ev_8a98a31ea448": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Fleetwood Macramé at Ivy Room on Dec 30, 2026",
+    "url": "https://www.jambase.com/show/fleetwood-macrame-ivy-room-20261230"
+   }
+  ],
+  "fingerprint": "8aa9e916c1da",
+  "fit": 5,
+  "performers": [
+   {
+    "known_for": "Fleetwood Mac tribute band",
+    "name": "Fleetwood Macramé",
+    "significance": "none"
+   }
+  ],
+  "reason": "Fleetwood Macramé is a Fleetwood Mac tribute act at the Ivy Room on 30 Dec. Tribute shows are exactly what he wants filtered out.",
+  "researched_at": "2026-12-19T22:43:17+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_8ad0b85b2815": {
@@ -21385,6 +21758,32 @@
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
+ "ev_9b2b64d90028": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Mike Love – San Francisco",
+    "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000EPCxBMAX"
+   }
+  ],
+  "fingerprint": "5de1f2e82d34",
+  "fit": 25,
+  "performers": [
+   {
+    "known_for": "Probably the Hawaiian roots-reggae artist (background knowledge, unconfirmed)",
+    "name": "Mike Love",
+    "significance": "notable"
+   }
+  ],
+  "reason": "A 'Mike Love' show at The Lost Church on 10 Jan, most likely the Hawaiian reggae singer-songwriter rather than the Beach Boys singer. (Background knowledge: the Hawaiian Mike Love tours small rooms playing roots reggae with loop pedals.) Reggae is outside his taste profile.",
+  "researched_at": "2026-12-19T22:43:17+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "The listing has no description; which Mike Love this is was inferred from the venue size (background knowledge)."
+  ]
+ },
  "ev_9b49104591e8": {
   "evidence": [
    {
@@ -21925,24 +22324,24 @@
     "url": "https://kalx.berkeley.edu/event/events-december-21-27-2026/"
    }
   ],
-  "fingerprint": "432643f8b649",
-  "fit": 52,
+  "fingerprint": "33fd51200666",
+  "fit": 62,
   "performers": [
    {
-    "known_for": "Veteran Bay Area jazz and blues vocalist and educator (background knowledge)",
+    "known_for": "Bay Area jazz and blues vocalist, 'The Dynamic Miss Faye Carol' (background knowledge)",
     "name": "Faye Carol",
-    "significance": "local"
+    "significance": "notable"
    }
   ],
-  "reason": "Berkeley jazz and blues singer Faye Carol does a holiday soul show at the Black Cat, the small SF supper club. 'The Dynamic Miss Faye Carol' is a respected Bay Area elder of jazz-blues vocals and an educator (background knowledge), and the Black Cat is an intimate room. A warm seasonal night more than an adventurous one.",
-  "researched_at": "2026-12-17T22:43:05+00:00",
+  "reason": "The Dynamic Miss Faye Carol, a veteran Bay Area jazz and blues singer, does a soulful Christmas set in Black Cat's intimate supper-club room on 23 Dec. (Background knowledge: Carol is a Berkeley-based elder of the Oakland jazz and blues scene, long celebrated for her fierce, improvisatory delivery, and mother of pianist and MC Kev Choice.) A local legend in a small room suits his taste, though a holiday program makes it a warm seasonal night more than an adventurous one.",
+  "researched_at": "2026-12-19T22:43:17+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "possible",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
-   "Show time and price not captured.",
-   "Christmas program content not described."
+   "Background facts about Faye Carol (career, family) are from background knowledge, not checked.",
+   "Set length, band and price not known."
   ]
  },
  "ev_a058a908649b": {
@@ -22179,6 +22578,33 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "No genre or description captured."
+  ]
+ },
+ "ev_a1ee952ed85e": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Dec. 29 (5 pm): Skillet Licorice (and guests) - The Page, SF",
+    "url": "https://www.bgsignal.com/concerts--festivals.html"
+   }
+  ],
+  "fingerprint": "5015f2d9988c",
+  "fit": 55,
+  "performers": [
+   {
+    "known_for": "SF string band (background knowledge, unconfirmed)",
+    "name": "Skillet Licorice",
+    "significance": "local"
+   }
+  ],
+  "reason": "Skillet Licorice and guests play a 5 pm set at The Page, a Lower Haight bar, on 29 Dec, listed by the Bluegrass Signal calendar. (Background knowledge: Skillet Licorice is a long-running SF string band in the old-time and early-jazz vein with a regular early-evening slot at The Page.) A free or cheap, unpretentious string-band hang that suits his roots taste.",
+  "researched_at": "2026-12-19T22:43:17+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Band description from background knowledge and not confirmed.",
+   "Who the guests are is not listed."
   ]
  },
  "ev_a2360c1639f0": {
@@ -25435,6 +25861,33 @@
    "The captured description still mentions 'Sunday, August 13', so it is boilerplate."
   ]
  },
+ "ev_b64e5703c361": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Biscuits and Blues: A Christmas Swingin' Spectacular with Lavay Smith and Her Red Hot Skillet Lickers",
+    "url": "https://kalx.berkeley.edu/event/events-december-21-27-2026/"
+   }
+  ],
+  "fingerprint": "4dc270a30a21",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "SF jump-blues and swing vocalist and bandleader (background knowledge)",
+    "name": "Lavay Smith",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Lavay Smith and Her Red Hot Skillet Lickers play a Christmas Eve swing show at Biscuits and Blues. (Background knowledge: Smith's band has been the Bay Area's leading jump-blues and swing big combo since the 1990s, steeped in Dinah Washington and Basie-era repertoire.) Classy, joyful, well played, and his partner might enjoy it, though it is more vintage swing than adventurous jazz.",
+  "researched_at": "2026-12-19T22:43:17+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Band history from background knowledge.",
+   "Christmas Eve timing may clash with family plans."
+  ]
+ },
  "ev_b737c76114b4": {
   "evidence": [
    {
@@ -26097,6 +26550,32 @@
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
+ "ev_bab719878e49": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Biscuits and Blues: An Adam Hawley Christmas",
+    "url": "https://kalx.berkeley.edu/event/events-december-14-20-2026/"
+   }
+  ],
+  "fingerprint": "6e997fc4d142",
+  "fit": 18,
+  "performers": [
+   {
+    "known_for": "Smooth-jazz guitarist (background knowledge)",
+    "name": "Adam Hawley",
+    "significance": "local"
+   }
+  ],
+  "reason": "Smooth-jazz guitarist Adam Hawley plays a Christmas show at Biscuits and Blues on 20 Dec. (Background knowledge: Hawley is a contemporary smooth-jazz guitarist.) Smooth jazz holiday fare is far from his adventurous-jazz taste.",
+  "researched_at": "2026-12-19T22:43:17+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Identity of Adam Hawley from background knowledge."
+  ]
+ },
  "ev_baca11dc941c": {
   "evidence": [
    {
@@ -26572,6 +27051,25 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Performer identity unclear; title and description disagree ('Ray and Paul' vs 'Ray')."
+  ]
+ },
+ "ev_bdb4fb716667": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Spats: Monday Night Blues Jam",
+    "url": "https://kalx.berkeley.edu/event/events-december-21-27-2026/"
+   }
+  ],
+  "fingerprint": "e9e6229d2564",
+  "fit": 12,
+  "performers": [],
+  "reason": "A weekly Monday blues jam at Spats on 21 Dec. Open jams are not his kind of night out.",
+  "researched_at": "2026-12-19T22:43:17+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_bdb6a5883918": {
@@ -27549,6 +28047,26 @@
    "Series format from background knowledge."
   ]
  },
+ "ev_c5ac71eafc63": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Biscuits and Blues: The West Coast Blues Revue",
+    "url": "https://kalx.berkeley.edu/event/events-december-21-27-2026/"
+   }
+  ],
+  "fingerprint": "e583c5ed1137",
+  "fit": 25,
+  "performers": [],
+  "reason": "The West Coast Blues Revue plays Biscuits and Blues on 22 Dec. The listing names no performers, and a generic blues revue is a weak fit.",
+  "researched_at": "2026-12-19T22:43:17+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Lineup not listed."
+  ]
+ },
  "ev_c5b0e222157e": {
   "evidence": [
    {
@@ -28236,6 +28754,32 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Full bill comes from the queue title; Songkick listing names only The Grouch.",
    "Whether all five perform full sets or this is a package show is unknown."
+  ]
+ },
+ "ev_c8bd08f98a7c": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: details tba",
+    "url": "https://birdbeckett.com/event/sax-masterclass_2026-02-08/"
+   }
+  ],
+  "fingerprint": "3d19b32e11b9",
+  "fit": 12,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Joe Warner Trio",
+    "significance": "none"
+   }
+  ],
+  "reason": "A saxophone masterclass with the Joe Warner Trio at Bird & Beckett, details TBA. A class, not a show.",
+  "researched_at": "2026-12-19T22:43:17+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "The listing URL carries a 2026-02-08 date while the event is dated 2027-02-08; the date may be stale."
   ]
  },
  "ev_c8e3379b3dbc": {
@@ -29457,6 +30001,32 @@
   "tier": "low",
   "uncertainties": []
  },
+ "ev_d34e128518d9": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: An almost-monthly series of talks by Walker Brents III (9 or 10 talks a year for more than two decades) on various topics in poetry, mythology, folklore, philosophy, etc. Although primarily a live stream viewable on our YouTube channel and Facebook page, it's also fine if you slip into the darkened shop to listen in person.",
+    "url": "https://birdbeckett.com/event/walker-talks_2027-02-18/"
+   }
+  ],
+  "fingerprint": "25d420d0444b",
+  "fit": 15,
+  "performers": [
+   {
+    "known_for": "Long-running Bird & Beckett lecture series host (from listing text)",
+    "name": "Walker Brents III",
+    "significance": "local"
+   }
+  ],
+  "reason": "A spoken talk by Walker Brents III on poetry, mythology or folklore at Bird & Beckett on 18 Feb, mainly a live stream. Not a music or theater event.",
+  "researched_at": "2026-12-19T22:43:17+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Topic is TBA."
+  ]
+ },
  "ev_d3fb91ef9bd8": {
   "evidence": [
    {
@@ -29779,6 +30349,33 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Guest vocalist for this date unknown."
+  ]
+ },
+ "ev_d6f4623b917f": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Anna von Hausswolff at Great American Music Hall at 2027-01-09T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/42899990-anna-von-hausswolff-at-great-american-music-hall"
+   }
+  ],
+  "fingerprint": "52e3345d4a68",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "Swedish experimental organist and singer (background knowledge)",
+    "name": "Anna von Hausswolff",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Swedish organist and singer Anna von Hausswolff plays Great American Music Hall on 9 Jan. (Background knowledge: she makes towering pipe-organ drone and art-rock records, closer to experimental and doom than to folk.) Adventurous and emotionally intense, but well outside his roots core; worth a look only if he wants something different.",
+  "researched_at": "2026-12-19T22:43:17+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "The rules engine tagged this 'singer-songwriter'; that label likely misdescribes her music (background knowledge).",
+   "Whether she plays with a full band or solo organ not known."
   ]
  },
  "ev_d7185c74fe6a": {
@@ -33804,6 +34401,32 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "No performers, company, format or price in the captured listing.",
    "Unclear whether audience participation is expected."
+  ]
+ },
+ "ev_f2f965dd8731": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: with Cuban Dance Band and Orchestra | Doors: 7:15 Dance Class: 7:30-8pm Show: 8pm Guajirón plays infectious and high-energy Cuban Dance Music, with original arrangements of \"top hits in Cuba\" from 1930's till 1980's, flavored with strong New Orleans and Tropical Jazz influences. We give our hearts to make a musical connection between us and you. Our shows are filled with smiling people dancing and",
+    "url": "https://tickets.venuepilot.com/e/guajiron-2027-01-02-ashkenaz-music-dance-community-center-berkeley-79b47b"
+   }
+  ],
+  "fingerprint": "fcef7d2dfb87",
+  "fit": 35,
+  "performers": [
+   {
+    "known_for": "Bay Area Cuban dance band (from listing text)",
+    "name": "Guajirón",
+    "significance": "local"
+   }
+  ],
+  "reason": "Guajirón, a local Cuban dance band playing arrangements of 1930s to 1980s Cuban hits, holds a dance night at Ashkenaz on 2 Jan with a pre-show class. A fun, social dance party rather than a listening show; not a strong fit for his roots, jazz or theater interests.",
+  "researched_at": "2026-12-19T22:43:17+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "The 'musical' and 'jazz' rules hits come from generic words in the blurb."
   ]
  },
  "ev_f34f6996f792": {
