@@ -1456,6 +1456,26 @@
    "Title says Santa Rosa while the venue field says The Lost Church."
   ]
  },
+ "ev_0c0d96842102": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (no description captured; title only) Full LP: Townes Van Zandt – Santa Rosa",
+    "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000ELaDJMA1"
+   }
+  ],
+  "fingerprint": "6cfe0e7a0457",
+  "fit": 32,
+  "performers": [],
+  "reason": "A 'Full LP' night at The Lost Church in Santa Rosa: local musicians playing a Townes Van Zandt album front to back. Townes is a songwriting touchstone, but this is a tribute format with unnamed performers, an hour-plus away.",
+  "researched_at": "2026-12-20T22:43:33+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Which album and which performers are unknown."
+  ]
+ },
  "ev_0c0fff7e5695": {
   "evidence": [
    {
@@ -2188,6 +2208,25 @@
   ],
   "reason": "The Buttertones are an LA surf and garage-rock band (background knowledge). Fun rock show but outside his roots, jazz and hip-hop interests.",
   "researched_at": "2026-11-25T22:43:24+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_120c23104f58": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Biscuits and Blues: Stratocaster Masters Tribute: Hendrix, Gallagher & Vaughan",
+    "url": "https://kalx.berkeley.edu/event/events-december-21-27-2026/"
+   }
+  ],
+  "fingerprint": "84e4a93cc98a",
+  "fit": 8,
+  "performers": [],
+  "reason": "A Stratocaster Masters tribute to Hendrix, Rory Gallagher and Stevie Ray Vaughan at Biscuits and Blues. A tribute night, which he does not want.",
+  "researched_at": "2026-12-20T22:43:33+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "low",
@@ -4066,6 +4105,32 @@
    "K.Hall not identified."
   ]
  },
+ "ev_1eef08e73855": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The long-running East Bay Bluegrassers Jam continues on Wednesday evenings in El Cerrito. All ages and skill levels are welcome. The jam is held every Wednesday, 6-8pm, on the second floor of Rockin' Robbie's Music Store",
+    "url": "https://californiabluegrass.org/event/wednesday-east-bay-bluegrassers-jam/2027-02-24/"
+   }
+  ],
+  "fingerprint": "c526928c63b1",
+  "fit": 35,
+  "performers": [
+   {
+    "known_for": "Long-running weekly community bluegrass jam (per listing)",
+    "name": "East Bay Bluegrassers",
+    "significance": "local"
+   }
+  ],
+  "reason": "The weekly East Bay Bluegrassers jam upstairs at Rockin' Robbie's in El Cerrito, Wednesdays 6-8pm, all levels welcome. It is a participatory jam, not a performance; useful only if he wants to pick himself, in which case it is a long-running, close-to-home option.",
+  "researched_at": "2026-12-20T22:43:33+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Recurring weekly event; this date is one instance."
+  ]
+ },
  "ev_1f31486c43b2": {
   "evidence": [
    {
@@ -4121,6 +4186,26 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Current lineup not named in listing.",
    "Santa Cruz is a long trip from Oakland."
+  ]
+ },
+ "ev_1f5750bd7b43": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Weekly old time jam at Two Rivers Cider in Sacramento's Hollywood Park neighborhood. All levels welcome. ... The jam is moving to a private home during the month of December and January.",
+    "url": "https://californiabluegrass.org/event/two-rivers-cider-old-time-jam/2027-02-07/"
+   }
+  ],
+  "fingerprint": "887e9e895b27",
+  "fit": 25,
+  "performers": [],
+  "reason": "The weekly old-time jam at Two Rivers Cider in Sacramento, all levels welcome. It is a participatory jam two hours from Oakland, and the listing says it moves to a private home in December and January.",
+  "researched_at": "2026-12-20T22:43:33+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Whether the Feb 7 session is back at the cidery is unconfirmed."
   ]
  },
  "ev_1f678f984b51": {
@@ -9773,6 +9858,36 @@
    "Another Higbie date (Dec 19, Occidental) appears in the repo calendars."
   ]
  },
+ "ev_4833997c5d7d": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Com Truise and Matthew Dear at The Independent at 2027-01-08T21:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43315762-com-truise-at-independent"
+   }
+  ],
+  "fingerprint": "16b5214537bb",
+  "fit": 8,
+  "performers": [
+   {
+    "known_for": "Synthwave/electronic producer (background knowledge)",
+    "name": "Com Truise",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Electronic producer, Ghostly International (background knowledge)",
+    "name": "Matthew Dear",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Com Truise and Matthew Dear play back-to-back at The Independent. This is an electronic DJ set, which he does not want.",
+  "researched_at": "2026-12-20T22:43:33+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_4886262a5c0d": {
   "evidence": [
    {
@@ -9961,6 +10076,37 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Current lineup not given.",
    "Duplicate of the Mar 5 show."
+  ]
+ },
+ "ev_4a75347e1aa9": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (no description captured; title only) Cotter + Jackson + Chrisman w/ Raphaella Hero – Santa Rosa",
+    "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000EcbRVMAZ"
+   }
+  ],
+  "fingerprint": "dca2522931ba",
+  "fit": 35,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Cotter + Jackson + Chrisman",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Raphaella Hero",
+    "significance": "none"
+   }
+  ],
+  "reason": "Cotter, Jackson and Chrisman with Raphaella Hero play The Lost Church in Santa Rosa. I do not recognize these names and no description was captured, so I cannot judge the music; a Santa Rosa trip would need a clear reason.",
+  "researched_at": "2026-12-20T22:43:33+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Genre and performers unknown; needs a look at the Lost Church page."
   ]
  },
  "ev_4ae2629cb355": {
@@ -13846,6 +13992,37 @@
    "Queue date is 2027-03-19, unusually far out for a bar listing; the year may be mis-inferred."
   ]
  },
+ "ev_643b5e03af63": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Saloon: Blues Power, Utilia Donaire",
+    "url": "https://kalx.berkeley.edu/event/events-december-21-27-2026/"
+   }
+  ],
+  "fingerprint": "800c13404d3a",
+  "fit": 25,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Blues Power",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Utilia Donaire",
+    "significance": "none"
+   }
+  ],
+  "reason": "Blues Power and Utilia Donaire play The Saloon in North Beach. Local bar blues acts I do not recognize; not worth a trip.",
+  "researched_at": "2026-12-20T22:43:33+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Performers not identified."
+  ]
+ },
  "ev_643d0bf4c95a": {
   "evidence": [
    {
@@ -14454,6 +14631,33 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "No host or format given."
+  ]
+ },
+ "ev_68a6ceacff40": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Robert Glasper at Yoshi's at 2026-12-20T21:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43434302-robert-glasper-at-yoshis"
+   }
+  ],
+  "fingerprint": "458e1e13c5b0",
+  "fit": 78,
+  "performers": [
+   {
+    "known_for": "Jazz pianist, Black Radio, hip-hop/R&B crossover; Grammy winner (background knowledge)",
+    "name": "Robert Glasper",
+    "significance": "major"
+   }
+  ],
+  "reason": "Robert Glasper Experiment at Yoshi's Oakland on Sun Dec 20 (tonight, 9pm set). Glasper is the Grammy-winning pianist whose Black Radio records fuse jazz with hip-hop and R&B, with roots in collaborations with Mos Def, Q-Tip and Talib Kweli (background knowledge), so this hits both his jazz and classic hip-hop interests in an Oakland club. Glasper has done multi-night December runs at Yoshi's (background knowledge), so later nights may also be available if tonight is too late.",
+  "researched_at": "2026-12-20T22:43:33+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "The date is today; this finding may arrive after the show.",
+   "Whether this is a multi-night residency and which band lineup is playing is unconfirmed."
   ]
  },
  "ev_68d9d469508a": {
@@ -16093,6 +16297,36 @@
    "Date, venue and lineup not confirmed against a fetched primary page this run."
   ]
  },
+ "ev_7423a6c2a80a": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Two great guitarists on one big enough stage! $20 cover charge",
+    "url": "https://birdbeckett.com/event/jim-campilongo-adam-levy-guitar-duo/"
+   }
+  ],
+  "fingerprint": "cfda03f173f5",
+  "fit": 74,
+  "performers": [
+   {
+    "known_for": "Telecaster innovator; The Little Willies with Norah Jones (background knowledge)",
+    "name": "Jim Campilongo",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Guitarist, Norah Jones's Handsome Band (background knowledge)",
+    "name": "Adam Levy",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Telecaster master Jim Campilongo and guitarist Adam Levy play a duo at Bird & Beckett on Sat Mar 27, $20. Campilongo blends country twang, jazz harmony and improvisation, and both played in Norah Jones's circle (Campilongo in The Little Willies, Levy in her Handsome Band) (background knowledge). Two improvising guitarists in a tiny bookstore room is exactly the intimate, adventurous kind of show he values.",
+  "researched_at": "2026-12-20T22:43:33+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_74345be9fdac": {
   "evidence": [
    {
@@ -17110,6 +17344,32 @@
    "Program and whether audience participation is expected are unknown."
   ]
  },
+ "ev_79f80fb26db1": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (no description captured; title only) A Night in SPAIN with Sol Flamenco – Santa Rosa",
+    "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000Ey62TMAR"
+   }
+  ],
+  "fingerprint": "5bdde5cdce3f",
+  "fit": 28,
+  "performers": [
+   {
+    "known_for": "Flamenco ensemble; not identified",
+    "name": "Sol Flamenco",
+    "significance": "none"
+   }
+  ],
+  "reason": "Sol Flamenco presents a 'Night in Spain' flamenco show at The Lost Church in Santa Rosa. It reads as a packaged dinner-theater style flamenco evening, an hour-plus drive from Oakland, with no named artists of note.",
+  "researched_at": "2026-12-20T22:43:33+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No description captured; dancers and musicians unknown."
+  ]
+ },
  "ev_7a813edd1f72": {
   "evidence": [
    {
@@ -17299,6 +17559,32 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Listing says 'details tba'; title now says quartet while the URL slug says trio; sidemen not named."
+  ]
+ },
+ "ev_7b37e6dfb946": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Please note – there is a delivery delay set for 2 weeks prior to show.",
+    "url": "https://www.theindependentsf.com/tm-event/shaheri/"
+   }
+  ],
+  "fingerprint": "db44ec612e88",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "SHĀHERI",
+    "significance": "none"
+   }
+  ],
+  "reason": "SHĀHERI plays The Independent in SF on Jan 2. I do not recognize the act and the listing only mentions ticket delivery, so genre and fit are unresolved.",
+  "researched_at": "2026-12-20T22:43:33+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Genre unknown; possibly electronic or South Asian fusion, purely a guess from the name."
   ]
  },
  "ev_7b5b2d740465": {
@@ -17604,6 +17890,32 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Performers, genre and format unknown; needs the Center for New Music event page.",
    "Start time not given."
+  ]
+ },
+ "ev_7ceb1a1a7982": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Ali Wong at The Masonic at 2026-12-20T19:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43063918-ali-wong-at-masonic"
+   }
+  ],
+  "fingerprint": "4f196646e0ea",
+  "fit": 12,
+  "performers": [
+   {
+    "known_for": "Stand-up comedian and actor (background knowledge)",
+    "name": "Ali Wong",
+    "significance": "major"
+   }
+  ],
+  "reason": "Ali Wong performs at The Masonic. She is a major stand-up comedian (background knowledge), and comedy is outside what he wants surfaced.",
+  "researched_at": "2026-12-20T22:43:33+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Date is today."
   ]
  },
  "ev_7d02cd932a5c": {
@@ -18599,6 +18911,36 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "No genre or performer information."
+  ]
+ },
+ "ev_83860045592a": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: P.O.S and Greyhound at Great American Music Hall at 2027-01-02T19:30:00-0800",
+    "url": "https://www.songkick.com/concerts/43553443-pos-at-great-american-music-hall"
+   }
+  ],
+  "fingerprint": "98453e2e2a3c",
+  "fit": 55,
+  "performers": [
+   {
+    "known_for": "Minneapolis rapper, Doomtree collective, Rhymesayers (background knowledge)",
+    "name": "P.O.S",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Greyhound",
+    "significance": "none"
+   }
+  ],
+  "reason": "P.O.S, the Minneapolis rapper from the Doomtree collective (Rhymesayers), plays Great American Music Hall with Greyhound. He is a respected punk-inflected underground MC (background knowledge): not golden-age or Bay Area, but credible indie hip-hop in a beautiful room.",
+  "researched_at": "2026-12-20T22:43:33+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_83db4047d567": {
@@ -20476,6 +20818,26 @@
    "Santa Rosa location, about 60 miles from Oakland."
   ]
  },
+ "ev_8ee659e09376": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Come on down and pick a spell. The Wild Eye Pub offers food and drinks. Bring your instrument and play or just hang out and listen. All levels welcome.",
+    "url": "https://californiabluegrass.org/event/bluegrass-jam-at-the-wild-eye-pub/2027-02-25/"
+   }
+  ],
+  "fingerprint": "9325aa2a5d9d",
+  "fit": 20,
+  "performers": [],
+  "reason": "A weekly open bluegrass jam at the Wild Eye Pub in Grass Valley. It is participatory and three hours from Oakland.",
+  "researched_at": "2026-12-20T22:43:33+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Recurring weekly event."
+  ]
+ },
  "ev_8ee83f604a15": {
   "evidence": [
    {
@@ -20529,6 +20891,26 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "No genre or band description in the listing."
+  ]
+ },
+ "ev_8ff974baa4b1": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (no description captured; title only) Sketchfest 2027",
+    "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000ESaDNMA1"
+   }
+  ],
+  "fingerprint": "fd55139188e8",
+  "fit": 15,
+  "performers": [],
+  "reason": "An SF Sketchfest 2027 show at The Lost Church in SF. Sketchfest is a comedy festival (background knowledge), and no performers are listed, so this is outside his interests unless the lineup turns out to include a music or theater act.",
+  "researched_at": "2026-12-20T22:43:33+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Lineup and format unknown; Sketchfest occasionally programs music, but most shows are comedy."
   ]
  },
  "ev_908c221068ae": {
@@ -23574,6 +23956,32 @@
   "tier": "low",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_a6c2d6032483": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Biscuits and Blues: Fillmore Slim",
+    "url": "https://kalx.berkeley.edu/event/events-december-21-27-2026/"
+   }
+  ],
+  "fingerprint": "2d16b86b98fb",
+  "fit": 55,
+  "performers": [
+   {
+    "known_for": "Veteran SF blues guitarist and singer from the Fillmore scene (background knowledge)",
+    "name": "Fillmore Slim",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Fillmore Slim plays Biscuits and Blues in SF on Dec 26. He is a veteran San Francisco blues guitarist and singer, a living link to the old Fillmore district scene now in his 90s (background knowledge), so each club set is a chance to see a genuine elder of West Coast blues in a small room. Blues is adjacent to his taste rather than core, but this fits the foundational-musician-in-a-small-room rule.",
+  "researched_at": "2026-12-20T22:43:33+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Age and health may affect appearances; set time and price not captured."
   ]
  },
  "ev_a71bb1567a36": {
@@ -27299,6 +27707,37 @@
    "Recurring weekly-style tribute night."
   ]
  },
+ "ev_bf2ea9377828": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Alt Bloom and DOUBLECAMP at Café du Nord at 2027-02-23T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43477702-alt-bloom-at-cafe-du-nord"
+   }
+  ],
+  "fingerprint": "a85e0cb336ed",
+  "fit": 12,
+  "performers": [
+   {
+    "known_for": "Alt-pop/rock act (background knowledge, low confidence)",
+    "name": "Alt Bloom",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "DOUBLECAMP",
+    "significance": "none"
+   }
+  ],
+  "reason": "Alt Bloom and DOUBLECAMP bring their 'Camp Bloom' tour to Cafe du Nord. This is a young alt-pop/emo-leaning bill, far from roots, jazz or classic hip-hop.",
+  "researched_at": "2026-12-20T22:43:33+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Genre inferred from tour description ('high emotion, light energy'), not confirmed."
+  ]
+ },
  "ev_bfb419066580": {
   "evidence": [
    {
@@ -29567,36 +30006,42 @@
  "ev_cf7bdfa89e34": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: Larry Chinn, piano; Carla Kaufman, bass; Bob Blankenship, drums $20 cover charge; byob Students $10 For a reservation, call the bookshop at 415-586-3733",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Larry Chinn, piano; Carla Kaufman, bass; Bob Blankenship, drums $20 cover charge; byob Students $10",
     "url": "https://birdbeckett.com/event/duncan-james_2026-12-26/"
    }
   ],
-  "fingerprint": "a599b87c5355",
-  "fit": 38,
+  "fingerprint": "4d37ace9acc1",
+  "fit": 46,
   "performers": [
    {
-    "known_for": "Bay Area jazz pianist",
+    "known_for": "Guitarist (per listing)",
+    "name": "Ned Boynton",
+    "significance": "local"
+   },
+   {
+    "known_for": "Pianist (per listing)",
     "name": "Larry Chinn",
     "significance": "local"
    },
    {
-    "known_for": "Bassist",
+    "known_for": "Bassist (per listing)",
     "name": "Carla Kaufman",
     "significance": "local"
    },
    {
-    "known_for": "Drummer",
+    "known_for": "Drummer (per listing)",
     "name": "Bob Blankenship",
     "significance": "local"
    }
   ],
-  "reason": "A Duncan James memorial trio at Bird & Beckett on Sat Dec 26 with Larry Chinn on piano, Carla Kaufman on bass and Bob Blankenship on drums ($20, BYOB). A warm local straight-ahead tribute in a lovely small room, but not the adventurous improvising he looks for.",
-  "researched_at": "2026-12-02T22:44:13+00:00",
+  "reason": "A Bird & Beckett jazz quintet honoring the late Duncan James, with guitarist Ned Boynton, pianist Larry Chinn, bassist Carla Kaufman and drummer Bob Blankenship, $20 BYOB. A warm, local straight-ahead session in a tiny bookshop room on the day after Christmas, worth it if he wants low-key jazz rather than adventurous improvisation.",
+  "researched_at": "2026-12-20T22:43:33+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
-  "tier": "low",
+  "tier": "possible",
   "uncertainties": [
-   "Date, venue and lineup not checked against a live page (offline run)."
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "I do not know these players well; I assume a mainstream local jazz group from the memorial framing and the room."
   ]
  },
  "ev_cfadd1749599": {
@@ -30027,6 +30472,32 @@
    "Topic is TBA."
   ]
  },
+ "ev_d39a10aac046": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (no description captured; title only) Mike Love – Santa Rosa",
+    "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000EPBGLMA5"
+   }
+  ],
+  "fingerprint": "5c46bddbd8de",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Probably the Hawaii-based reggae singer-songwriter (background knowledge)",
+    "name": "Mike Love",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Mike Love plays The Lost Church in Santa Rosa. This is most likely the Hawaiian roots-reggae singer and guitarist (background knowledge), a different lane from his taste, and an hour-plus drive.",
+  "researched_at": "2026-12-20T22:43:33+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Identity not confirmed from the listing; it is almost certainly not the Beach Boys' Mike Love at this small room."
+  ]
+ },
  "ev_d3fb91ef9bd8": {
   "evidence": [
    {
@@ -30197,6 +30668,32 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Performer not recognized; collaborators and style not stated."
+  ]
+ },
+ "ev_d62858377baa": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Sun Kil Moon at Cornerstone at 2026-12-20T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43431682-sun-kil-moon-at-cornerstone"
+   }
+  ],
+  "fingerprint": "1122053321ce",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "Red House Painters founder; confessional folk-rock (background knowledge)",
+    "name": "Sun Kil Moon (Mark Kozelek)",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Sun Kil Moon, Mark Kozelek's project, plays Cornerstone in Berkeley tonight (Sun Dec 20). Kozelek (Red House Painters) makes long, confessional, nylon-string folk-rock (background knowledge): emotionally heavy songwriting, though not traditional folk. Kozelek faced sexual misconduct allegations in 2020 (background knowledge), which may matter to him.",
+  "researched_at": "2026-12-20T22:43:33+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Date is today; this finding may arrive after the show."
   ]
  },
  "ev_d630d4d21184": {
@@ -32681,6 +33178,41 @@
    "Performers, genre and time unknown; only a KALX listing line is in the repo."
   ]
  },
+ "ev_e41b861b6ddf": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Carpool Tunnel at Bottom of the Hill at 2026-12-20T18:30:00-0800",
+    "url": "http://www.bottomofthehill.com/20261220.html"
+   }
+  ],
+  "fingerprint": "c7a0c3eded85",
+  "fit": 10,
+  "performers": [
+   {
+    "known_for": "Bay Area funk/pop-punk band (background knowledge)",
+    "name": "Just Friends",
+    "significance": "local"
+   },
+   {
+    "known_for": "Bay Area indie/pop-punk band (background knowledge)",
+    "name": "Carpool Tunnel",
+    "significance": "local"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Bones Shredder",
+    "significance": "none"
+   }
+  ],
+  "reason": "Just Friends, Carpool Tunnel and Bones Shredder at Bottom of the Hill: a pop-punk/emo and funk-pop bill. Not his music.",
+  "researched_at": "2026-12-20T22:43:33+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_e420fefd6f39": {
   "evidence": [
    {
@@ -32983,6 +33515,31 @@
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
+ "ev_e6ff9ff653e7": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Fleetwood Macramé at Ivy Room on Dec 31, 2026",
+    "url": "https://www.jambase.com/show/fleetwood-macrame-ivy-room-20261231"
+   }
+  ],
+  "fingerprint": "e26fb472a8dd",
+  "fit": 8,
+  "performers": [
+   {
+    "known_for": "Fleetwood Mac tribute band",
+    "name": "Fleetwood Macramé",
+    "significance": "local"
+   }
+  ],
+  "reason": "Fleetwood Macramé, a Fleetwood Mac tribute band, plays its ninth annual New Year's Eve party at the Ivy Room. A tribute night, which he does not want.",
+  "researched_at": "2026-12-20T22:43:33+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_e700aedd2eb9": {
   "evidence": [
    {
@@ -33265,28 +33822,33 @@
  "ev_e960cd8cfd07": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: Raga Music on a Sunday morning with the rare, transformative beauty of a live time specific Morning Raga. In the Indian classical tradition, ragas are intimate expressions aligned with specific times of day, a concept known as samay raga . Because most modern concerts take place in the evening, hearing morning ragas performed live during their intended hours is a rarity. When done properly, the mus",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Raga Music on a Sunday morning ... hearing morning ragas performed live during their intended hours is a rarity ... Join us at Bird & Beckett Books & Records for our Monthly Morning Raga Series on Dec 27th, featuring Bansuri flutist, Akshay Naresh.",
     "url": "https://birdbeckett.com/event/morning-ragas-bansuri-player-akshay-naresh-with-tabla-accompaniment/"
    }
   ],
-  "fingerprint": "63d4fdde6eff",
-  "fit": 45,
+  "fingerprint": "38f9e17fa998",
+  "fit": 48,
   "performers": [
    {
-    "known_for": "Bansuri player (per listing); not identified",
+    "known_for": "Bay Area bansuri flutist (per listing)",
     "name": "Akshay Naresh",
+    "significance": "local"
+   },
+   {
+    "known_for": "Vocalist (per listing); not otherwise identified",
+    "name": "Jaya Vidyasagar",
     "significance": "none"
    }
   ],
-  "reason": "Bansuri flutist Akshay Naresh plays a Sunday-morning raga set with tabla at Bird & Beckett, timed so the morning ragas are heard at their intended hour. A rare format for Hindustani music in a tiny room, appealing as an unusual traditional performance, though I do not recognize the performer.",
-  "researched_at": "2026-11-23T22:43:08+00:00",
+  "reason": "A Sunday-morning Hindustani raga concert at Bird & Beckett: bansuri flutist Akshay Naresh with vocalist Jaya Vidyasagar and tabla, part of the shop's monthly Morning Raga series. Not roots or jazz, but it is a rare time-of-day raga performance in one of the most intimate listening rooms in SF, the kind of unusual traditional music he might enjoy as a change of pace.",
+  "researched_at": "2026-12-20T22:43:33+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "possible",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
-   "Tabla accompanist not named; performer's standing unknown.",
-   "Rules matched 'beckett' as theater and 'experience' as tribute; both are false positives."
+   "I do not know the performers' standing in the Hindustani scene.",
+   "The rules score boosted 'beckett' as a theater term; that match is spurious."
   ]
  },
  "ev_e97bcf678aa8": {
@@ -33936,33 +34498,32 @@
  "ev_ef975d2a3069": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: ZOE FITZGERALD CARTER & BAND THE PAM & JERI SHOW (MEMBERS OF BLAME SALLY)",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: with genre - americana, blues, folk, jazz | IVY ROOM PRESENTS SUNDAY FEBRUARY 21ST (partially seated show) — ZOE FITZGERALD CARTER & BAND THE PAM & JERI SHOW (MEMBERS OF BLAME SALLY) — DOORS 5:00 PM / SHOW 6:00 PM ... award winning Bay Area author turned singer-songwriter, Zoe FitzGerald Carter, brings a unique blend of Americana, jazz, blues, folk and rock.",
     "url": "https://tickets.venuepilot.com/e/zoe-fitzgerald-carter-band-the-pam-jeri-show-2027-02-21-ivy-room-albany-dc7403"
    }
   ],
-  "fingerprint": "425ca830b9ad",
-  "fit": 45,
+  "fingerprint": "ca83b5f3812d",
+  "fit": 47,
   "performers": [
    {
-    "known_for": "Bay Area singer-songwriter and author (background knowledge)",
+    "known_for": "Bay Area author turned singer-songwriter (per listing)",
     "name": "Zoe FitzGerald Carter",
     "significance": "local"
    },
    {
-    "known_for": "Members of Blame Sally, SF folk-pop band",
+    "known_for": "Two members of Blame Sally, SF folk-pop group (background knowledge)",
     "name": "The Pam & Jeri Show",
     "significance": "local"
    }
   ],
-  "reason": "Bay Area songwriter Zoe FitzGerald Carter and her band share an early Sunday show at the Ivy Room in Albany with The Pam & Jeri Show, a duo of Pam Delgado and Jeri Jones of Blame Sally. Literate local Americana and folk harmony singing close to home, pleasant rather than essential.",
-  "researched_at": "2026-12-01T22:44:04+00:00",
+  "reason": "Zoe FitzGerald Carter, a Bay Area author turned singer-songwriter, plays an early (6pm, partially seated) Sunday set at the Ivy Room with her band, sharing the bill with Pam and Jeri of Blame Sally. It is local Americana/folk songwriting in his neighborhood room, pleasant but not the traditional or foundational music he chases. Blame Sally is a long-running SF folk-pop quartet (background knowledge).",
+  "researched_at": "2026-12-20T22:43:33+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "possible",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
-   "Names of the Blame Sally members are background knowledge.",
-   "Partially seated 6 pm show per listing."
+   "The 'jazz' tag is the venue's genre label; the music is likely singer-songwriter Americana."
   ]
  },
  "ev_ef97d77a3722": {
@@ -34022,6 +34583,37 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Current lineup (how many founding members remain) unknown.",
    "Identification from background knowledge only."
+  ]
+ },
+ "ev_efe839da228d": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Saloon: Blues Riders, Take 20",
+    "url": "https://kalx.berkeley.edu/event/events-december-21-27-2026/"
+   }
+  ],
+  "fingerprint": "a2398dfc86e3",
+  "fit": 25,
+  "performers": [
+   {
+    "known_for": "Bar blues band; not identified",
+    "name": "Blues Riders",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Take 20",
+    "significance": "none"
+   }
+  ],
+  "reason": "Blues Riders and Take 20 play The Saloon in North Beach. These read as house bar bands at SF's oldest bar; fine for a drink, not a reason to cross the bridge.",
+  "researched_at": "2026-12-20T22:43:33+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Bands not identified."
   ]
  },
  "ev_f0c0faf0fe5d": {
