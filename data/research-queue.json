@@ -1,7 +1,7 @@
 {
- "backlog": 851,
+ "backlog": 841,
  "count": 40,
- "generated_at": "2026-12-20T22:47:06+00:00",
+ "generated_at": "2026-12-21T21:47:46+00:00",
  "items": [
   {
    "city": "Berkeley",
@@ -23,6 +23,45 @@
     "booking signal: Freight & Salvage (+8)",
     "listed by a taste-aligned calendar (+12)",
     "2 independent sources (+4)"
+   ]
+  },
+  {
+   "city": "Berkeley",
+   "date": "2027-01-16",
+   "description": "Buy Tickets on Humanitix - The Musers hosted by The Back Room. The Back Room, 1984 Bonita Ave, Berkeley, CA 94704, USA. Saturday January 16th 2027. Find event information.",
+   "fingerprint": "669fce8a8723",
+   "id": "ev_48e695022223",
+   "other_urls": [],
+   "rules_score": 50.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-16T20:00:00-08:00",
+   "title": "The Musers",
+   "url": "https://events.humanitix.com/the-musers-jan16",
+   "venue": "The Back Room",
+   "why_rules": [
+    "intimate room: The Back Room (+14)",
+    "booking signal: The Back Room (+8)",
+    "listed by a taste-aligned calendar (+8)"
+   ]
+  },
+  {
+   "city": "Berkeley",
+   "date": "2027-01-08",
+   "description": "with Reggae | Doors 7:30 | Show 8pm Native Elements are a San Francisco Bay Area reggae powerhouse with nearly three decades of musical history. Known for their soulful harmonies, powerful horn arrangements, and energetic live performances, the band blends traditional roots reggae with lovers rock, rock, jazz, and soul. They have shared stages with reggae legends Luciano and JBoog and continue to ",
+   "fingerprint": "86b36c3a42f3",
+   "id": "ev_a97928e57286",
+   "other_urls": [],
+   "rules_score": 54.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-08T20:00:00-08:00",
+   "title": "Native Elements w/ Quattro",
+   "url": "https://tickets.venuepilot.com/e/native-elements-2027-01-08-ashkenaz-music-dance-community-center-berkeley-8b1f08",
+   "venue": "Ashkenaz",
+   "why_rules": [
+    "roots_adjacent: roots (+10)",
+    "jazz_core: jazz (+18)",
+    "theater_core: musical (+14)",
+    "noise_genre: reggae (-22)"
    ]
   },
   {
@@ -87,26 +126,21 @@
    ]
   },
   {
-   "city": "Albany",
-   "date": "2026-12-20",
-   "description": "with genre - pj harvey tribute, art rock | ivy room presents | IVY ROOM PRESENTS SUNDAY DEC 20TH — POLLY GENIUS KRISTIN SOBODITCH'S ALL-LEMUR DANCE BAND — 5:00 PM DOORS / 6:00 PM SHOW ADVANCE TICKETS AVAILABLE — IVY ROOM 860 San Pablo Avenue, Albany • 21+ Polly Genius (PJ Harvey Tribute) — East Bay 90's era Vaccination Records recording artists, local art rockers tribute to PJ Harvey Kristin Sobod",
-   "fingerprint": "e15e891c9b34",
-   "id": "ev_177de4cb43df",
-   "other_urls": [
-    "https://kalx.berkeley.edu/event/events-december-14-20-2026/",
-    "https://www.jambase.com/show/polly-genius-ivy-room-20261220"
-   ],
-   "rules_score": 39.0,
+   "city": "",
+   "date": "2026-12-28",
+   "description": "Dec. 28: Tom Bekeny & Friends - Blondie's, SF",
+   "fingerprint": "155ef0851276",
+   "id": "ev_217c8441099b",
+   "other_urls": [],
+   "rules_score": 41.0,
    "rules_tier": "inventory",
-   "start": "2026-12-20T18:00:00-08:00",
-   "title": "Polly Genius, Kristen Soboditch's All Lemur Dance Band",
-   "url": "https://tickets.venuepilot.com/e/polly-genius-conspiracy-of-beards-trillian-welch-2026-12-20-ivy-room-albany-faa6b9",
-   "venue": "Ivy Room",
+   "start": "2026-12-28T00:00:00-08:00",
+   "title": "Tom Bekeny & Friends (Keith Little, Evan Ward, and Steve Pottier)",
+   "url": "https://www.bgsignal.com/concerts--festivals.html",
+   "venue": "Blondie's, SF",
    "why_rules": [
-    "noise_tribute: tribute to (-18)",
-    "intimate room: Ivy Room (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "3 independent sources (+8)"
+    "listed by a taste-aligned calendar (+18)",
+    "location unresolved (no penalty)"
    ]
   },
   {
@@ -422,26 +456,6 @@
    ]
   },
   {
-   "city": "",
-   "date": "2026-12-20",
-   "description": "",
-   "fingerprint": "946ece4b5468",
-   "id": "ev_795d0f52bc99",
-   "other_urls": [],
-   "rules_score": 43.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-20T00:00:00-08:00",
-   "title": "Su 1-5pm: SFFMC musical meeting, 2001 Oak St, SF",
-   "url": "https://www.sffmc.org/community-folk-calendar/",
-   "venue": "",
-   "why_rules": [
-    "theater_core: musical (+14)",
-    "listed by a taste-aligned calendar (+14)",
-    "location unresolved (no penalty)",
-    "heuristic text extraction, unverified (-8)"
-   ]
-  },
-  {
    "city": "San Francisco",
    "date": "2026-12-26",
    "description": "Ali Wong at The Masonic at 2026-12-26T19:00:00-0800",
@@ -505,25 +519,6 @@
   },
   {
    "city": "El Cerrito",
-   "date": "2027-05-09",
-   "description": "",
-   "fingerprint": "eb6d0ba57f01",
-   "id": "ev_fa4537a8b8aa",
-   "other_urls": [],
-   "rules_score": 50.0,
-   "rules_tier": "inventory",
-   "start": "2027-05-09T20:00:00-07:00",
-   "title": "J. Killen and Butch Bastard",
-   "url": "https://littlehillelcerrito.com/events/",
-   "venue": "Little Hill Lounge",
-   "why_rules": [
-    "intimate room: Little Hill Lounge (+14)",
-    "booking signal: Little Hill Lounge (+8)",
-    "listed by a taste-aligned calendar (+8)"
-   ]
-  },
-  {
-   "city": "El Cerrito",
    "date": "2027-03-03",
    "description": "The long-running East Bay Bluegrassers Jam continues on Wednesday evenings in El Cerrito . All ages and skill levels are welcome. The jam is held every Wednesday, 6-8pm, on the second floor of Rockin' Robbie's Music Store (formerly The Music Works) at 11231 San Pablo Ave, El Cerrito, CA. (Three blocks from the El Cerrito Del Norte BART Station.) Entrance is to the right of the store and up one fli",
    "fingerprint": "296825ca6581",
@@ -583,6 +578,25 @@
    ]
   },
   {
+   "city": "El Cerrito",
+   "date": "2027-05-09",
+   "description": "",
+   "fingerprint": "eb6d0ba57f01",
+   "id": "ev_fa4537a8b8aa",
+   "other_urls": [],
+   "rules_score": 50.0,
+   "rules_tier": "inventory",
+   "start": "2027-05-09T20:00:00-07:00",
+   "title": "J. Killen and Butch Bastard",
+   "url": "https://littlehillelcerrito.com/events/",
+   "venue": "Little Hill Lounge",
+   "why_rules": [
+    "intimate room: Little Hill Lounge (+14)",
+    "booking signal: Little Hill Lounge (+8)",
+    "listed by a taste-aligned calendar (+8)"
+   ]
+  },
+  {
    "city": "Sacramento",
    "date": "2027-02-14",
    "description": "Weekly old time jam at Two Rivers Cider in Sacramento's Hollywood Park neighborhood. All levels welcome. Occasional bluegrass songs are called. The jam is moving to a private home during the month of December and January. Interested attendees can email the jam host for the address in December and January. The time on Sunday night, is the same. Please contact us at nfbrilliant@gmail.com",
@@ -636,6 +650,24 @@
    "why_rules": [
     "intimate room: The Lost Church (+14)",
     "booking signal: The Lost Church (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-02-21",
+   "description": "",
+   "fingerprint": "2469eb47f5aa",
+   "id": "ev_b44b80f236f2",
+   "other_urls": [],
+   "rules_score": 40.0,
+   "rules_tier": "inventory",
+   "start": "2027-02-21T14:00:00-08:00",
+   "title": "Alisa Kisielewska – Chopin Birthday Concert",
+   "url": "https://www.oldfirstconcerts.org/performance/alisa-kisielewska-chopin-birthday-concert-sunday-february-21-at-2-pm/",
+   "venue": "Old First Church",
+   "why_rules": [
+    "intimate room: Old First Church (+14)",
+    "listed by a taste-aligned calendar (+6)"
    ]
   },
   {
@@ -699,6 +731,24 @@
    ]
   },
   {
+   "city": "San Francisco",
+   "date": "2027-03-07",
+   "description": "Every Sunday from 4- 7 pm , Age: 21 and over jam- The Lucky Horseshoe Bar (453 Cortland, SF) hosts an intermediate \"performance\" bluegrass jam (on stage, playing into a mic and to a crowd) 4-7 pm. Must be able to lead a vocal or instrumental song.",
+   "fingerprint": "bb9198a1aa1a",
+   "id": "ev_a4000bab02e2",
+   "other_urls": [],
+   "rules_score": 50.0,
+   "rules_tier": "inventory",
+   "start": "2027-03-07T16:00:00-08:00",
+   "title": "Horseshoe Jam",
+   "url": "https://californiabluegrass.org/event/horseshoe-jam/2027-03-07/",
+   "venue": "The Lucky Horseshoe San Francisco",
+   "why_rules": [
+    "roots_core: bluegrass (+22)",
+    "listed by a taste-aligned calendar (+8)"
+   ]
+  },
+  {
    "city": "",
    "date": "2027-04-06",
    "description": "Every 1st Tuesday from 6:00 PM there is jamming outside Round Table pizza while waiting for the FREE concert. At 7:00 PM there is an opening band playing inside until the headliner band starts at 8:00 PM. NCBFC Concert and jam is held at Round Table Pizza , 1161 E. Washington Ave, Corner Ash & Washington Streets, Escondido, CA 92025. All ages from beginner to advanced players welcome.",
@@ -720,24 +770,6 @@
   },
   {
    "city": "San Francisco",
-   "date": "2027-03-07",
-   "description": "Every Sunday from 4- 7 pm , Age: 21 and over jam- The Lucky Horseshoe Bar (453 Cortland, SF) hosts an intermediate \"performance\" bluegrass jam (on stage, playing into a mic and to a crowd) 4-7 pm. Must be able to lead a vocal or instrumental song.",
-   "fingerprint": "bb9198a1aa1a",
-   "id": "ev_a4000bab02e2",
-   "other_urls": [],
-   "rules_score": 50.0,
-   "rules_tier": "inventory",
-   "start": "2027-03-07T16:00:00-08:00",
-   "title": "Horseshoe Jam",
-   "url": "https://californiabluegrass.org/event/horseshoe-jam/2027-03-07/",
-   "venue": "The Lucky Horseshoe San Francisco",
-   "why_rules": [
-    "roots_core: bluegrass (+22)",
-    "listed by a taste-aligned calendar (+8)"
-   ]
-  },
-  {
-   "city": "San Francisco",
    "date": "2027-01-19",
    "description": "Dearest Diary Tour | Please note – there is a delivery delay set for 1 weeks prior to show.",
    "fingerprint": "cfb4be376b0d",
@@ -755,43 +787,6 @@
    "why_rules": [
     "intimate room: The Independent (+14)",
     "3 independent sources (+8)"
-   ]
-  },
-  {
-   "city": "Berkeley",
-   "date": "2027-05-23",
-   "description": "Béla Fleck at The Freight on May 23, 2027",
-   "fingerprint": "d3ccfb3e86a2",
-   "id": "ev_1ef55631a1b2",
-   "other_urls": [],
-   "rules_score": 72.0,
-   "rules_tier": "strong",
-   "start": "2027-05-23T00:00:00-07:00",
-   "title": "Béla Fleck",
-   "url": "https://www.jambase.com/show/bela-fleck-the-freight-20270523",
-   "venue": "Freight & Salvage",
-   "why_rules": [
-    "seed artist: Bela Fleck (+25)",
-    "2 seed artists on the bill (+5)",
-    "intimate room: Freight & Salvage (+14)",
-    "booking signal: Freight & Salvage (+8)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2026-12-20",
-   "description": "Recliner at Make-Out Room on Dec 20, 2026",
-   "fingerprint": "bdd24d042afe",
-   "id": "ev_4c5d68a96050",
-   "other_urls": [],
-   "rules_score": 37.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-20T19:00:00-08:00",
-   "title": "Recliner",
-   "url": "https://www.jambase.com/show/recliner-make-out-room-20261220",
-   "venue": "Make-Out Room",
-   "why_rules": [
-    "intimate room: Make-Out Room (+14)"
    ]
   }
  ]
