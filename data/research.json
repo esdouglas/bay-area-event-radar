@@ -2030,6 +2030,33 @@
    "Performer not well known to me."
   ]
  },
+ "ev_110c49625a7f": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Jan 10, 2027 (date printed on the show page); closes Jan 10, 2027",
+    "url": "https://shotgunplayers.org/show/meyerhold/"
+   }
+  ],
+  "fingerprint": "6c3ac84869de",
+  "fit": 58,
+  "performers": [
+   {
+    "known_for": "Berkeley company known for adventurous new work (background knowledge)",
+    "name": "Shotgun Players",
+    "significance": "local"
+   }
+  ],
+  "reason": "Shotgun Players' 'The Death of Meyerhold' at the Ashby Stage in Berkeley; the captured page says it closes Sun 10 Jan, so this is the last chance. (Background knowledge) The subject is Vsevolod Meyerhold, the Russian avant-garde director executed under Stalin, which fits his taste for unusual, ambitious theater, but I do not know this production or script.",
+  "researched_at": "2026-12-21T22:43:22+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Playwright, cast and whether this is a premiere are not in the captured text.",
+   "Only the closing date is captured; earlier performance dates unknown."
+  ]
+ },
  "ev_117419f206a6": {
   "evidence": [
    {
@@ -4502,24 +4529,40 @@
     "url": "https://www.bgsignal.com/concerts--festivals.html"
    }
   ],
-  "fingerprint": "b6fd93c536c0",
-  "fit": 50,
+  "fingerprint": "155ef0851276",
+  "fit": 62,
   "performers": [
    {
-    "known_for": "Bay Area bluegrass fiddle and mandolin player (background knowledge)",
+    "known_for": "Bay Area bluegrass fiddle and mandolin player, Kathy Kallick Band (background knowledge)",
     "name": "Tom Bekeny",
     "significance": "local"
+   },
+   {
+    "known_for": "California bluegrass singer and multi-instrumentalist, Country Gazette, Nashville session work (background knowledge)",
+    "name": "Keith Little",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Bay Area bluegrass guitarist and singer (background knowledge)",
+    "name": "Steve Pottier",
+    "significance": "local"
+   },
+   {
+    "known_for": "not recognized",
+    "name": "Evan Ward",
+    "significance": "none"
    }
   ],
-  "reason": "Tom Bekeny and friends play Blondie's in the Mission on 28 Dec, listed by the Bluegrass Signal calendar. (Background knowledge: Bekeny is a Bay Area bluegrass fiddler and mandolinist, long associated with the Kathy Kallick Band.) A casual neighborhood bar set by a respected local picker; cheap and low-stakes if he wants a bluegrass fix.",
-  "researched_at": "2026-12-19T22:43:17+00:00",
+  "reason": "Fiddler Tom Bekeny leads a pickup bluegrass band at Blondie's in the Mission on Mon 28 Dec, now listed with Keith Little, Evan Ward and Steve Pottier. (Background knowledge) Keith Little is a respected California bluegrass singer and banjo/guitar player with Country Gazette and session credits behind Dolly Parton and Emmylou Harris, and Bekeny and Pottier are longtime Bay Area bluegrass mainstays, so this is a strong traditional-leaning lineup in a cheap bar setting.",
+  "researched_at": "2026-12-21T22:43:22+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "possible",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
-   "Bekeny's band history is from background knowledge.",
-   "Start time, cover and who the 'friends' are not listed."
+   "Band histories are from background knowledge.",
+   "Evan Ward not recognized.",
+   "Start time and cover not listed."
   ]
  },
  "ev_2182bcac1bec": {
@@ -4733,6 +4776,37 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Not a performance; only of interest if he wants to play."
+  ]
+ },
+ "ev_231d942cf392": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The jam is led by Chris Carney and Janette Duncan, first Sundays at the Church of the Oaks in Cotati, from 3 pm to 5 pm.",
+    "url": "https://californiabluegrass.org/event/north-bay-old-time-music-jam/2027-03-07/"
+   }
+  ],
+  "fingerprint": "3abf37a7343e",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "jam leader",
+    "name": "Chris Carney",
+    "significance": "local"
+   },
+   {
+    "known_for": "jam leader",
+    "name": "Janette Duncan",
+    "significance": "local"
+   }
+  ],
+  "reason": "The monthly North Bay Old-Time Session in Cotati on Sun 7 Mar, a first-Sunday jam led by Chris Carney and Janette Duncan. Squarely in his genre, but it is a participatory jam an hour north, not a show.",
+  "researched_at": "2026-12-21T22:43:22+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Recurring jam; useful only if he wants to play or sit in."
   ]
  },
  "ev_231dc95bfd97": {
@@ -6349,6 +6423,33 @@
   "uncertainties": [
    "Backing band not listed",
    "How much son jarocho material appears in the live set"
+  ]
+ },
+ "ev_2e01437786cd": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Rebetika Night with the Disciples of Markos",
+    "url": "https://allevents.in/el-cerrito/rebetika-night-with-the-disciples-of-markos/200031151762534"
+   }
+  ],
+  "fingerprint": "6e4948d8377a",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "presumed local rebetiko band (inferred from name)",
+    "name": "The Disciples of Markos",
+    "significance": "local"
+   }
+  ],
+  "reason": "Rebetika night with the Disciples of Markos at the Little Hill Lounge in El Cerrito on Sat 27 Feb. (Background knowledge) The name points to Markos Vamvakaris, the father of Greek rebetiko, so this is likely a local band playing the bouzouki-driven Greek urban blues; an unusual traditional music in a small bar, worth a look if he wants something outside Americana.",
+  "researched_at": "2026-12-21T22:43:22+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No description captured; band members and format unknown.",
+   "Genre inferred from the title and name (background knowledge)."
   ]
  },
  "ev_2e1e452cbb36": {
@@ -8081,6 +8182,31 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Whether he plays solo or with guests is not stated."
+  ]
+ },
+ "ev_3a56b2075576": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Ali Wong at The Masonic at 2026-12-22T19:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43116356-ali-wong-at-masonic"
+   }
+  ],
+  "fingerprint": "c697a3ebfad9",
+  "fit": 8,
+  "performers": [
+   {
+    "known_for": "stand-up comedian (background knowledge)",
+    "name": "Ali Wong",
+    "significance": "major"
+   }
+  ],
+  "reason": "Ali Wong stand-up at The Masonic on Tue 22 Dec. Comedy, which he screens out, despite the celebrity draw.",
+  "researched_at": "2026-12-21T22:43:22+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_3a82fe39b420": {
@@ -9933,6 +10059,33 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Identity as the former Mike and the Moonpies is background knowledge.",
    "Tonight's show."
+  ]
+ },
+ "ev_48e695022223": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Buy Tickets on Humanitix - The Musers hosted by The Back Room. The Back Room, 1984 Bonita Ave, Berkeley, CA 94704, USA. Saturday January 16th 2027. Find event information.",
+    "url": "https://events.humanitix.com/the-musers-jan16"
+   }
+  ],
+  "fingerprint": "669fce8a8723",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "listed on the SF Folk Music Club community calendar; otherwise unknown",
+    "name": "The Musers",
+    "significance": "none"
+   }
+  ],
+  "reason": "The Musers play The Back Room in Berkeley on Sat 16 Jan (Humanitix listing). The same name appears on the SF Folk Music Club community calendar, so this is likely a small local folk or acoustic act, but nothing captured says who they are or what they play.",
+  "researched_at": "2026-12-21T22:43:22+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Performers and style unknown; the listing gives only the name and venue.",
+   "The SF Folk Music Club calendar match (a Sebastopol date in October) is only a name match."
   ]
  },
  "ev_490541862f7a": {
@@ -12583,6 +12736,42 @@
    "Genre of all three acts unknown."
   ]
  },
+ "ev_5b414b99ee43": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Torpedo Wharf at Brick & Mortar Music Hall at 2026-12-22T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43540652-torpedo-wharf-at-brick-and-mortar-music-hall"
+   }
+  ],
+  "fingerprint": "db7919d2ee16",
+  "fit": 35,
+  "performers": [
+   {
+    "known_for": "unknown",
+    "name": "Torpedo Wharf",
+    "significance": "none"
+   },
+   {
+    "known_for": "unknown",
+    "name": "Otoliths",
+    "significance": "none"
+   },
+   {
+    "known_for": "unknown",
+    "name": "Send for Help",
+    "significance": "none"
+   }
+  ],
+  "reason": "Torpedo Wharf, Otoliths and Send for Help at Brick & Mortar on Tue 22 Dec, from the KALX calendar. None of the three is an act I recognize and no description was captured, so genre and fit are unknown.",
+  "researched_at": "2026-12-21T22:43:22+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "All three performers unknown; KALX listing suggests local indie or rock."
+  ]
+ },
  "ev_5b4be1733d61": {
   "evidence": [
    {
@@ -12884,6 +13073,37 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Set order and whether Evangelista plays solo or with a group not stated.",
    "Price is an estimate."
+  ]
+ },
+ "ev_5cb97def0c76": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: with genre - alt country | ivy room presents | IVY ROOM PRESENTS — THURSDAY JANUARY 21ST — COUNTRY RISQUÉ STONE LOGAN & THE SISTERS OF EDEN HOLLYFRANCIS — 6:30 PM DOORS / 7:30 PM SHOW ADVANCE TICKETS AVAILABLE — IVY ROOM 860 San Pablo Ave, Albany, CA | 21+",
+    "url": "https://tickets.venuepilot.com/e/country-risque-2027-01-21-ivy-room-albany-1be02a"
+   }
+  ],
+  "fingerprint": "98480344c5c0",
+  "fit": 40,
+  "performers": [
+   {
+    "known_for": "unknown alt-country act",
+    "name": "Stone Logan & the Sisters of Eden",
+    "significance": "none"
+   },
+   {
+    "known_for": "unknown",
+    "name": "Hollyfrancis",
+    "significance": "none"
+   }
+  ],
+  "reason": "'Country Risque' night at the Ivy Room in Albany on Thu 21 Jan with Stone Logan & the Sisters of Eden and Hollyfrancis, tagged alt-country. I do not recognize either act, so whether this is roots-worthy or generic bar country is unresolved.",
+  "researched_at": "2026-12-21T22:43:22+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Performers unknown; only the genre tag 'alt country' is captured."
   ]
  },
  "ev_5d01694156f2": {
@@ -13528,6 +13748,41 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Likely duplicate of ev_72d070209c0c."
+  ]
+ },
+ "ev_6108565b5b83": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Mustard Plug at Ivy Room on Jan 10, 2027",
+    "url": "https://www.jambase.com/show/mustard-plug-ivy-room-20270110"
+   }
+  ],
+  "fingerprint": "b63062844655",
+  "fit": 10,
+  "performers": [
+   {
+    "known_for": "Michigan third-wave ska band (background knowledge)",
+    "name": "Mustard Plug",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Montreal ska band (background knowledge)",
+    "name": "The Planet Smashers",
+    "significance": "notable"
+   },
+   {
+    "known_for": "unknown",
+    "name": "The Venomous Pinks",
+    "significance": "none"
+   }
+  ],
+  "reason": "Ska-punk triple bill with Mustard Plug, The Planet Smashers and The Venomous Pinks at the Ivy Room on Sun 10 Jan. (Background knowledge) Veteran third-wave ska bands; outside his taste.",
+  "researched_at": "2026-12-21T22:43:22+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_6126f704495b": {
@@ -15285,6 +15540,32 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Distance from Oakland (about two hours) is background knowledge.",
    "Price not in the captured text."
+  ]
+ },
+ "ev_6d7fdfd0ce17": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: It's the perfect way to wrap up your weekend with the finest bluegrass music around. Join Terry Brewer for \"Hooked On Bluegrass\" every Sunday night broadcasted live from California on thebluegrassjamboree.com",
+    "url": "https://californiabluegrass.org/event/hooked-on-bluegrass-with-terry-brewer/2027-01-31/"
+   }
+  ],
+  "fingerprint": "134420735b67",
+  "fit": 5,
+  "performers": [
+   {
+    "known_for": "radio host",
+    "name": "Terry Brewer",
+    "significance": "none"
+   }
+  ],
+  "reason": "'Hooked On Bluegrass with Terry Brewer', a Sunday night internet radio broadcast on thebluegrassjamboree.com. Not a live Bay Area event.",
+  "researched_at": "2026-12-21T22:43:22+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Listing gives no venue; appears to be a broadcast only."
   ]
  },
  "ev_6d9bd99ae897": {
@@ -19922,6 +20203,31 @@
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
+ "ev_89bb4c8cabec": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Ali Wong at The Masonic at 2026-12-26T19:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43487557-ali-wong-at-masonic"
+   }
+  ],
+  "fingerprint": "36cdb01492a6",
+  "fit": 8,
+  "performers": [
+   {
+    "known_for": "stand-up comedian (background knowledge)",
+    "name": "Ali Wong",
+    "significance": "major"
+   }
+  ],
+  "reason": "Ali Wong stand-up at The Masonic on Sat 26 Dec. Comedy, which he screens out, despite the celebrity draw.",
+  "researched_at": "2026-12-21T22:43:22+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_89e468d069e9": {
   "evidence": [
    {
@@ -23075,6 +23381,39 @@
    "Bill Evans's schedule page footer reads 2011-2022, so it may be partly stale."
   ]
  },
+ "ev_a2965ecaeb1b": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Joe Warner trio hosts the second of six saxophones masterclasses, this one with NEA Master saxophonist Donald Harrison. Admission is free, but please register here ! 1/3: Craig Handy; 1/31: Donald Harrison; 2/8: Gary Bartz; 3/8: James Carter; 4/12: Noel Jewkes; 5/10: Brad Leali",
+    "url": "https://birdbeckett.com/event/saxophonist-donald-harrison-masterclass/"
+   }
+  ],
+  "fingerprint": "9c8a10ba6073",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "NEA Jazz Master alto saxophonist, Jazz Messengers alumnus, New Orleans Big Chief (background knowledge)",
+    "name": "Donald Harrison",
+    "significance": "major"
+   },
+   {
+    "known_for": "host trio for the series",
+    "name": "Joe Warner Trio",
+    "significance": "local"
+   }
+  ],
+  "reason": "NEA Jazz Master saxophonist Donald Harrison leads a free saxophone masterclass with the Joe Warner Trio at Bird & Beckett on Sun 31 Jan, part of a six-week series (Craig Handy, Gary Bartz and James Carter also appear on other dates). (Background knowledge) Harrison came up in Art Blakey's Jazz Messengers and is a New Orleans Big Chief who blends modern jazz with Mardi Gras Indian music; seeing him this close is rare, though the format is a class, not a concert.",
+  "researched_at": "2026-12-21T22:43:22+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Masterclass format: unclear how much is performance versus instruction.",
+   "Free but registration required; capacity unknown.",
+   "Harrison's background is from background knowledge."
+  ]
+ },
  "ev_a2e734822826": {
   "evidence": [
    {
@@ -24334,26 +24673,32 @@
  "ev_a97928e57286": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: with Reggae | Doors 7:30 | Show 8pm Native Elements are a San Francisco Bay Area reggae powerhouse with nearly three decades of musical history. Known for their soulful harmonies, powerful horn arrangements, and energetic live performances, the band blends traditional roots reggae with lovers rock, rock, jazz, and soul. They have shared stages with reggae legends Luciano and JBoog and continue to celebrate the vibrant spirit of Bay Area reggae culture through music rooted in love, unity, and positive vibrations. Tickets: Advance: $15 Day of Show: $20 Student discount price: $15 (Only at ...",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: with Reggae | Doors 7:30 | Show 8pm Native Elements are a San Francisco Bay Area reggae powerhouse with nearly three decades of musical history. Known for their soulful harmonies, powerful horn arrangements, and energetic live performances, the band blends traditional roots reggae with lovers rock, rock, jazz, and soul. They have shared stages with reggae legends Luciano and JBoog and continue to",
     "url": "https://tickets.venuepilot.com/e/native-elements-2027-01-08-ashkenaz-music-dance-community-center-berkeley-8b1f08"
    }
   ],
-  "fingerprint": "c4cab6bcc270",
+  "fingerprint": "86b36c3a42f3",
   "fit": 20,
   "performers": [
    {
-    "known_for": "Bay Area roots reggae band, nearly three decades active (per listing)",
+    "known_for": "Bay Area roots reggae band, nearly three decades (per listing)",
     "name": "Native Elements",
     "significance": "local"
+   },
+   {
+    "known_for": "not described",
+    "name": "Quattro",
+    "significance": "none"
    }
   ],
-  "reason": "Native Elements, a long-running Bay Area roots reggae band, at Ashkenaz for $15-20. A solid local dance night, but reggae sits outside his taste; the jazz and musical rule hits come from genre words in the blurb.",
-  "researched_at": "2026-12-17T22:43:05+00:00",
+  "reason": "Native Elements, a Bay Area roots reggae band of nearly three decades, with Quattro at Ashkenaz on Fri 8 Jan. A solid local dance night, but reggae and lovers rock sit outside his taste.",
+  "researched_at": "2026-12-21T22:43:22+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "low",
   "uncertainties": [
-   "Date, venue and lineup not checked against a live page (offline run)."
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Quattro is not described in the captured text."
   ]
  },
  "ev_a9c731ff6171": {
@@ -25522,6 +25867,32 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Performer identifications are inferred from surnames in the title (background knowledge).",
    "Start time and price not given."
+  ]
+ },
+ "ev_b1a8d75187a6": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Cult Strange at Bottom of the Hill at 2026-12-21",
+    "url": "https://www.songkick.com/concerts/43284109-cult-strange-at-bottom-of-the-hill"
+   }
+  ],
+  "fingerprint": "5748aacb5030",
+  "fit": 35,
+  "performers": [
+   {
+    "known_for": "unknown",
+    "name": "Cult Strange",
+    "significance": "none"
+   }
+  ],
+  "reason": "Cult Strange at Bottom of the Hill on Mon 21 Dec (Songkick listing). The captured text gives only the name and venue, and the act is not one I recognize, so genre and fit cannot be judged.",
+  "researched_at": "2026-12-21T22:43:22+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Performer unknown; no description or supporting acts captured."
   ]
  },
  "ev_b1c2d55e87c9": {
@@ -26733,6 +27104,37 @@
   "uncertainties": [
    "Primary Bottom of the Hill and DICE pages not fetched",
    "Part of a West Coast tour (search results show Mill Valley Nov 6, Sacramento Nov 10 and Moe's Alley dates), so other Bay Area options may exist"
+  ]
+ },
+ "ev_b9a1d2b7c934": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Mitch Polzak & the Royal Deuces @ The DeLuxe, 1511 Haight St., SF 930pm $15",
+    "url": "https://www.hickswithsticks.com/calendar/"
+   }
+  ],
+  "fingerprint": "5044d792b39c",
+  "fit": 25,
+  "performers": [
+   {
+    "known_for": "Bay Area rockabilly band (background knowledge)",
+    "name": "Mitch Polzak & the Royal Deuces",
+    "significance": "local"
+   },
+   {
+    "known_for": "unknown",
+    "name": "Deluxe Rumbero Jazzista",
+    "significance": "none"
+   }
+  ],
+  "reason": "Mitch Polzak & the Royal Deuces with Deluxe Rumbero Jazzista at The DeLuxe on Haight St, Sat 26 Dec, 9:30 pm, $15 (Hicks With Sticks calendar). (Background knowledge) Polzak's band plays rockabilly and roots rock for the Bay Area retro scene; fun bar night, not his core.",
+  "researched_at": "2026-12-21T22:43:22+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Band style from background knowledge."
   ]
  },
  "ev_b9bead247c4a": {
@@ -28815,6 +29217,26 @@
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
+ "ev_c757d69687ca": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Jams are held at the Fret House 1pm to 3pm on: Saturday, March 14 Saturday, May 9th Then starting in July, 2026 every second Saturday of the month.",
+    "url": "https://californiabluegrass.org/event/the-fret-house-bluegrass-jam-sessions-2-0/2027-01-09/"
+   }
+  ],
+  "fingerprint": "e0258f1637c1",
+  "fit": 8,
+  "performers": [],
+  "reason": "Bluegrass jam session at The Fret House on Sat 9 Jan, a recurring second-Saturday afternoon jam. The listing places it in Covina in Southern California, outside his range, and it is a jam rather than a show.",
+  "researched_at": "2026-12-21T22:43:22+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "City given as Covina; if that is right it is not in the Bay Area."
+  ]
+ },
  "ev_c7801048f1f0": {
   "evidence": [
    {
@@ -29372,6 +29794,26 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Current sound may lean rock rather than country-folk (background knowledge).",
    "Horsepower not identified."
+  ]
+ },
+ "ev_caba393a9a29": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Every Sunday from 4- 7 pm , Age: 21 and over jam- The Lucky Horseshoe Bar (453 Cortland, SF) hosts an intermediate \"performance\" bluegrass jam (on stage, playing into a mic and to a crowd) 4-7 pm. Must be able to lead a vocal or instrumental song.",
+    "url": "https://californiabluegrass.org/event/horseshoe-jam/2027-02-28/"
+   }
+  ],
+  "fingerprint": "85e0a054ac6c",
+  "fit": 25,
+  "performers": [],
+  "reason": "Weekly Sunday bluegrass jam at the Lucky Horseshoe in Bernal Heights, 4 to 7 pm, an on-stage 'performance' jam for intermediate players. A pleasant neighborhood hang in his genre, but a jam, not a show.",
+  "researched_at": "2026-12-21T22:43:22+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Recurring weekly; no featured performers."
   ]
  },
  "ev_cac8c02c270c": {
@@ -30587,6 +31029,33 @@
    "Personnel not listed."
   ]
  },
+ "ev_d502025cfa42": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: personnel tba $20 cover charge / byob Students $10 For a reservation, call the bookshop at 415-586-3733",
+    "url": "https://birdbeckett.com/event/saul-sierra-quartet/"
+   }
+  ],
+  "fingerprint": "742453fc9827",
+  "fit": 46,
+  "performers": [
+   {
+    "known_for": "Bay Area jazz bassist (background knowledge, low confidence)",
+    "name": "Saul Sierra",
+    "significance": "local"
+   }
+  ],
+  "reason": "Saul Sierra Quartet at Bird & Beckett bookshop on Sat 27 Feb, $20 cover, BYOB, personnel TBA. (Background knowledge) Sierra is a Bay Area jazz bassist; Bird & Beckett is exactly the intimate jazz room he likes, but without a lineup it is hard to know how adventurous it will be.",
+  "researched_at": "2026-12-21T22:43:22+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Personnel TBA.",
+   "Sierra's background from background knowledge, low confidence."
+  ]
+ },
  "ev_d55dade784f8": {
   "evidence": [
    {
@@ -30939,24 +31408,24 @@
     "url": "https://kalx.berkeley.edu/event/events-december-21-27-2026/"
    }
   ],
-  "fingerprint": "03aa0add9235",
+  "fingerprint": "09732142c931",
   "fit": 40,
   "performers": [
    {
-    "known_for": "Presumed tribute to blues pianist Charles Brown (inferred)",
-    "name": "The Charles Brown Project",
-    "significance": "none"
+    "known_for": "name suggests a project built on the music of blues pianist Charles Brown (background knowledge)",
+    "name": "Charles Brown Project",
+    "significance": "local"
    }
   ],
-  "reason": "The Charles Brown Project at Freight & Salvage in Berkeley on Mon Dec 21, from the KALX calendar. (Background knowledge) Charles Brown was the Texas-born West Coast blues pianist behind 'Merry Christmas Baby', so this is presumably a holiday tribute to his music; tribute material, though the Freight is a fine room.",
-  "researched_at": "2026-12-16T22:43:09+00:00",
+  "reason": "The Charles Brown Project plays Freight & Salvage in Berkeley tonight, Mon 21 Dec, per KALX and JamBase listings. (Background knowledge) Charles Brown was the West Coast blues pianist behind 'Merry Christmas Baby', so this reads as a holiday tribute to his songbook; a good room, but tribute material sits outside his taste.",
+  "researched_at": "2026-12-21T22:43:22+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "low",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
-   "No description captured; performers, time and price unknown.",
-   "Nature of the project inferred from the name."
+   "Who is in the band is not listed; assumed to be a tribute project from the name (background knowledge).",
+   "Show time and price not in the captured text."
   ]
  },
  "ev_d76e760f2374": {
@@ -32028,6 +32497,73 @@
    "Web searches found no coverage of this revue"
   ]
  },
+ "ev_dd4e88f29fda": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Stone Foxes at Café du Nord at 2027-02-26T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43475113-stone-foxes-at-cafe-du-nord"
+   }
+  ],
+  "fingerprint": "930c16c95dca",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "San Francisco blues-rock band (background knowledge)",
+    "name": "The Stone Foxes",
+    "significance": "local"
+   }
+  ],
+  "reason": "The Stone Foxes at Cafe du Nord on Fri 26 Feb. (Background knowledge) A San Francisco blues-rock band; energetic, but not the roots, jazz or hip-hop he looks for.",
+  "researched_at": "2026-12-21T22:43:22+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Band identity from background knowledge."
+  ]
+ },
+ "ev_dd7d953c40c1": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Knockout: Kim Font, Ringlet, Bad Decade, Chess",
+    "url": "https://kalx.berkeley.edu/event/events-december-21-27-2026/"
+   }
+  ],
+  "fingerprint": "3e9cadb98eb1",
+  "fit": 35,
+  "performers": [
+   {
+    "known_for": "unknown",
+    "name": "Kim Font",
+    "significance": "none"
+   },
+   {
+    "known_for": "unknown",
+    "name": "Ringlet",
+    "significance": "none"
+   },
+   {
+    "known_for": "unknown",
+    "name": "Bad Decade",
+    "significance": "none"
+   },
+   {
+    "known_for": "unknown",
+    "name": "Chess",
+    "significance": "none"
+   }
+  ],
+  "reason": "Kim Font, Ringlet, Bad Decade and Chess at Knockout in the Mission on Tue 22 Dec, from the KALX calendar. I do not recognize these acts and nothing describes them, so fit is unresolved, though Knockout bills usually run to indie, punk and electronic.",
+  "researched_at": "2026-12-21T22:43:22+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "All performers unknown; no description captured."
+  ]
+ },
  "ev_ddc30c8816f0": {
   "evidence": [
    {
@@ -33054,6 +33590,38 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "No description captured; genre unknown.",
    "I do not recognize Pascal Zuta."
+  ]
+ },
+ "ev_e333a5be70c4": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Bay Area Jazz & Soul Legends Reunite for One Extraordinary Evening",
+    "url": "https://yoshis.com/events/buy-tickets/lloyd-gregory-with-janice-maxie-reid-joe-thomas-richie-aguan/detail"
+   }
+  ],
+  "fingerprint": "dff8cbb161c2",
+  "fit": 42,
+  "performers": [
+   {
+    "known_for": "Bay Area jazz and soul guitarist (background knowledge)",
+    "name": "Lloyd Gregory",
+    "significance": "local"
+   },
+   {
+    "known_for": "Bay Area vocalist (background knowledge)",
+    "name": "Janice Maxie Reid",
+    "significance": "local"
+   }
+  ],
+  "reason": "'The Reunion' at Yoshi's Oakland on Tue 5 Jan: guitarist Lloyd Gregory and friends with vocalist Janice Maxie Reid, billed as Bay Area jazz and soul legends. (Background knowledge) Both are longtime Bay Area players with a smooth jazz and R&B lean, closer to supper-club soul than the adventurous jazz he seeks.",
+  "researched_at": "2026-12-21T22:43:22+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Backgrounds of both performers from background knowledge, low confidence.",
+   "Full band not captured beyond the URL slug."
   ]
  },
  "ev_e33c49dcdb87": {
@@ -35224,6 +35792,32 @@
    "Genre unknown."
   ]
  },
+ "ev_f4fcdea50e8e": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Tommy Dorsey Orchestra at Davies Symphony Hall at 2026-12-22T19:30:00-0800",
+    "url": "https://www.songkick.com/concerts/43379536-tommy-dorsey-orchestra-at-davies-symphony-hall"
+   }
+  ],
+  "fingerprint": "a7b57e7c3d41",
+  "fit": 12,
+  "performers": [
+   {
+    "known_for": "swing-era big band continued as a ghost band under the Dorsey name (background knowledge)",
+    "name": "Tommy Dorsey Orchestra",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Holiday show by the Tommy Dorsey Orchestra at Davies Symphony Hall on Tue 22 Dec. (Background knowledge) This is a touring ghost band carrying on the Dorsey name long after his death, essentially a repertory or tribute act in a big hall.",
+  "researched_at": "2026-12-21T22:43:22+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Leader and personnel for this tour not listed."
+  ]
+ },
  "ev_f50364283030": {
   "evidence": [
    {
@@ -35512,6 +36106,31 @@
   "uncertainties": [
    "Kuumbwa ticket status not checked; Kuumbwa shows often sell out.",
    "Santa Cruz is a drive."
+  ]
+ },
+ "ev_f730918b180a": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Ali Wong at The Masonic at 2026-12-23T19:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43117004-ali-wong-at-masonic"
+   }
+  ],
+  "fingerprint": "a85ccaf4f3a7",
+  "fit": 8,
+  "performers": [
+   {
+    "known_for": "stand-up comedian (background knowledge)",
+    "name": "Ali Wong",
+    "significance": "major"
+   }
+  ],
+  "reason": "Ali Wong stand-up at The Masonic on Wed 23 Dec. Comedy, which he screens out, despite the celebrity draw.",
+  "researched_at": "2026-12-21T22:43:22+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_f74b2ecb9b71": {
@@ -36486,6 +37105,43 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "No description or genre in the captured listing."
+  ]
+ },
+ "ev_fdde7f15a937": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Scott Pemberton, Boot Juice, and The Westons at The Independent at 2027-01-09",
+    "url": "https://www.songkick.com/concerts/43465600-scott-pemberton-at-independent"
+   }
+  ],
+  "fingerprint": "2a3baed75162",
+  "fit": 32,
+  "performers": [
+   {
+    "known_for": "Portland rock guitarist (background knowledge)",
+    "name": "Scott Pemberton",
+    "significance": "local"
+   },
+   {
+    "known_for": "unknown",
+    "name": "The Westones",
+    "significance": "none"
+   },
+   {
+    "known_for": "unknown",
+    "name": "Boot Juice",
+    "significance": "none"
+   }
+  ],
+  "reason": "Scott Pemberton with The Westones and Boot Juice at The Independent on Sat 9 Jan. (Background knowledge) Pemberton is a Portland guitar showman playing jam-leaning rock; the openers are not described, and nothing points to his core genres.",
+  "researched_at": "2026-12-21T22:43:22+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Openers not recognized or described.",
+   "Pemberton's style from background knowledge."
   ]
  },
  "ev_fe1bd8ad74a6": {
