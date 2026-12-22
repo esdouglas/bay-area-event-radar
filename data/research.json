@@ -1193,6 +1193,32 @@
    "Current lineup of the Avengers not checked."
   ]
  },
+ "ev_08f9f91dad4b": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Dearest Diary Tour | Please note – there is a delivery delay set for 1 weeks prior to show.",
+    "url": "https://www.theindependentsf.com/tm-event/rin/"
+   }
+  ],
+  "fingerprint": "cfb4be376b0d",
+  "fit": 25,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Rin",
+    "significance": "none"
+   }
+  ],
+  "reason": "Rin brings the Dearest Diary Tour to The Independent in SF on Tue 19 Jan. I cannot identify the artist and the listing gives no genre, so this needs a look before scoring; nothing suggests a roots, jazz or hip-hop fit.",
+  "researched_at": "2026-12-22T22:43:18+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Artist identity and genre unknown."
+  ]
+ },
  "ev_0901dbbab2d8": {
   "evidence": [
    {
@@ -1479,27 +1505,38 @@
  "ev_0c0fff7e5695": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: (no description captured)",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Noel Jewkes, reeds & flute, compositions & arrangements, leads a septet that honed this material in a three-day sold out run of shows at the Masquers Theater in Point Richmond this past October. To the nearly two dozen new charts debuted in those performances, Noel has added a half-dozen more and can draw on a library of work developed over the decades. Richard Benitez, trumpet Remee Ashley, drums",
     "url": "https://birdbeckett.com/event/2027-01-02_noel-jewkes/"
    }
   ],
-  "fingerprint": "65458fe58c4c",
-  "fit": 52,
+  "fingerprint": "291859d6525e",
+  "fit": 56,
   "performers": [
    {
-    "known_for": "Veteran Bay Area saxophonist (background knowledge, moderate confidence)",
+    "known_for": "Veteran San Francisco saxophonist, flutist and arranger (background knowledge)",
     "name": "Noel Jewkes",
     "significance": "local"
+   },
+   {
+    "known_for": "Trumpet; not identified",
+    "name": "Richard Benitez",
+    "significance": "none"
+   },
+   {
+    "known_for": "Drums; not identified",
+    "name": "Remee Ashley",
+    "significance": "none"
    }
   ],
-  "reason": "Saxophonist Noel Jewkes leads a septet at Bird & Beckett, the San Francisco bookstore jazz room. (Background knowledge: Jewkes is a veteran Bay Area tenor player active since the 1960s, a regular in the local straight-ahead scene.) Low-key, intimate, affordable jazz; likely more straight-ahead than adventurous.",
-  "researched_at": "2026-11-28T22:43:33+00:00",
+  "reason": "Veteran SF reeds player Noel Jewkes brings his Legato Express septet to Bird & Beckett on Sat 2 Jan, playing nearly thirty new charts honed over a sold-out three-night run in Point Richmond in October. A rare chance to hear a Bay Area jazz elder's own big-ish book in a bookstore room. (Background knowledge: Jewkes has been a fixture of the SF jazz scene for decades; the sidemen named are not ones I can place.)",
+  "researched_at": "2026-12-22T22:43:18+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "possible",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
-   "Septet lineup not listed."
+   "Full septet lineup only partly captured.",
+   "Composed, arranged material; how much open improvisation is unclear."
   ]
  },
  "ev_0c13b1eb7cac": {
@@ -1833,6 +1870,31 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Showcase band not yet announced; worth rechecking once named."
+  ]
+ },
+ "ev_0f1fdda1343e": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Sheepdogs at Sweetwater Music Hall at 2027-02-08T20:00:00-0800",
+    "url": "https://sweetwatermusichall.org/event/the-sheepdogs/sweetwater-music-hall/mill-valley-california/"
+   }
+  ],
+  "fingerprint": "fada3ebf6753",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Saskatoon classic-rock revival band (background knowledge)",
+    "name": "The Sheepdogs",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Canadian retro rock band The Sheepdogs at Sweetwater Music Hall in Mill Valley on Mon 8 Feb. (Background knowledge: a 1970s-style boogie and Southern-rock revival band.) Fun and well-made, but classic-rock revival is not his lane.",
+  "researched_at": "2026-12-22T22:43:18+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_0f21b66357fd": {
@@ -4156,6 +4218,33 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Recurring weekly event; this date is one instance."
+  ]
+ },
+ "ev_1ef55631a1b2": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Béla Fleck at The Freight on May 23, 2027",
+    "url": "https://www.jambase.com/show/bela-fleck-the-freight-20270523"
+   }
+  ],
+  "fingerprint": "d3ccfb3e86a2",
+  "fit": 80,
+  "performers": [
+   {
+    "known_for": "Banjo innovator; New Grass Revival, Flecktones, Bluegrass Heart (background knowledge)",
+    "name": "Béla Fleck",
+    "significance": "foundational"
+   }
+  ],
+  "reason": "Béla Fleck plays the Freight & Salvage in Berkeley on Sun 23 May, the second of two nights. (Background knowledge: Fleck is the most celebrated banjo player of his generation, from New Grass Revival and the Flecktones to Bluegrass Heart and duo work with Abigail Washburn.) Seeing him in a 450-seat room is rare; the format of each night is not stated.",
+  "researched_at": "2026-12-22T22:43:18+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Collector rules flag two seed artists on the bill, but the captured listing names only Fleck; billing and format (solo, duo, band) unknown.",
+   "Two-night stands at the Freight can sell out quickly."
   ]
  },
  "ev_1f31486c43b2": {
@@ -7303,6 +7392,26 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Santa Cruz is about 90 minutes from Oakland."
+  ]
+ },
+ "ev_33f482a24be6": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The long-running East Bay Bluegrassers Jam continues on Wednesday evenings in El Cerrito . All ages and skill levels are welcome. The jam is held every Wednesday, 6-8pm, on the second floor of Rockin' Robbie's Music Store (formerly The Music Works) at 11231 San Pablo Ave, El Cerrito, CA. (Three blocks from the El Cerrito Del Norte BART Station.) Entrance is to the right of the store and up one fli",
+    "url": "https://californiabluegrass.org/event/wednesday-east-bay-bluegrassers-jam/2027-03-03/"
+   }
+  ],
+  "fingerprint": "296825ca6581",
+  "fit": 20,
+  "performers": [],
+  "reason": "The weekly East Bay Bluegrassers jam upstairs at Rockin' Robbie's in El Cerrito, here Wed 3 Mar, 6-8pm, all levels. A participatory picking circle, not a show; only worth it if he wants to play.",
+  "researched_at": "2026-12-22T22:43:18+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Recurring jam; nothing special about this date."
   ]
  },
  "ev_344790ebe54a": {
@@ -10871,6 +10980,25 @@
    "Description mentions going on to the CBA Camp and Festival, possibly implying an altered schedule (inference)"
   ]
  },
+ "ev_502687b84e3d": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: It's the perfect way to wrap up your weekend with the finest bluegrass music around. Join Terry Brewer for \"Hooked On Bluegrass\" every Sunday night broadcasted live from California on thebluegrassjamboree.com",
+    "url": "https://californiabluegrass.org/event/hooked-on-bluegrass-with-terry-brewer/2027-02-07/"
+   }
+  ],
+  "fingerprint": "83f144d87411",
+  "fit": 3,
+  "performers": [],
+  "reason": "'Hooked On Bluegrass' is Terry Brewer's Sunday-night online broadcast on thebluegrassjamboree.com, not a live show he can attend.",
+  "researched_at": "2026-12-22T22:43:18+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_50696cb2eeab": {
   "evidence": [
    {
@@ -11232,6 +11360,26 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Performers and tradition (Hindustani or Carnatic) not listed."
+  ]
+ },
+ "ev_52c3e07ef833": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Weekly old time jam at Two Rivers Cider in Sacramento's Hollywood Park neighborhood. All levels welcome. Occasional bluegrass songs are called. The jam is moving to a private home during the month of December and January. Interested attendees can email the jam host for the address in December and January. The time on Sunday night, is the same. Please contact us at nfbrilliant@gmail.com",
+    "url": "https://californiabluegrass.org/event/two-rivers-cider-old-time-jam/2027-02-14/"
+   }
+  ],
+  "fingerprint": "88a8ee340e16",
+  "fit": 15,
+  "performers": [],
+  "reason": "The weekly all-levels old-time jam from Two Rivers Cider in Sacramento, here Sun 14 Feb. A participatory jam two hours from Oakland, not a show.",
+  "researched_at": "2026-12-22T22:43:18+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Listing says the jam moves to a private home in December and January; assumed back at the cidery by February."
   ]
  },
  "ev_52ef72ab5620": {
@@ -11786,6 +11934,26 @@
    "Set time unknown."
   ]
  },
+ "ev_55bf6fef83cc": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: title only: Sketchfest 2027 at The Lost Church on 2027-01-15",
+    "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000ESREyMAP"
+   }
+  ],
+  "fingerprint": "b0b27c533334",
+  "fit": 15,
+  "performers": [],
+  "reason": "A SF Sketchfest 2027 show at The Lost Church on 15 Jan, with no performers captured. (Background knowledge: Sketchfest is San Francisco's big annual comedy festival.) Comedy is outside his taste.",
+  "researched_at": "2026-12-22T22:43:18+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No performer or show title captured; could be a musical comedy act, but nothing indicates that."
+  ]
+ },
  "ev_55f25ffc10f7": {
   "evidence": [
    {
@@ -11981,6 +12149,33 @@
   "tier": "low",
   "uncertainties": [
    "Primary event page not reachable this run; date, venue and lineup taken from the radar's captured listing text."
+  ]
+ },
+ "ev_56df49028631": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: title only: 3 Acre Holler – Santa Rosa at The Lost Church on 2027-01-16",
+    "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000ELYwHMAX"
+   }
+  ],
+  "fingerprint": "bfe5b2d762ea",
+  "fit": 42,
+  "performers": [
+   {
+    "known_for": "Not identified; name suggests a string band",
+    "name": "3 Acre Holler",
+    "significance": "none"
+   }
+  ],
+  "reason": "3 Acre Holler at The Lost Church in Santa Rosa on Sat 16 Jan. The name suggests a string band or old-time/bluegrass act, but I do not recognize it and no description was captured, so it needs a look before scoring.",
+  "researched_at": "2026-12-22T22:43:18+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Genre and lineup unknown.",
+   "Santa Rosa is about an hour from Oakland."
   ]
  },
  "ev_56fd2d696699": {
@@ -17257,6 +17452,25 @@
    "The listing has no description, so this may be a different Ashkon."
   ]
  },
+ "ev_77817e8b8bbd": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Join Santa Cruz Works for their 10th annual awards celebration, now with a new name! After nine years as the Titans Awards, the event is now the Wavemaker Awards , a name chosen by community vote. A Wavemaker is someone who starts something and creates ripples far beyond their own work. This year we honor up to ten people who made a meaningful impact on business, education, innovation, science and",
+    "url": "https://www.kuumbwajazz.org/calendar/santa-cruz-works-wavemakers-awards/"
+   }
+  ],
+  "fingerprint": "dc21558ce1b9",
+  "fit": 2,
+  "performers": [],
+  "reason": "The Santa Cruz Works Wavemaker Awards, a business and community awards ceremony at Kuumbwa in Santa Cruz. Not a concert.",
+  "researched_at": "2026-12-22T22:43:18+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_77b202408001": {
   "evidence": [
    {
@@ -18403,6 +18617,25 @@
    "Neither act recognized; genre not in captured listing."
   ]
  },
+ "ev_7e935d5ef15c": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: At the Sonoma Community Center 6:30 – 8:30pm on the 2nd and 4th Monday of each month. 276 E. Napa St. room 210, Sonoma All bluegrass instruments and levels are welcome to come and pick! (Formerly called the Reel Roadhouse jam.)",
+    "url": "https://californiabluegrass.org/event/sonoma-town-bluegrass-jam-formerly-the-reel-roadhouse-jamnew-time-and-place/2027-02-08/"
+   }
+  ],
+  "fingerprint": "abe05f476118",
+  "fit": 15,
+  "performers": [],
+  "reason": "The Sonoma Town Bluegrass Jam at the Sonoma Community Center on Mon 8 Feb, 6:30-8:30pm, all levels. A participatory jam an hour from Oakland, not a show.",
+  "researched_at": "2026-12-22T22:43:18+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_7f21a59dd4e4": {
   "evidence": [
    {
@@ -18772,6 +19005,32 @@
    "Identities of Melford and Goldberg inferred from surnames on the listing (background knowledge).",
    "Third trio member not identified.",
    "Student ensemble may take half the evening."
+  ]
+ },
+ "ev_805a48ba485f": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Katherine Li at Café du Nord at 2027-03-10T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43487520-katherine-li-at-cafe-du-nord"
+   }
+  ],
+  "fingerprint": "c873461efc68",
+  "fit": 25,
+  "performers": [
+   {
+    "known_for": "Canadian singer-songwriter (background knowledge, low confidence)",
+    "name": "Katherine Li",
+    "significance": "none"
+   }
+  ],
+  "reason": "Katherine Li at Cafe du Nord in SF on Wed 10 Mar. (Background knowledge, low confidence: a young Canadian pop/indie singer-songwriter.) Nothing points to a roots, jazz or hip-hop fit.",
+  "researched_at": "2026-12-22T22:43:18+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No description captured."
   ]
  },
  "ev_806656508d4b": {
@@ -21605,6 +21864,38 @@
    "Collaborator history from background knowledge."
   ]
  },
+ "ev_935535e6ca9a": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: NEA Jazz Master saxophonist Gary Bartz. Admission is free, but please register here ! 1/3: Craig Handy; 1/31: Donald Harrison; 2/8: Gary Bartz; 3/8: James Carter; 4/12: Noel Jewkes; 5/10: Brad Leali",
+    "url": "https://birdbeckett.com/event/saxophone-masterclass-with-the-joe-warner-trio-3/"
+   }
+  ],
+  "fingerprint": "02184f82c469",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "Alto saxophonist, NEA Jazz Master; Miles Davis, McCoy Tyner, NTU Troop (background knowledge)",
+    "name": "Gary Bartz",
+    "significance": "foundational"
+   },
+   {
+    "known_for": "House trio for the masterclass series; not identified",
+    "name": "Joe Warner Trio",
+    "significance": "local"
+   }
+  ],
+  "reason": "NEA Jazz Master Gary Bartz leads a free saxophone masterclass at Bird & Beckett on Mon 8 Feb, part of a series with the Joe Warner Trio. (Background knowledge: Bartz played with Miles Davis around Live-Evil, McCoy Tyner and Art Blakey and led NTU Troop.) It is a teaching session, not a concert, but hearing a foundational player up close in a tiny room for free is worth a look.",
+  "researched_at": "2026-12-22T22:43:18+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Format is a masterclass; how much full-band playing there is is unclear.",
+   "Free but registration required."
+  ]
+ },
  "ev_93ab5329f8ec": {
   "evidence": [
    {
@@ -22203,6 +22494,37 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "No performers, writers or format in the captured listing.",
    "May be a discussion or fundraising salon rather than a performance."
+  ]
+ },
+ "ev_99e976116394": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Moe's Alley presents a rockin' double bill with local favorite Anthony Arya and blues guitar shredder Anthony Cullins! Sunday, January 17, 2027 Doors: 3pm // Show: 4pm $20 in advance // $25 day of the show 21+ * No Refunds | All sales are final * Avoid scams! Only purchase tickets from moesalley.com or ticketweb.com * Tickets requested by email will be delivered 3 days prior to the event * Will Ca",
+    "url": "https://moesalley.com/tm-event/moes-alley-presents-a-double-bill-with-anthony-arya-anthony-cullins/"
+   }
+  ],
+  "fingerprint": "b44ed7594aac",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Young Bay Area singer-songwriter and guitarist (background knowledge, low confidence)",
+    "name": "Anthony Arya",
+    "significance": "local"
+   },
+   {
+    "known_for": "Blues guitarist; not identified",
+    "name": "Anthony Cullins",
+    "significance": "local"
+   }
+  ],
+  "reason": "Singer-guitarist Anthony Arya and blues guitarist Anthony Cullins share a Sunday 4pm double bill at Moe's Alley in Santa Cruz on 17 Jan ($20 advance). Billed as a rockin' blues-rock show, and it is a long drive from Oakland for acts outside his core taste.",
+  "researched_at": "2026-12-22T22:43:18+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Neither act is one I can place with confidence."
   ]
  },
  "ev_9a3b8b843ef9": {
@@ -23637,6 +23959,26 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Exact band memberships not verified; I am relying on the listing for who plays in which band.",
    "Captured cache text calls it a Trio (Braman, Fichman); the queue title adds Helen Foley on bass as a Quartet. Lineup may have changed."
+  ]
+ },
+ "ev_a4000bab02e2": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Every Sunday from 4- 7 pm , Age: 21 and over jam- The Lucky Horseshoe Bar (453 Cortland, SF) hosts an intermediate \"performance\" bluegrass jam (on stage, playing into a mic and to a crowd) 4-7 pm. Must be able to lead a vocal or instrumental song.",
+    "url": "https://californiabluegrass.org/event/horseshoe-jam/2027-03-07/"
+   }
+  ],
+  "fingerprint": "bb9198a1aa1a",
+  "fit": 20,
+  "performers": [],
+  "reason": "The Sunday afternoon performance bluegrass jam at the Lucky Horseshoe in Bernal Heights, here 7 Mar. A participatory jam where players lead songs, not a booked show.",
+  "researched_at": "2026-12-22T22:43:18+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Recurring jam; nothing special about this date."
   ]
  },
  "ev_a400483dd877": {
@@ -26140,6 +26482,42 @@
    "Performer TBA; the listing gives no other text."
   ]
  },
+ "ev_b34978114468": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: title only: Zoe Fitzgerald Carter w/ Frances8, and Wild Folk Union at The Starry Plough on 2027-01-29",
+    "url": "https://thestarryplough.com/event/zoe-fitzgerald-carter-w-frances8-and-wild-folk-union/the-starry-plough-pub/california/"
+   }
+  ],
+  "fingerprint": "f6aeb0801c01",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "Bay Area author and Americana singer-songwriter (background knowledge)",
+    "name": "Zoe Fitzgerald Carter",
+    "significance": "local"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Frances8",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Wild Folk Union",
+    "significance": "none"
+   }
+  ],
+  "reason": "Zoe Fitzgerald Carter plays the Starry Plough in Berkeley on Fri 29 Jan with Frances8 and Wild Folk Union. (Background knowledge: Carter is a Bay Area writer and folk/Americana singer-songwriter.) A close, cheap local folk bill, though nothing on it stands out as essential.",
+  "researched_at": "2026-12-22T22:43:18+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No description captured; openers unknown."
+  ]
+ },
  "ev_b3595c833552": {
   "evidence": [
    {
@@ -26407,6 +26785,32 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Performer and genre not identified."
+  ]
+ },
+ "ev_b44b80f236f2": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: title only: Alisa Kisielewska – Chopin Birthday Concert at Old First Church on 2027-02-21",
+    "url": "https://www.oldfirstconcerts.org/performance/alisa-kisielewska-chopin-birthday-concert-sunday-february-21-at-2-pm/"
+   }
+  ],
+  "fingerprint": "2469eb47f5aa",
+  "fit": 25,
+  "performers": [
+   {
+    "known_for": "Pianist; not identified",
+    "name": "Alisa Kisielewska",
+    "significance": "none"
+   }
+  ],
+  "reason": "Pianist Alisa Kisielewska plays a Chopin birthday recital at Old First Church in SF on Sun 21 Feb at 2pm. A classical solo piano program, outside his usual taste.",
+  "researched_at": "2026-12-22T22:43:18+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No description captured."
   ]
  },
  "ev_b48fb4ff7812": {
@@ -26851,6 +27255,33 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Artist details are background knowledge.",
    "Event is on 7 Nov 2026, the day of this run."
+  ]
+ },
+ "ev_b86f7128b767": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Béla Fleck at The Freight on May 22, 2027",
+    "url": "https://www.jambase.com/show/bela-fleck-the-freight-20270522"
+   }
+  ],
+  "fingerprint": "9b3ca66a2b41",
+  "fit": 80,
+  "performers": [
+   {
+    "known_for": "Banjo innovator; New Grass Revival, Flecktones, Bluegrass Heart (background knowledge)",
+    "name": "Béla Fleck",
+    "significance": "foundational"
+   }
+  ],
+  "reason": "Béla Fleck plays the Freight & Salvage in Berkeley on Sat 22 May, the first of two nights. (Background knowledge: Fleck is the most celebrated banjo player of his generation, from New Grass Revival and the Flecktones to Bluegrass Heart and duo work with Abigail Washburn.) Seeing him in a 450-seat room is rare; the format of each night is not stated.",
+  "researched_at": "2026-12-22T22:43:18+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Collector rules flag two seed artists on the bill, but the captured listing names only Fleck; billing and format (solo, duo, band) unknown.",
+   "Two-night stands at the Freight can sell out quickly."
   ]
  },
  "ev_b88bcb313218": {
@@ -27861,6 +28292,41 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Performer identity unclear; title and description disagree ('Ray and Paul' vs 'Ray')."
+  ]
+ },
+ "ev_bd87e97795c2": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Briefs at Ivy Room on Jan 13, 2027",
+    "url": "https://www.jambase.com/show/the-briefs-ivy-room-20270113"
+   }
+  ],
+  "fingerprint": "ae2ad75f469d",
+  "fit": 15,
+  "performers": [
+   {
+    "known_for": "Seattle punk band (background knowledge)",
+    "name": "The Briefs",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Punk band; not identified with confidence",
+    "name": "The Drowns",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Loud Graves",
+    "significance": "none"
+   }
+  ],
+  "reason": "Seattle punk band The Briefs with The Drowns and Loud Graves at the Ivy Room in Albany on Wed 13 Jan. (Background knowledge: The Briefs are a late-1990s/2000s pop-punk revival band.) A loud punk bill with no roots, jazz or hip-hop angle.",
+  "researched_at": "2026-12-22T22:43:18+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_bdb4fb716667": {
@@ -29152,6 +29618,26 @@
   "uncertainties": [
    "Date, time and personnel not confirmed from primary page.",
    "Unknown whether Pete Escovedo appears."
+  ]
+ },
+ "ev_c7317e22952d": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Every 1st Tuesday from 6:00 PM there is jamming outside Round Table pizza while waiting for the FREE concert. At 7:00 PM there is an opening band playing inside until the headliner band starts at 8:00 PM. NCBFC Concert and jam is held at Round Table Pizza , 1161 E. Washington Ave, Corner Ash & Washington Streets, Escondido, CA 92025. All ages from beginner to advanced players welcome.",
+    "url": "https://californiabluegrass.org/event/north-county-bluegrass-and-folk-club-1st-tuesday-rt-jam-and-free-concert/2027-04-06/"
+   }
+  ],
+  "fingerprint": "8e2bfd292b53",
+  "fit": 3,
+  "performers": [],
+  "reason": "A monthly bluegrass jam and free concert at a Round Table Pizza in Escondido, San Diego County. Out of range for him.",
+  "researched_at": "2026-12-22T22:43:18+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Headliner not named."
   ]
  },
  "ev_c744cc314935": {
@@ -31677,6 +32163,32 @@
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
+ "ev_d8e9752545e0": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Taper's choice at The Independent at 2027-01-16T21:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43465835-tapers-choice-at-independent"
+   }
+  ],
+  "fingerprint": "6770e85fd6d2",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Not identified; name suggests Grateful Dead-related jam band",
+    "name": "Taper's Choice",
+    "significance": "none"
+   }
+  ],
+  "reason": "Taper's Choice at The Independent in SF on Sat 16 Jan. I cannot place the band; the name points to Grateful Dead tape culture, which would suggest a Dead-style jam or tribute act, but the listing does not say.",
+  "researched_at": "2026-12-22T22:43:18+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Could be a tribute act; nothing captured confirms either way."
+  ]
+ },
  "ev_d8fed10a2e42": {
   "evidence": [
    {
@@ -33827,6 +34339,26 @@
    "No description or performers captured; format unknown."
   ]
  },
+ "ev_e4d17c8f680f": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Monthly open bluegrass pick in Thousand Oaks, CA organized by Whole Hog .",
+    "url": "https://californiabluegrass.org/event/ham-jam-bluegrass-session/2027-02-01/"
+   }
+  ],
+  "fingerprint": "afb2b37ac7d2",
+  "fit": 3,
+  "performers": [],
+  "reason": "A monthly open bluegrass jam in Thousand Oaks, Southern California, organized by Whole Hog. Out of range for him.",
+  "researched_at": "2026-12-22T22:43:18+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Venue not resolved; listing says Thousand Oaks, CA."
+  ]
+ },
  "ev_e56c99e40e76": {
   "evidence": [
    {
@@ -34038,6 +34570,38 @@
    "Heuristic extraction from the SFFMC calendar; venue name not captured."
   ]
  },
+ "ev_e66219ee3c6a": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: title only: Kimaya Diggs & Scott Elliott Ferreter – Santa Rosa at The Lost Church on 2027-01-20",
+    "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000DPzC5MAL"
+   }
+  ],
+  "fingerprint": "ed5b1ac38f0e",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "Massachusetts folk-soul singer-songwriter (background knowledge)",
+    "name": "Kimaya Diggs",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Scott Elliott Ferreter",
+    "significance": "none"
+   }
+  ],
+  "reason": "Kimaya Diggs shares a bill with Scott Elliott Ferreter at The Lost Church in Santa Rosa on Wed 20 Jan. (Background knowledge: Diggs is a Massachusetts singer-songwriter blending folk and soul.) A warm small-room songwriter show, but a weeknight in Santa Rosa and outside his core roots/jazz lanes.",
+  "researched_at": "2026-12-22T22:43:18+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No description captured.",
+   "Santa Rosa is about an hour from Oakland."
+  ]
+ },
  "ev_e6affe8ab12a": {
   "evidence": [
    {
@@ -34205,6 +34769,31 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Graham Hunt identification is from background knowledge and may be a different artist of the same name.",
    "Support acts not identified."
+  ]
+ },
+ "ev_e7b8e39f150e": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: STS9 at The Independent at 2027-01-17T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43385581-sts9-at-independent"
+   }
+  ],
+  "fingerprint": "2744c9004719",
+  "fit": 18,
+  "performers": [
+   {
+    "known_for": "Livetronica jam band (background knowledge)",
+    "name": "STS9",
+    "significance": "notable"
+   }
+  ],
+  "reason": "STS9 (Sound Tribe Sector 9) at The Independent in SF on Sun 17 Jan. (Background knowledge: a long-running livetronica jam band.) Electronic jam music is outside his taste.",
+  "researched_at": "2026-12-22T22:43:18+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_e7caa6703917": {
@@ -36697,6 +37286,37 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Kuumbwa is in Santa Cruz, about 1.5 hours from Oakland.",
    "Jan 18, 2027 is a Monday (MLK Day)."
+  ]
+ },
+ "ev_fa4537a8b8aa": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: title only: J. Killen and Butch Bastard at Little Hill Lounge on 2027-05-09",
+    "url": "https://littlehillelcerrito.com/events/"
+   }
+  ],
+  "fingerprint": "eb6d0ba57f01",
+  "fit": 35,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "J. Killen",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Butch Bastard",
+    "significance": "none"
+   }
+  ],
+  "reason": "J. Killen and Butch Bastard at the Little Hill Lounge in El Cerrito on 9 May. I do not recognize either act and the listing has no description, so this needs a look at who they are before it can be scored.",
+  "researched_at": "2026-12-22T22:43:18+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No description captured; genre unknown."
   ]
  },
  "ev_fa5a3fc374c0": {
