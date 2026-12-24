@@ -1,513 +1,8 @@
 {
- "backlog": 860,
+ "backlog": 835,
  "count": 40,
- "generated_at": "2026-12-24T19:38:54+00:00",
+ "generated_at": "2026-12-24T22:46:26+00:00",
  "items": [
-  {
-   "city": "",
-   "date": "2027-01-19",
-   "description": "East Bay Square Dance | free jam at 6:30pm | Hillside Club, Berkeley | https://www.bacds.org/series/square/east-bay/ | https://www.facebook.com/eastbaysquaredance",
-   "fingerprint": "d2e570a290ad",
-   "id": "ev_f4d511e3dab4",
-   "other_urls": [],
-   "rules_score": 64.0,
-   "rules_tier": "strong",
-   "start": "2027-01-19T00:00:00-08:00",
-   "title": "East Bay Square Dance",
-   "url": "https://sites.google.com/site/davbrown2/oldtimesf",
-   "venue": "Hillside Club",
-   "why_rules": [
-    "roots_core: square dance (+22)",
-    "intimate room: Hillside Club (+14)",
-    "booking signal: Hillside Club (+8)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "Berkeley",
-   "date": "2027-01-10",
-   "description": "Buy Tickets on Humanitix - Blues & Jazz Singers Jam Session with Sam Rudin & Pamela Rose hosted by The Back Room. The Back Room, 1984 Bonita Ave, Berkeley, CA 94704, USA. Sunday January 10th 2027. Find event information.",
-   "fingerprint": "c5259b88f5c9",
-   "id": "ev_078173c7b30e",
-   "other_urls": [],
-   "rules_score": 53.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-10T15:00:00-08:00",
-   "title": "Blues & Jazz Singers Jam Session with Sam Rudin & Pamela Rose",
-   "url": "https://events.humanitix.com/blues-and-jazz-singers-jam-session-jan10",
-   "venue": "The Back Room",
-   "why_rules": [
-    "roots_adjacent: blues (+10)",
-    "jazz_core: jazz (+18)",
-    "noise_other: jam session (-25)",
-    "intimate room: The Back Room (+14)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-01-03",
-   "description": "EJ Mathews at Biscuits and Blues at 2027-01-03T19:00:00-0800",
-   "fingerprint": "88c8713b9c5e",
-   "id": "ev_02729a64a4bd",
-   "other_urls": [
-    "https://kalx.berkeley.edu/event/events-december-28-january3-2027/"
-   ],
-   "rules_score": 49.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-03T19:00:00-08:00",
-   "title": "EJ Mathews",
-   "url": "https://www.songkick.com/concerts/43572465-ej-mathews-at-biscuits-and-blues",
-   "venue": "Biscuits and Blues",
-   "why_rules": [
-    "roots_adjacent: blues (+10)",
-    "listed by a taste-aligned calendar (+12)",
-    "2 independent sources (+4)"
-   ]
-  },
-  {
-   "city": "El Cerrito",
-   "date": "2027-01-10",
-   "description": "",
-   "fingerprint": "cd08a75c5e72",
-   "id": "ev_c25da34590c1",
-   "other_urls": [],
-   "rules_score": 42.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-10T00:00:00-08:00",
-   "title": "Kate Burkart Band at Down Home Music!",
-   "url": "https://allevents.in/el-cerrito/kate-burkart-band-at-down-home-music/200031302734306",
-   "venue": "Down Home Music",
-   "why_rules": [
-    "intimate room: Down Home Music (+14)",
-    "booking signal: Down Home Music (+8)"
-   ]
-  },
-  {
-   "city": "Oakland",
-   "date": "2026-12-28",
-   "description": "Larry Vuckovich at Yoshi's at 2026-12-28T19:30:00-0800",
-   "fingerprint": "26d4016493c0",
-   "id": "ev_0363579c3b6f",
-   "other_urls": [
-    "https://yoshis.com/events/buy-tickets/larry-vuckovich-6/detail",
-    "https://kalx.berkeley.edu/event/events-december-28-january3-2027/",
-    "https://www.jambase.com/show/larry-vuckovich-yoshis-20261228"
-   ],
-   "rules_score": 47.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-28T19:30:00-08:00",
-   "title": "LARRY VUCKOVICH ALL-STARS",
-   "url": "https://www.songkick.com/concerts/43492297-larry-vuckovich-at-yoshis",
-   "venue": "Yoshi's Oakland",
-   "why_rules": [
-    "listed by a taste-aligned calendar (+12)",
-    "4 independent sources (+12)"
-   ]
-  },
-  {
-   "city": "Oakland",
-   "date": "2026-12-29",
-   "description": "Boney James at Yoshi's at 2026-12-29T19:30:00-0800",
-   "fingerprint": "8835fee7dfe1",
-   "id": "ev_dc824bb0d6fd",
-   "other_urls": [
-    "https://yoshis.com/events/buy-tickets/boney-james-26/detail",
-    "https://allevents.in/oakland/boney-james/210002141075886",
-    "https://kalx.berkeley.edu/event/events-december-28-january3-2027/",
-    "https://www.jambase.com/show/boney-james-yoshis-20261229"
-   ],
-   "rules_score": 47.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-29T19:30:00-08:00",
-   "title": "Boney James",
-   "url": "https://www.songkick.com/concerts/43422316-boney-james-at-yoshis",
-   "venue": "Yoshi's Oakland",
-   "why_rules": [
-    "listed by a taste-aligned calendar (+12)",
-    "5 independent sources (+12)"
-   ]
-  },
-  {
-   "city": "Oakland",
-   "date": "2026-12-31",
-   "description": "Primus at Fox Theater at 2026-12-31T21:00:00-0800",
-   "fingerprint": "1fe4ee8a14b0",
-   "id": "ev_d9b1131069c3",
-   "other_urls": [
-    "https://thefoxoakland.com/events/primus-261231",
-    "https://apeconcerts.com/events/primus-261231/",
-    "https://kalx.berkeley.edu/event/events-december-28-january3-2027/"
-   ],
-   "rules_score": 47.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-31T21:00:00-08:00",
-   "title": "Primus, MonoNeon",
-   "url": "https://www.songkick.com/concerts/43441188-primus-at-fox-theater",
-   "venue": "Fox Theater Oakland",
-   "why_rules": [
-    "listed by a taste-aligned calendar (+12)",
-    "4 independent sources (+12)"
-   ]
-  },
-  {
-   "city": "Oakland",
-   "date": "2027-01-03",
-   "description": "Lord Huron at Fox Theater at 2027-01-03T20:00:00-0800",
-   "fingerprint": "6b3777fc80d5",
-   "id": "ev_95669efc7e86",
-   "other_urls": [
-    "https://thefoxoakland.com/events/lord-huron-270103",
-    "https://apeconcerts.com/events/lord-huron-270103/",
-    "https://allevents.in/oakland/lord-huron-ticket/200031328813718",
-    "https://kalx.berkeley.edu/event/events-december-28-january3-2027/"
-   ],
-   "rules_score": 47.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-03T20:00:00-08:00",
-   "title": "Lord Huron",
-   "url": "https://www.songkick.com/concerts/43353318-lord-huron-at-fox-theater",
-   "venue": "Fox Theater Oakland",
-   "why_rules": [
-    "listed by a taste-aligned calendar (+12)",
-    "5 independent sources (+12)"
-   ]
-  },
-  {
-   "city": "Santa Cruz",
-   "date": "2027-06-21",
-   "description": "Kris Davis is a GRAMMY award-winning pianist and composer described by The New York Times as a beacon for \"deciding where to hear jazz on a given night.\" The acclaimed Kris Davis Trio on this concert date features bassist Robert Hurst and drummer Johnathan Blake . Davis has released twenty-five recordings as a leader or co-leader and has collaborated with artists such as Terri Lyne Carrington, Dav",
-   "fingerprint": "843cd31de5e2",
-   "id": "ev_b5864e1061ec",
-   "other_urls": [],
-   "rules_score": 65.0,
-   "rules_tier": "strong",
-   "start": "2027-06-21T19:00:00-07:00",
-   "title": "Kris Davis Trio feat. Robert Hurst & Johnathan Blake",
-   "url": "https://www.kuumbwajazz.org/calendar/kris-davis-trio-feat-robert-hurst-johnathan-blake/",
-   "venue": "Kuumbwa Jazz",
-   "why_rules": [
-    "jazz_core: jazz (+18)",
-    "intimacy: trio (+5)",
-    "intimate room: Kuumbwa Jazz (+14)",
-    "booking signal: Kuumbwa Jazz (+8)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-28",
-   "description": "The Starry Plough: Irish Céili (\"KAY-LEE\") Dance with live band",
-   "fingerprint": "48f4d2d64719",
-   "id": "ev_cb839827d8d2",
-   "other_urls": [],
-   "rules_score": 49.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-28T00:00:00-08:00",
-   "title": "Irish Céili (\"KAY-LEE\") Dance with live band",
-   "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/",
-   "venue": "The Starry Plough",
-   "why_rules": [
-    "intimate room: The Starry Plough (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2026-12-31",
-   "description": "Bottom of the Hill: Shannon Shaw, Will Sprott, DJ Sid Presley, DJ Classic Bar Music",
-   "fingerprint": "d3e4ea78d706",
-   "id": "ev_f77cedb301c5",
-   "other_urls": [
-    "http://www.bottomofthehill.com/20261231.html",
-    "https://kalx.berkeley.edu/event/events-december-28-january3-2027/"
-   ],
-   "rules_score": 59.5,
-   "rules_tier": "strong",
-   "start": "2026-12-31T20:00:00-08:00",
-   "title": "Shannon Shaw, Will Sprott, DJ Sid Presley, DJ Classic Bar Music",
-   "url": "https://dice.fm/event/6ad5763e7139940001d5823b",
-   "venue": "Bottom of the Hill",
-   "why_rules": [
-    "seed artist: Will Sprott (+20)",
-    "roots_adjacent: folk, country (+12)",
-    "noise_dj: dj (-30)",
-    "intimate room: Bottom of the Hill (+14)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-31",
-   "description": "The Starry Plough: The Hummingbirds, Rose Street",
-   "fingerprint": "a09b33c3fc54",
-   "id": "ev_09dc3b5d8bbb",
-   "other_urls": [],
-   "rules_score": 49.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-31T00:00:00-08:00",
-   "title": "The Hummingbirds, Rose Street",
-   "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/",
-   "venue": "The Starry Plough",
-   "why_rules": [
-    "intimate room: The Starry Plough (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2027-01-02",
-   "description": "The Starry Plough: Northern Disconnection",
-   "fingerprint": "1ccbb3b10be0",
-   "id": "ev_379d0210634c",
-   "other_urls": [],
-   "rules_score": 49.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-02T00:00:00-08:00",
-   "title": "Northern Disconnection",
-   "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/",
-   "venue": "The Starry Plough",
-   "why_rules": [
-    "intimate room: The Starry Plough (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2027-01-02",
-   "description": "Make Out Room: Acme Rocket Quintet, Stoo Odom & Roger Kunkel",
-   "fingerprint": "044b4b04d465",
-   "id": "ev_3ca34b9380d7",
-   "other_urls": [],
-   "rules_score": 49.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-02T00:00:00-08:00",
-   "title": "Acme Rocket Quintet, Stoo Odom & Roger Kunkel",
-   "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/",
-   "venue": "Make Out Room",
-   "why_rules": [
-    "intimate room: Make Out Room (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2027-01-03",
-   "description": "Kilowatt: Slider, Stain Coalition, $10 Cash Reward",
-   "fingerprint": "7e5c63584566",
-   "id": "ev_9818edf2806b",
-   "other_urls": [],
-   "rules_score": 49.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-03T00:00:00-08:00",
-   "title": "Slider, Stain Coalition, $10 Cash Reward",
-   "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/",
-   "venue": "Kilowatt",
-   "why_rules": [
-    "intimate room: Kilowatt (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2027-01-03",
-   "description": "The Starry Plough: Irish Session",
-   "fingerprint": "81f5269904b0",
-   "id": "ev_a89a542b1e43",
-   "other_urls": [],
-   "rules_score": 49.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-03T00:00:00-08:00",
-   "title": "Irish Session",
-   "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/",
-   "venue": "The Starry Plough",
-   "why_rules": [
-    "intimate room: The Starry Plough (+14)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2026-12-30",
-   "description": "(((folkYEAH!))) Presents",
-   "fingerprint": "ce186fb609c6",
-   "id": "ev_a8be9e3cb73e",
-   "other_urls": [
-    "https://www.songkick.com/concerts/43570017-scientist-at-chapel",
-    "https://kalx.berkeley.edu/event/events-december-28-january3-2027/"
-   ],
-   "rules_score": 43.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-30T20:00:00-08:00",
-   "title": "Scientist",
-   "url": "https://wl.seetickets.us/event/scientist/714434?afflky=TheChapel",
-   "venue": "The Chapel",
-   "why_rules": [
-    "noise_genre: reggae (-22)",
-    "intimate room: The Chapel (+14)",
-    "booking signal: The Chapel (+8)",
-    "listed by a taste-aligned calendar (+12)"
-   ]
-  },
-  {
-   "city": "Oakland",
-   "date": "2027-01-02",
-   "description": "Grammy® Award-Winning Latin Big Band",
-   "fingerprint": "de9f72871979",
-   "id": "ev_2b713474582c",
-   "other_urls": [
-    "https://www.songkick.com/concerts/43504991-pacific-mambo-orchestra-at-yoshis",
-    "https://kalx.berkeley.edu/event/events-december-28-january3-2027/"
-   ],
-   "rules_score": 43.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-02T19:30:00-08:00",
-   "title": "PACIFIC MAMBO ORCHESTRA",
-   "url": "https://yoshis.com/events/buy-tickets/pacific-mambo-orchestra-14/detail",
-   "venue": "Yoshi's Oakland",
-   "why_rules": [
-    "listed by a taste-aligned calendar (+12)",
-    "3 independent sources (+8)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-29",
-   "description": "Biscuits and Blues: The West Coast Blues Revue",
-   "fingerprint": "7ebd70ba1719",
-   "id": "ev_0d0903330f86",
-   "other_urls": [],
-   "rules_score": 45.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-29T00:00:00-08:00",
-   "title": "The West Coast Blues Revue",
-   "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/",
-   "venue": "Biscuits and Blues",
-   "why_rules": [
-    "roots_adjacent: blues (+10)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-29",
-   "description": "The Saloon: Powell Street Blues Band, GG Amos",
-   "fingerprint": "d5ceed6c46b4",
-   "id": "ev_c142f57a49a9",
-   "other_urls": [],
-   "rules_score": 45.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-29T00:00:00-08:00",
-   "title": "Powell Street Blues Band, GG Amos",
-   "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/",
-   "venue": "The Saloon",
-   "why_rules": [
-    "roots_adjacent: blues (+10)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-30",
-   "description": "Biscuits and Blues: Laughs and Blues (7 comics and Chris Gamper Blues Band)",
-   "fingerprint": "c7edc85ea2f1",
-   "id": "ev_47bc92575e19",
-   "other_urls": [],
-   "rules_score": 45.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-30T00:00:00-08:00",
-   "title": "Laughs and Blues (7 comics and Chris Gamper Blues Band)",
-   "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/",
-   "venue": "Biscuits and Blues",
-   "why_rules": [
-    "roots_adjacent: blues (+10)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "Santa Cruz",
-   "date": "2027-06-10",
-   "description": "The Free Waves trio is the exciting new project of Jaron Lanier, Tim Jackson , and Zack Olsen. Composer and arranger Jaron Lanier has performed with artists as diverse as Les Claypool, John Zorn, Yoko Ono, and more. Recording projects include his acoustic techno duet with Sean Lennon and an album of duets with flutist Robert Dick, among others. Jaron is joined by flutist Tim Jackson, former Artist",
-   "fingerprint": "ecf3eb5c6b5e",
-   "id": "ev_4ae18d83ee6c",
-   "other_urls": [],
-   "rules_score": 59.0,
-   "rules_tier": "strong",
-   "start": "2027-06-10T19:00:00-07:00",
-   "title": "Free Waves feat. Jaron Lanier, Tim Jackson & Zack Olsen",
-   "url": "https://www.kuumbwajazz.org/calendar/free-waves-feat-jaron-lanier-tim-jackson-zack-olsen/",
-   "venue": "Kuumbwa Jazz",
-   "why_rules": [
-    "roots_adjacent: acoustic (+10)",
-    "jazz_core: jazz (+18)",
-    "legacy: founder of (+14)",
-    "intimacy: trio (+5)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-01-06",
-   "description": "with Gloomhead swell foop",
-   "fingerprint": "375043dbc48d",
-   "id": "ev_17bebd63c379",
-   "other_urls": [
-    "https://www.theindependentsf.com/tm-event/sab-star/"
-   ],
-   "rules_score": 41.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-06T20:00:00-08:00",
-   "title": "Sab Star",
-   "url": "https://apeconcerts.com/events/sab-star-270106/",
-   "venue": "The Independent",
-   "why_rules": [
-    "intimate room: The Independent (+14)",
-    "2 independent sources (+4)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-31",
-   "description": "Biscuits and Blues: Sugaray Rayford",
-   "fingerprint": "1d397faedbb6",
-   "id": "ev_4822f27d5437",
-   "other_urls": [],
-   "rules_score": 45.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-31T00:00:00-08:00",
-   "title": "Sugaray Rayford",
-   "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/",
-   "venue": "Biscuits and Blues",
-   "why_rules": [
-    "roots_adjacent: blues (+10)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2027-01-01",
-   "description": "Biscuits and Blues: J.C. Smith Band",
-   "fingerprint": "a16725d152ea",
-   "id": "ev_23d20b8562a7",
-   "other_urls": [],
-   "rules_score": 45.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-01T00:00:00-08:00",
-   "title": "J.C. Smith Band",
-   "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/",
-   "venue": "Biscuits and Blues",
-   "why_rules": [
-    "roots_adjacent: blues (+10)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
   {
    "city": "San Francisco",
    "date": "2027-01-07",
@@ -803,6 +298,469 @@
    "why_rules": [
     "intimate room: Old First Church (+14)",
     "listed by a taste-aligned calendar (+6)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2026-12-24",
+   "description": "Thu, Dec 24",
+   "fingerprint": "fc05bf4e864e",
+   "id": "ev_8afcd9d76a0d",
+   "other_urls": [],
+   "rules_score": 37.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-24T00:00:00-08:00",
+   "title": "CLOSED - Merry Christmas",
+   "url": "https://blackcatsf.turntabletickets.com/shows/13611/2026-12-24",
+   "venue": "Black Cat SF",
+   "why_rules": [
+    "intimate room: Black Cat SF (+14)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-03-12",
+   "description": "Pianist/vocalist Eric Shifrin performs with a variety of friends on the 2nd Friday every other month (i.e. Jan, March, May, July, September, November). $20 cover charge; byob Students $10 For a reservation, call the bookshop at 415-586-3733",
+   "fingerprint": "2cd0496ade2a",
+   "id": "ev_ed23a3639b46",
+   "other_urls": [],
+   "rules_score": 42.0,
+   "rules_tier": "inventory",
+   "start": "2027-03-12T19:30:00-08:00",
+   "title": "Eric & the In Crowd",
+   "url": "https://birdbeckett.com/event/eric-the-in-crowd_2027-03-12/",
+   "venue": "Bird & Beckett",
+   "why_rules": [
+    "intimate room: Bird & Beckett (+14)",
+    "booking signal: Bird & Beckett (+8)"
+   ]
+  },
+  {
+   "city": "Menlo Park",
+   "date": "2026-12-31",
+   "description": "",
+   "fingerprint": "795d58e321b2",
+   "id": "ev_6ada6e63c3d4",
+   "other_urls": [],
+   "rules_score": 58.0,
+   "rules_tier": "strong",
+   "start": "2026-12-31T00:00:00-08:00",
+   "title": "A Gilded New Year's Eve with Molly Tuttle",
+   "url": "https://www.guildtheatre.com/shows/molly-tuttle-a-gilded-new-year-s-eve-31-dec",
+   "venue": "Guild Theatre",
+   "why_rules": [
+    "seed artist: Molly Tuttle (+35)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2026-12-25",
+   "description": "",
+   "fingerprint": "2d3210461260",
+   "id": "ev_d1949d7ac28b",
+   "other_urls": [],
+   "rules_score": 37.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-25T17:00:00-08:00",
+   "title": "Christmas Day - WE'RE OPEN!",
+   "url": "https://dice.fm/event/6b2c3ba2d87d860001a3c809",
+   "venue": "Kilowatt",
+   "why_rules": [
+    "intimate room: Kilowatt (+14)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2026-12-25",
+   "description": "Fri, Dec 25",
+   "fingerprint": "826deecf0b66",
+   "id": "ev_fe7e8c14368d",
+   "other_urls": [],
+   "rules_score": 37.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-25T00:00:00-08:00",
+   "title": "CLOSED - Merry Christmas",
+   "url": "https://blackcatsf.turntabletickets.com/shows/13611/2026-12-25",
+   "venue": "Black Cat SF",
+   "why_rules": [
+    "intimate room: Black Cat SF (+14)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-02-24",
+   "description": "Pollinated Break the Algorithm",
+   "fingerprint": "062146e07cf6",
+   "id": "ev_1fe7f4b2edb4",
+   "other_urls": [],
+   "rules_score": 47.0,
+   "rules_tier": "inventory",
+   "start": "2027-02-24T19:00:00-08:00",
+   "title": "Pollinated- A salon Series",
+   "url": "https://magictheatre.org/calendar/pollinated-9tbg2",
+   "venue": "Magic Theatre",
+   "why_rules": [
+    "intimacy: salon (+5)",
+    "intimate room: Magic Theatre (+14)",
+    "booking signal: Magic Theatre (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-03-14",
+   "description": "Every Sunday from 4- 7 pm , Age: 21 and over jam- The Lucky Horseshoe Bar (453 Cortland, SF) hosts an intermediate \"performance\" bluegrass jam (on stage, playing into a mic and to a crowd) 4-7 pm. Must be able to lead a vocal or instrumental song.",
+   "fingerprint": "152f9769a850",
+   "id": "ev_7476754bbbb6",
+   "other_urls": [],
+   "rules_score": 50.0,
+   "rules_tier": "inventory",
+   "start": "2027-03-14T16:00:00-07:00",
+   "title": "Horseshoe Jam",
+   "url": "https://californiabluegrass.org/event/horseshoe-jam/2027-03-14/",
+   "venue": "The Lucky Horseshoe San Francisco",
+   "why_rules": [
+    "roots_core: bluegrass (+22)",
+    "listed by a taste-aligned calendar (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-01-26",
+   "description": "The Flatliners at The Independent at 2027-01-26T20:00:00-0800",
+   "fingerprint": "951bda0c2fe7",
+   "id": "ev_20fa3578b815",
+   "other_urls": [
+    "https://www.theindependentsf.com/tm-event/the-flatliners/",
+    "https://apeconcerts.com/events/the-flatliners-270126/"
+   ],
+   "rules_score": 42.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-26T20:00:00-08:00",
+   "title": "The Flatliners",
+   "url": "https://www.songkick.com/concerts/43465834-flatliners-at-independent",
+   "venue": "The Independent",
+   "why_rules": [
+    "intimate room: The Independent (+14)",
+    "3 independent sources (+8)"
+   ]
+  },
+  {
+   "city": "Berkeley",
+   "date": "2027-01-26",
+   "description": "Gadan at The Freight at 2027-01-26T18:00:00-0800",
+   "fingerprint": "7c9c84ab7446",
+   "id": "ev_afa342ad114f",
+   "other_urls": [],
+   "rules_score": 42.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-26T18:00:00-08:00",
+   "title": "Gadan",
+   "url": "https://www.songkick.com/concerts/43468233-gadan-at-freight",
+   "venue": "Freight & Salvage",
+   "why_rules": [
+    "intimate room: Freight & Salvage (+14)",
+    "booking signal: Freight & Salvage (+8)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2027-02-14",
+   "description": "It's the perfect way to wrap up your weekend with the finest bluegrass music around. Join Terry Brewer for \"Hooked On Bluegrass\" every Sunday night broadcasted live from California on thebluegrassjamboree.com",
+   "fingerprint": "e032bad783ab",
+   "id": "ev_4deba3f25465",
+   "other_urls": [],
+   "rules_score": 50.0,
+   "rules_tier": "inventory",
+   "start": "2027-02-14T18:00:00-08:00",
+   "title": "Hooked On Bluegrass with Terry Brewer",
+   "url": "https://californiabluegrass.org/event/hooked-on-bluegrass-with-terry-brewer/2027-02-14/",
+   "venue": "The Bluegrass Jamboree",
+   "why_rules": [
+    "roots_core: bluegrass (+22)",
+    "listed by a taste-aligned calendar (+8)",
+    "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-01-27",
+   "description": "Mollie Elizabeth at The Independent at 2027-01-27T20:00:00-0800",
+   "fingerprint": "cf44898e5d3c",
+   "id": "ev_a6a8605727c6",
+   "other_urls": [
+    "https://www.theindependentsf.com/tm-event/mollie-elizabeth/",
+    "https://apeconcerts.com/events/mollie-elizabeth-270127/"
+   ],
+   "rules_score": 42.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-27T20:00:00-08:00",
+   "title": "Mollie Elizabeth",
+   "url": "https://www.songkick.com/concerts/43471769-mollie-elizabeth-at-independent",
+   "venue": "The Independent",
+   "why_rules": [
+    "intimate room: The Independent (+14)",
+    "3 independent sources (+8)"
+   ]
+  },
+  {
+   "city": "El Cerrito",
+   "date": "2027-03-17",
+   "description": "The long-running East Bay Bluegrassers Jam continues on Wednesday evenings in El Cerrito . All ages and skill levels are welcome. The jam is held every Wednesday, 6-8pm, on the second floor of Rockin' Robbie's Music Store (formerly The Music Works) at 11231 San Pablo Ave, El Cerrito, CA. (Three blocks from the El Cerrito Del Norte BART Station.) Entrance is to the right of the store and up one fli",
+   "fingerprint": "f66a3e29e9b8",
+   "id": "ev_2bf01708b606",
+   "other_urls": [
+    "https://californiabluegrass.org/event/wednesday-east-bay-bluegrassers-jam-2/2027-03-17/"
+   ],
+   "rules_score": 50.0,
+   "rules_tier": "inventory",
+   "start": "2027-03-17T18:00:00-07:00",
+   "title": "Wednesday East Bay Bluegrassers Jam",
+   "url": "https://californiabluegrass.org/event/wednesday-east-bay-bluegrassers-jam/2027-03-17/",
+   "venue": "Rockin Robbies – El Cerrito",
+   "why_rules": [
+    "roots_core: bluegrass (+22)",
+    "listed by a taste-aligned calendar (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-01-28",
+   "description": "Ty Segall at The Chapel at 2027-01-28T20:30:00-0800",
+   "fingerprint": "02fb3ef0b2ff",
+   "id": "ev_67c0a403f3ac",
+   "other_urls": [],
+   "rules_score": 42.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-28T20:30:00-08:00",
+   "title": "Ty Segall",
+   "url": "https://www.songkick.com/concerts/43535916-ty-segall-at-chapel",
+   "venue": "The Chapel",
+   "why_rules": [
+    "intimate room: The Chapel (+14)",
+    "booking signal: The Chapel (+8)"
+   ]
+  },
+  {
+   "city": "Santa Rosa",
+   "date": "2027-01-28",
+   "description": "",
+   "fingerprint": "3aea515c20fb",
+   "id": "ev_83b9a5cef46e",
+   "other_urls": [],
+   "rules_score": 42.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-28T00:00:00-08:00",
+   "title": "Wicked Messengers – Santa Rosa",
+   "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000Ey2yAMAR",
+   "venue": "The Lost Church",
+   "why_rules": [
+    "intimate room: The Lost Church (+14)",
+    "booking signal: The Lost Church (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-01-28",
+   "description": "Rescheduled from 10/21/26 | Please note – there is a delivery delay set for 2 weeks prior to show.",
+   "fingerprint": "a2af2d34e00a",
+   "id": "ev_f61ba144b42a",
+   "other_urls": [
+    "https://apeconcerts.com/events/city-of-the-sun-261021/",
+    "https://www.songkick.com/concerts/43322653-city-of-the-sun-at-independent"
+   ],
+   "rules_score": 42.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-28T20:00:00-08:00",
+   "title": "City of the Sun",
+   "url": "https://www.theindependentsf.com/tm-event/city-of-the-sun-2/",
+   "venue": "The Independent",
+   "why_rules": [
+    "intimate room: The Independent (+14)",
+    "3 independent sources (+8)"
+   ]
+  },
+  {
+   "city": "Sonoma",
+   "date": "2027-02-22",
+   "description": "At the Sonoma Community Center 6:30 – 8:30pm on the 2nd and 4th Monday of each month. 276 E. Napa St. room 210, Sonoma All bluegrass instruments and levels are welcome to come and pick! (Formerly called the Reel Roadhouse jam.)",
+   "fingerprint": "e7977cc47082",
+   "id": "ev_27807e8f99de",
+   "other_urls": [],
+   "rules_score": 54.0,
+   "rules_tier": "inventory",
+   "start": "2027-02-22T18:30:00-08:00",
+   "title": "Sonoma Town Bluegrass Jam",
+   "url": "https://californiabluegrass.org/event/sonoma-town-bluegrass-jam-formerly-the-reel-roadhouse-jamnew-time-and-place/2027-02-22/",
+   "venue": "Sonoma Community Center",
+   "why_rules": [
+    "roots_core: bluegrass (+22)",
+    "listed by a taste-aligned calendar (+8)",
+    "2 independent sources (+4)"
+   ]
+  },
+  {
+   "city": "Sacramento",
+   "date": "2027-02-28",
+   "description": "Weekly old time jam at Two Rivers Cider in Sacramento's Hollywood Park neighborhood. All levels welcome. Occasional bluegrass songs are called. The jam is moving to a private home during the month of December and January. Interested attendees can email the jam host for the address in December and January. The time on Sunday night, is the same. Please contact us at nfbrilliant@gmail.com",
+   "fingerprint": "f7259a8580c9",
+   "id": "ev_6575333c01d2",
+   "other_urls": [],
+   "rules_score": 55.0,
+   "rules_tier": "strong",
+   "start": "2027-02-28T18:00:00-08:00",
+   "title": "Two Rivers Cider Old Time Jam",
+   "url": "https://californiabluegrass.org/event/two-rivers-cider-old-time-jam/2027-02-28/",
+   "venue": "Two Rivers Cider",
+   "why_rules": [
+    "roots_core: old-time, old time, bluegrass (+33)",
+    "listed by a taste-aligned calendar (+8)",
+    "outside the core Bay Area (-6)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-01-29",
+   "description": "Please note – there is a delivery delay set for 2 weeks prior to show.",
+   "fingerprint": "2d11523468dc",
+   "id": "ev_90d6bdf33187",
+   "other_urls": [
+    "https://apeconcerts.com/events/jim-e-brown-270129/",
+    "https://www.songkick.com/concerts/43496553-faux-real-at-independent"
+   ],
+   "rules_score": 42.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-29T21:00:00-08:00",
+   "title": "Jim E. Brown",
+   "url": "https://www.theindependentsf.com/tm-event/jim-e-brown/",
+   "venue": "The Independent",
+   "why_rules": [
+    "intimate room: The Independent (+14)",
+    "3 independent sources (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-01-29",
+   "description": "Ty Segall at The Chapel at 2027-01-29T20:30:00-0800",
+   "fingerprint": "268af51cab1d",
+   "id": "ev_b39e2b95a46e",
+   "other_urls": [],
+   "rules_score": 42.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-29T20:30:00-08:00",
+   "title": "Ty Segall",
+   "url": "https://www.songkick.com/concerts/43465277-ty-segall-at-chapel",
+   "venue": "The Chapel",
+   "why_rules": [
+    "intimate room: The Chapel (+14)",
+    "booking signal: The Chapel (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-03-18",
+   "description": "An almost-monthly series of talks by Walker Brents III (9 or 10 talks a year for more than two decades) on various topics in poetry, mythology, folklore, philosophy, etc. Although primarily a live stream viewable on our YouTube channel and Facebook page, it's also fine if you slip into the darkened shop to listen in person.",
+   "fingerprint": "d4e55b614601",
+   "id": "ev_d254af06fc82",
+   "other_urls": [],
+   "rules_score": 42.0,
+   "rules_tier": "inventory",
+   "start": "2027-03-18T19:30:00-07:00",
+   "title": "Walker Talks...on topics tba",
+   "url": "https://birdbeckett.com/event/walker-talkson-topics-tba/",
+   "venue": "Bird & Beckett",
+   "why_rules": [
+    "intimate room: Bird & Beckett (+14)",
+    "booking signal: Bird & Beckett (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2026-12-31",
+   "description": "",
+   "fingerprint": "5f070756c01c",
+   "id": "ev_01ab9185cbd0",
+   "other_urls": [],
+   "rules_score": 37.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-31T21:00:00-08:00",
+   "title": "New Year's Eve w/ Global P",
+   "url": "https://dice.fm/event/6afb47d858c2a30001c4c512",
+   "venue": "Kilowatt",
+   "why_rules": [
+    "intimate room: Kilowatt (+14)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-03-19",
+   "description": "Guitarist Scott Foster performs with an ever evolving cast of collaborators on the 3rd Friday of every month. $20 cover charge; byob Students $10 For a reservation, call the bookshop at 415-586-3733",
+   "fingerprint": "b9296d8a2a55",
+   "id": "ev_07ca4a23fe53",
+   "other_urls": [],
+   "rules_score": 42.0,
+   "rules_tier": "inventory",
+   "start": "2027-03-19T19:30:00-07:00",
+   "title": "Scott Foster Combo",
+   "url": "https://birdbeckett.com/event/scott-foster-combo/",
+   "venue": "Bird & Beckett",
+   "why_rules": [
+    "intimate room: Bird & Beckett (+14)",
+    "booking signal: Bird & Beckett (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-01-30",
+   "description": "Ty Segall at The Chapel at 2027-01-30T20:30:00-0800",
+   "fingerprint": "6b74b6c09e75",
+   "id": "ev_c93307e1fca4",
+   "other_urls": [],
+   "rules_score": 42.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-30T20:30:00-08:00",
+   "title": "Ty Segall",
+   "url": "https://www.songkick.com/concerts/43465279-ty-segall-at-chapel",
+   "venue": "The Chapel",
+   "why_rules": [
+    "intimate room: The Chapel (+14)",
+    "booking signal: The Chapel (+8)"
+   ]
+  },
+  {
+   "city": "Albany",
+   "date": "2027-02-11",
+   "description": "with genre - indie pop, folk rock | IVY ROOM PRESENTS - LOUIZA's 40TH BIRTHDAY SHOW! | IVY ROOM PRESENTS THURSDAY FEBRUARY 11TH LOUIZA'S 40TH BIRTHDAY SHOW! — EGGCORN LOUIZA MIDHEAVEN — Doors 7pm / Show 7:30 pm ADVANCE TICKETS AVAILABLE — IVY ROOM 860 San Pablo Ave, Albany • 21+ — LOUIZA — Bay Area native LOUIZA is one of indie music's best rising pop singer-songwriters. She's released several alb",
+   "fingerprint": "e33345725f70",
+   "id": "ev_ef34027a21ba",
+   "other_urls": [],
+   "rules_score": 44.0,
+   "rules_tier": "inventory",
+   "start": "2027-02-11T19:30:00-08:00",
+   "title": "EGGCORN + LOUIZA + MIDHEAVEN",
+   "url": "https://tickets.venuepilot.com/e/eggcorn-louiza-midheaven-2027-02-11-ivy-room-albany-dddb8e",
+   "venue": "Ivy Room",
+   "why_rules": [
+    "roots_adjacent: folk (+10)",
+    "intimate room: Ivy Room (+14)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-01-30",
+   "description": "The Arcadian Wild at Café du Nord at 2027-01-30T21:00:00-0800",
+   "fingerprint": "23776021bbcf",
+   "id": "ev_f4c1b50630a5",
+   "other_urls": [],
+   "rules_score": 42.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-30T21:00:00-08:00",
+   "title": "The Arcadian Wild",
+   "url": "https://www.songkick.com/concerts/43452823-arcadian-wild-at-cafe-du-nord",
+   "venue": "Cafe du Nord",
+   "why_rules": [
+    "intimate room: Cafe du Nord (+14)",
+    "booking signal: Cafe du Nord (+8)"
    ]
   }
  ]
