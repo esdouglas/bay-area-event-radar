@@ -1,8 +1,48 @@
 {
- "backlog": 869,
+ "backlog": 860,
  "count": 40,
- "generated_at": "2026-12-23T22:45:08+00:00",
+ "generated_at": "2026-12-24T19:38:54+00:00",
  "items": [
+  {
+   "city": "",
+   "date": "2027-01-19",
+   "description": "East Bay Square Dance | free jam at 6:30pm | Hillside Club, Berkeley | https://www.bacds.org/series/square/east-bay/ | https://www.facebook.com/eastbaysquaredance",
+   "fingerprint": "d2e570a290ad",
+   "id": "ev_f4d511e3dab4",
+   "other_urls": [],
+   "rules_score": 64.0,
+   "rules_tier": "strong",
+   "start": "2027-01-19T00:00:00-08:00",
+   "title": "East Bay Square Dance",
+   "url": "https://sites.google.com/site/davbrown2/oldtimesf",
+   "venue": "Hillside Club",
+   "why_rules": [
+    "roots_core: square dance (+22)",
+    "intimate room: Hillside Club (+14)",
+    "booking signal: Hillside Club (+8)",
+    "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "Berkeley",
+   "date": "2027-01-10",
+   "description": "Buy Tickets on Humanitix - Blues & Jazz Singers Jam Session with Sam Rudin & Pamela Rose hosted by The Back Room. The Back Room, 1984 Bonita Ave, Berkeley, CA 94704, USA. Sunday January 10th 2027. Find event information.",
+   "fingerprint": "c5259b88f5c9",
+   "id": "ev_078173c7b30e",
+   "other_urls": [],
+   "rules_score": 53.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-10T15:00:00-08:00",
+   "title": "Blues & Jazz Singers Jam Session with Sam Rudin & Pamela Rose",
+   "url": "https://events.humanitix.com/blues-and-jazz-singers-jam-session-jan10",
+   "venue": "The Back Room",
+   "why_rules": [
+    "roots_adjacent: blues (+10)",
+    "jazz_core: jazz (+18)",
+    "noise_other: jam session (-25)",
+    "intimate room: The Back Room (+14)"
+   ]
+  },
   {
    "city": "San Francisco",
    "date": "2027-01-03",
@@ -353,26 +393,6 @@
    ]
   },
   {
-   "city": "Santa Cruz",
-   "date": "2027-06-10",
-   "description": "The Free Waves trio is the exciting new project of Jaron Lanier, Tim Jackson , and Zack Olsen. Composer and arranger Jaron Lanier has performed with artists as diverse as Les Claypool, John Zorn, Yoko Ono, and more. Recording projects include his acoustic techno duet with Sean Lennon and an album of duets with flutist Robert Dick, among others. Jaron is joined by flutist Tim Jackson, former Artist",
-   "fingerprint": "ecf3eb5c6b5e",
-   "id": "ev_4ae18d83ee6c",
-   "other_urls": [],
-   "rules_score": 59.0,
-   "rules_tier": "strong",
-   "start": "2027-06-10T19:00:00-07:00",
-   "title": "Free Waves feat. Jaron Lanier, Tim Jackson & Zack Olsen",
-   "url": "https://www.kuumbwajazz.org/calendar/free-waves-feat-jaron-lanier-tim-jackson-zack-olsen/",
-   "venue": "Kuumbwa Jazz",
-   "why_rules": [
-    "roots_adjacent: acoustic (+10)",
-    "jazz_core: jazz (+18)",
-    "legacy: founder of (+14)",
-    "intimacy: trio (+5)"
-   ]
-  },
-  {
    "city": "",
    "date": "2026-12-29",
    "description": "The Saloon: Powell Street Blues Band, GG Amos",
@@ -408,6 +428,26 @@
     "roots_adjacent: blues (+10)",
     "listed by a taste-aligned calendar (+12)",
     "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "Santa Cruz",
+   "date": "2027-06-10",
+   "description": "The Free Waves trio is the exciting new project of Jaron Lanier, Tim Jackson , and Zack Olsen. Composer and arranger Jaron Lanier has performed with artists as diverse as Les Claypool, John Zorn, Yoko Ono, and more. Recording projects include his acoustic techno duet with Sean Lennon and an album of duets with flutist Robert Dick, among others. Jaron is joined by flutist Tim Jackson, former Artist",
+   "fingerprint": "ecf3eb5c6b5e",
+   "id": "ev_4ae18d83ee6c",
+   "other_urls": [],
+   "rules_score": 59.0,
+   "rules_tier": "strong",
+   "start": "2027-06-10T19:00:00-07:00",
+   "title": "Free Waves feat. Jaron Lanier, Tim Jackson & Zack Olsen",
+   "url": "https://www.kuumbwajazz.org/calendar/free-waves-feat-jaron-lanier-tim-jackson-zack-olsen/",
+   "venue": "Kuumbwa Jazz",
+   "why_rules": [
+    "roots_adjacent: acoustic (+10)",
+    "jazz_core: jazz (+18)",
+    "legacy: founder of (+14)",
+    "intimacy: trio (+5)"
    ]
   },
   {
@@ -466,6 +506,26 @@
     "roots_adjacent: blues (+10)",
     "listed by a taste-aligned calendar (+12)",
     "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-01-07",
+   "description": "Please note – there is a delivery delay set for 2 weeks prior to show. Live On The Stoop began as a series of pop-up Read More",
+   "fingerprint": "f04b69001671",
+   "id": "ev_69891334b0ee",
+   "other_urls": [
+    "https://apeconcerts.com/events/stoop-sessions-live-270107/"
+   ],
+   "rules_score": 41.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-07T20:00:00-08:00",
+   "title": "Live on the Stoop",
+   "url": "https://www.theindependentsf.com/tm-event/stoop-sessions-live/",
+   "venue": "The Independent",
+   "why_rules": [
+    "intimate room: The Independent (+14)",
+    "2 independent sources (+4)"
    ]
   },
   {
@@ -709,23 +769,6 @@
    ]
   },
   {
-   "city": "San Francisco",
-   "date": "2026-12-23",
-   "description": "Nino Msk at Make-Out Room at 2026-12-23T22:00:00-0800",
-   "fingerprint": "e4c242c90653",
-   "id": "ev_a2418a3f0cf2",
-   "other_urls": [],
-   "rules_score": 37.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-23T22:00:00-08:00",
-   "title": "Nino Msk",
-   "url": "https://www.songkick.com/concerts/43518448-nino-msk-at-makeout-room",
-   "venue": "Make-Out Room",
-   "why_rules": [
-    "intimate room: Make-Out Room (+14)"
-   ]
-  },
-  {
    "city": "Sacramento",
    "date": "2027-02-21",
    "description": "Weekly old time jam at Two Rivers Cider in Sacramento's Hollywood Park neighborhood. All levels welcome. Occasional bluegrass songs are called. The jam is moving to a private home during the month of December and January. Interested attendees can email the jam host for the address in December and January. The time on Sunday night, is the same. Please contact us at nfbrilliant@gmail.com",
@@ -760,41 +803,6 @@
    "why_rules": [
     "intimate room: Old First Church (+14)",
     "listed by a taste-aligned calendar (+6)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2026-12-24",
-   "description": "Thu, Dec 24",
-   "fingerprint": "fc05bf4e864e",
-   "id": "ev_8afcd9d76a0d",
-   "other_urls": [],
-   "rules_score": 37.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-24T00:00:00-08:00",
-   "title": "CLOSED - Merry Christmas",
-   "url": "https://blackcatsf.turntabletickets.com/shows/13611/2026-12-24",
-   "venue": "Black Cat SF",
-   "why_rules": [
-    "intimate room: Black Cat SF (+14)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-03-12",
-   "description": "Pianist/vocalist Eric Shifrin performs with a variety of friends on the 2nd Friday every other month (i.e. Jan, March, May, July, September, November). $20 cover charge; byob Students $10 For a reservation, call the bookshop at 415-586-3733",
-   "fingerprint": "2cd0496ade2a",
-   "id": "ev_ed23a3639b46",
-   "other_urls": [],
-   "rules_score": 42.0,
-   "rules_tier": "inventory",
-   "start": "2027-03-12T19:30:00-08:00",
-   "title": "Eric & the In Crowd",
-   "url": "https://birdbeckett.com/event/eric-the-in-crowd_2027-03-12/",
-   "venue": "Bird & Beckett",
-   "why_rules": [
-    "intimate room: Bird & Beckett (+14)",
-    "booking signal: Bird & Beckett (+8)"
    ]
   }
  ]
