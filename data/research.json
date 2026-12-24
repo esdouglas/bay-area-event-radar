@@ -272,6 +272,32 @@
    "Rules tagged 'musical' spuriously; this is a concert."
   ]
  },
+ "ev_02729a64a4bd": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: EJ Mathews at Biscuits and Blues at 2027-01-03T19:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43572465-ej-mathews-at-biscuits-and-blues"
+   }
+  ],
+  "fingerprint": "88c8713b9c5e",
+  "fit": 22,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "EJ Mathews",
+    "significance": "none"
+   }
+  ],
+  "reason": "EJ Mathews at Biscuits and Blues in San Francisco on Sun 3 Jan. I do not recognize the act; Biscuits and Blues books club blues, which sits outside his core.",
+  "researched_at": "2026-12-24T22:43:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Performer not identified; genre inferred from the venue."
+  ]
+ },
  "ev_02bc44ed68d2": {
   "evidence": [
    {
@@ -465,6 +491,33 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "No bio text captured; genre inferred from collector tags.",
    "Tonight's show."
+  ]
+ },
+ "ev_0363579c3b6f": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Larry Vuckovich at Yoshi's at 2026-12-28T19:30:00-0800",
+    "url": "https://www.songkick.com/concerts/43492297-larry-vuckovich-at-yoshis"
+   }
+  ],
+  "fingerprint": "26d4016493c0",
+  "fit": 48,
+  "performers": [
+   {
+    "known_for": "Bay Area jazz pianist, Guaraldi protege (background knowledge)",
+    "name": "Larry Vuckovich",
+    "significance": "notable"
+   }
+  ],
+  "reason": "The Larry Vuckovich All-Stars at Yoshi's Oakland on Mon 28 Dec. (Background knowledge: Vuckovich is a Serbian-born San Francisco pianist and Bay Area jazz elder, mentored by Vince Guaraldi and a veteran of the North Beach scene.) Solid straight-ahead jazz from a local legend, though more swing-and-bebop than adventurous improvisation, in a supper-club room.",
+  "researched_at": "2026-12-24T22:43:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "All-Stars lineup not named.",
+   "Program for this date (possibly a holiday or Guaraldi theme) unknown."
   ]
  },
  "ev_0379e524a732": {
@@ -1012,6 +1065,37 @@
    "Band members not identified this run; also listed on the Dan Hicks fan calendar (hickswithsticks.com), which may mean former Hicks associates; unconfirmed."
   ]
  },
+ "ev_078173c7b30e": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Buy Tickets on Humanitix - Blues & Jazz Singers Jam Session with Sam Rudin & Pamela Rose hosted by The Back Room. The Back Room, 1984 Bonita Ave, Berkeley, CA 94704, USA. Sunday January 10th 2027. Find event information.",
+    "url": "https://events.humanitix.com/blues-and-jazz-singers-jam-session-jan10"
+   }
+  ],
+  "fingerprint": "c5259b88f5c9",
+  "fit": 22,
+  "performers": [
+   {
+    "known_for": "Bay Area jazz and blues vocalist (background knowledge)",
+    "name": "Pamela Rose",
+    "significance": "local"
+   },
+   {
+    "known_for": "Co-host of the jam",
+    "name": "Sam Rudin",
+    "significance": "local"
+   }
+  ],
+  "reason": "A singers' jam session for blues and jazz vocalists at The Back Room in Berkeley, hosted by Sam Rudin and Pamela Rose. (Background knowledge: Pamela Rose is a long-time Bay Area jazz and blues singer.) A participatory jam, not a featured show.",
+  "researched_at": "2026-12-24T22:43:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Sam Rudin not identified."
+  ]
+ },
  "ev_07b014a293d5": {
   "evidence": [
    {
@@ -1343,6 +1427,37 @@
    "No performers named in the listing; need the lineup to judge."
   ]
  },
+ "ev_09dc3b5d8bbb": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Starry Plough: The Hummingbirds, Rose Street",
+    "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/"
+   }
+  ],
+  "fingerprint": "a09b33c3fc54",
+  "fit": 35,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "The Hummingbirds",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Rose Street",
+    "significance": "none"
+   }
+  ],
+  "reason": "The Hummingbirds and Rose Street at the Starry Plough in Berkeley on New Year's Eve. I cannot place either band, and the listing gives no genre.",
+  "researched_at": "2026-12-24T22:43:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Neither act identified; no description."
+  ]
+ },
  "ev_0ac28e4e30a8": {
   "evidence": [
    {
@@ -1590,6 +1705,32 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "No description captured.",
    "Format (live set versus album listening) unclear."
+  ]
+ },
+ "ev_0d0903330f86": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Biscuits and Blues: The West Coast Blues Revue",
+    "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/"
+   }
+  ],
+  "fingerprint": "7ebd70ba1719",
+  "fit": 25,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "The West Coast Blues Revue",
+    "significance": "none"
+   }
+  ],
+  "reason": "The West Coast Blues Revue at Biscuits and Blues in SF on Tue 29 Dec. A club blues revue with no named players; outside his core.",
+  "researched_at": "2026-12-24T22:43:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Lineup not named."
   ]
  },
  "ev_0d1d9d9c1203": {
@@ -3058,6 +3199,42 @@
   "tier": "low",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_17bebd63c379": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: with Gloomhead swell foop",
+    "url": "https://apeconcerts.com/events/sab-star-270106/"
+   }
+  ],
+  "fingerprint": "375043dbc48d",
+  "fit": 25,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Sab Star",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Gloomhead",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "swell foop",
+    "significance": "none"
+   }
+  ],
+  "reason": "Sab Star with Gloomhead and swell foop at The Independent in SF on Wed 6 Jan. I cannot identify any of these acts, and the listing gives no genre.",
+  "researched_at": "2026-12-24T22:43:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No acts identified."
   ]
  },
  "ev_17c278f9772b": {
@@ -5024,6 +5201,31 @@
    "No description of the music."
   ]
  },
+ "ev_23d20b8562a7": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Biscuits and Blues: J.C. Smith Band",
+    "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/"
+   }
+  ],
+  "fingerprint": "a16725d152ea",
+  "fit": 25,
+  "performers": [
+   {
+    "known_for": "Bay Area blues band (background knowledge, low confidence)",
+    "name": "J.C. Smith Band",
+    "significance": "local"
+   }
+  ],
+  "reason": "J.C. Smith Band at Biscuits and Blues in SF on Fri 1 Jan. (Background knowledge, low confidence: a Bay Area blues guitarist and bandleader.) A local club blues night.",
+  "researched_at": "2026-12-24T22:43:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_23d9adba60d6": {
   "evidence": [
    {
@@ -6052,6 +6254,32 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Assumes this Bruce Ackley is the ROVA saxophonist (instrumentation fits)."
+  ]
+ },
+ "ev_2b713474582c": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Grammy® Award-Winning Latin Big Band",
+    "url": "https://yoshis.com/events/buy-tickets/pacific-mambo-orchestra-14/detail"
+   }
+  ],
+  "fingerprint": "de9f72871979",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "Grammy-winning Bay Area Latin big band",
+    "name": "Pacific Mambo Orchestra",
+    "significance": "local"
+   }
+  ],
+  "reason": "Pacific Mambo Orchestra at Yoshi's Oakland on Sat 2 Jan, billed as a Grammy-winning Latin big band. A high-energy Bay Area salsa-mambo orchestra; outside his core, but a good night for his partner if they want to dance.",
+  "researched_at": "2026-12-24T22:43:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Yoshi's is seated dining, so dancing may be limited."
   ]
  },
  "ev_2b8233a561a3": {
@@ -8242,6 +8470,32 @@
    "Cost not stated."
   ]
  },
+ "ev_379d0210634c": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Starry Plough: Northern Disconnection",
+    "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/"
+   }
+  ],
+  "fingerprint": "1ccbb3b10be0",
+  "fit": 35,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Northern Disconnection",
+    "significance": "none"
+   }
+  ],
+  "reason": "Northern Disconnection at the Starry Plough in Berkeley on Sat 2 Jan. An earlier listing billed them on a 'Funky Folk Night' at Kilowatt, but I still cannot identify the band.",
+  "researched_at": "2026-12-24T22:43:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Band not identified; no description."
+  ]
+ },
  "ev_379f35e5cdc8": {
   "evidence": [
    {
@@ -8657,6 +8911,42 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Listing text mentions an August date; it is a recurring template."
+  ]
+ },
+ "ev_3ca34b9380d7": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Make Out Room: Acme Rocket Quintet, Stoo Odom & Roger Kunkel",
+    "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/"
+   }
+  ],
+  "fingerprint": "044b4b04d465",
+  "fit": 40,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Acme Rocket Quintet",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Stoo Odom",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Roger Kunkel",
+    "significance": "none"
+   }
+  ],
+  "reason": "Acme Rocket Quintet with Stoo Odom and Roger Kunkel at the Make Out Room in SF on Sat 2 Jan. The quintet name hints at a jazz or instrumental group, but I cannot place any of the names.",
+  "researched_at": "2026-12-24T22:43:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No acts identified; genre unknown."
   ]
  },
  "ev_3caa1f59db70": {
@@ -10037,6 +10327,31 @@
    "Date far out (April 2027); may change."
   ]
  },
+ "ev_47bc92575e19": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Biscuits and Blues: Laughs and Blues (7 comics and Chris Gamper Blues Band)",
+    "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/"
+   }
+  ],
+  "fingerprint": "c7edc85ea2f1",
+  "fit": 10,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Chris Gamper Blues Band",
+    "significance": "none"
+   }
+  ],
+  "reason": "Laughs and Blues at Biscuits and Blues: seven comics plus the Chris Gamper Blues Band. A comedy night with a house band.",
+  "researched_at": "2026-12-24T22:43:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_47c91624dcca": {
   "evidence": [
    {
@@ -10123,6 +10438,32 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "\"Friends\" not named in the listing.",
    "Another Higbie date (Dec 19, Occidental) appears in the repo calendars."
+  ]
+ },
+ "ev_4822f27d5437": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Biscuits and Blues: Sugaray Rayford",
+    "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/"
+   }
+  ],
+  "fingerprint": "1d397faedbb6",
+  "fit": 40,
+  "performers": [
+   {
+    "known_for": "Grammy-nominated soul-blues singer (background knowledge)",
+    "name": "Sugaray Rayford",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Sugaray Rayford on New Year's Eve at Biscuits and Blues in SF. (Background knowledge: a big-voiced, Grammy-nominated soul-blues singer and strong live performer.) Good of its kind, but soul-blues is outside his core.",
+  "researched_at": "2026-12-24T22:43:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "NYE pricing unknown."
   ]
  },
  "ev_4833997c5d7d": {
@@ -10401,6 +10742,43 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Genre and performers unknown; needs a look at the Lost Church page."
+  ]
+ },
+ "ev_4ae18d83ee6c": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Free Waves trio is the exciting new project of Jaron Lanier, Tim Jackson , and Zack Olsen. Composer and arranger Jaron Lanier has performed with artists as diverse as Les Claypool, John Zorn, Yoko Ono, and more.",
+    "url": "https://www.kuumbwajazz.org/calendar/free-waves-feat-jaron-lanier-tim-jackson-zack-olsen/"
+   }
+  ],
+  "fingerprint": "ecf3eb5c6b5e",
+  "fit": 55,
+  "performers": [
+   {
+    "known_for": "Composer, rare-instrument player, VR pioneer",
+    "name": "Jaron Lanier",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Flutist; Kuumbwa founder, former Monterey Jazz Festival artistic director (background knowledge)",
+    "name": "Tim Jackson",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Zack Olsen",
+    "significance": "none"
+   }
+  ],
+  "reason": "Free Waves, a new trio of Jaron Lanier, flutist Tim Jackson and Zack Olsen, at Kuumbwa Jazz in Santa Cruz on Thu 10 Jun 2027. Lanier is a VR pioneer and collector of rare instruments who has played with John Zorn and Yoko Ono, and Jackson founded Kuumbwa and long ran the Monterey Jazz Festival (background knowledge), so this is an unusual, exploratory one-off. Worth it only if he is curious; the music itself is an unknown quantity and it is a long drive.",
+  "researched_at": "2026-12-24T22:43:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Musical style of the new trio unknown.",
+   "Santa Cruz is roughly 90 minutes from Oakland."
   ]
  },
  "ev_4ae2629cb355": {
@@ -22247,6 +22625,31 @@
    "Two separately ticketed events merged in one listing (inference from separate URLs)."
   ]
  },
+ "ev_95669efc7e86": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Lord Huron at Fox Theater at 2027-01-03T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43353318-lord-huron-at-fox-theater"
+   }
+  ],
+  "fingerprint": "6b3777fc80d5",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Indie folk-rock band (background knowledge)",
+    "name": "Lord Huron",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Lord Huron at the Fox Theater in Oakland on Sun 3 Jan. (Background knowledge: a popular cinematic indie-folk-rock band.) A large-venue indie show without the traditional or freak-folk depth he looks for.",
+  "researched_at": "2026-12-24T22:43:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_958fce9566dd": {
   "evidence": [
    {
@@ -22616,6 +23019,42 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Performers not recognized."
+  ]
+ },
+ "ev_9818edf2806b": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Kilowatt: Slider, Stain Coalition, $10 Cash Reward",
+    "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/"
+   }
+  ],
+  "fingerprint": "7e5c63584566",
+  "fit": 25,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Slider",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Stain Coalition",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "$10 Cash Reward",
+    "significance": "none"
+   }
+  ],
+  "reason": "Slider, Stain Coalition and $10 Cash Reward at Kilowatt in SF on Sun 3 Jan. The band names suggest a local punk or rock bill, but none are identified.",
+  "researched_at": "2026-12-24T22:43:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No acts identified; genre inferred from names only."
   ]
  },
  "ev_9878c6efbfc1": {
@@ -25176,6 +25615,57 @@
    "Recurring weekly event; no featured artist."
   ]
  },
+ "ev_a89a542b1e43": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Starry Plough: Irish Session",
+    "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/"
+   }
+  ],
+  "fingerprint": "81f5269904b0",
+  "fit": 35,
+  "performers": [
+   {
+    "known_for": "Open Irish trad session",
+    "name": "Session players",
+    "significance": "none"
+   }
+  ],
+  "reason": "The recurring Irish session at the Starry Plough in Berkeley on Sun 3 Jan. A participatory pub session, nice for a casual fiddle-tradition night but not a show to plan around.",
+  "researched_at": "2026-12-24T22:43:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_a8be9e3cb73e": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (((folkYEAH!))) Presents",
+    "url": "https://wl.seetickets.us/event/scientist/714434?afflky=TheChapel"
+   }
+  ],
+  "fingerprint": "ce186fb609c6",
+  "fit": 52,
+  "performers": [
+   {
+    "known_for": "Foundational dub mixing engineer (background knowledge)",
+    "name": "Scientist (Hopeton Brown)",
+    "significance": "foundational"
+   }
+  ],
+  "reason": "Scientist at The Chapel in SF on Wed 30 Dec, presented by folkYEAH!. (Background knowledge: Hopeton Brown is a foundational Jamaican dub engineer, King Tubby's protege, behind classic early-80s dub records.) Off his core genres, but exactly the kind of foundational figure in a small room he values.",
+  "researched_at": "2026-12-24T22:43:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Scientist shows are often a live dub mix with a backing track or sound system rather than a band; format not stated."
+  ]
+ },
  "ev_a8cfcdb4e6c1": {
   "evidence": [
    {
@@ -27207,6 +27697,43 @@
    "Band not named."
   ]
  },
+ "ev_b5864e1061ec": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Kris Davis is a GRAMMY award-winning pianist and composer ... The acclaimed Kris Davis Trio on this concert date features bassist Robert Hurst and drummer Johnathan Blake.",
+    "url": "https://www.kuumbwajazz.org/calendar/kris-davis-trio-feat-robert-hurst-johnathan-blake/"
+   }
+  ],
+  "fingerprint": "843cd31de5e2",
+  "fit": 78,
+  "performers": [
+   {
+    "known_for": "Grammy-winning avant-garde jazz pianist and composer",
+    "name": "Kris Davis",
+    "significance": "major"
+   },
+   {
+    "known_for": "Bassist with Branford Marsalis and Diana Krall (background knowledge)",
+    "name": "Robert Hurst",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Drummer and bandleader (background knowledge)",
+    "name": "Johnathan Blake",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Kris Davis Trio with bassist Robert Hurst and drummer Johnathan Blake at Kuumbwa Jazz in Santa Cruz on Mon 21 Jun 2027. Davis is a Grammy-winning pianist at the adventurous edge of modern jazz, and Hurst (Branford Marsalis, Tonight Show band; background knowledge) and Blake are first-call players, all in one of the best intimate jazz rooms in California.",
+  "researched_at": "2026-12-24T22:43:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Santa Cruz is roughly 90 minutes from Oakland.",
+   "Date is six months out and could change."
+  ]
+ },
  "ev_b58f9cdb5672": {
   "evidence": [
    {
@@ -29168,6 +29695,36 @@
    "SFJAZZ ticket availability not verified"
   ]
  },
+ "ev_c142f57a49a9": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Saloon: Powell Street Blues Band, GG Amos",
+    "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/"
+   }
+  ],
+  "fingerprint": "d5ceed6c46b4",
+  "fit": 25,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Powell Street Blues Band",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "GG Amos",
+    "significance": "none"
+   }
+  ],
+  "reason": "Powell Street Blues Band and GG Amos at The Saloon in North Beach on Tue 29 Dec. (Background knowledge: The Saloon is SF's oldest bar, a long-running home for local bar blues.) Atmospheric, but a local bar-blues night.",
+  "researched_at": "2026-12-24T22:43:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_c1724b0e647c": {
   "evidence": [
    {
@@ -29324,6 +29881,32 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Musical style only inferred from the americana/country tags."
+  ]
+ },
+ "ev_c25da34590c1": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (no description captured)",
+    "url": "https://allevents.in/el-cerrito/kate-burkart-band-at-down-home-music/200031302734306"
+   }
+  ],
+  "fingerprint": "cd08a75c5e72",
+  "fit": 40,
+  "performers": [
+   {
+    "known_for": "Not identified (also listed earlier at the Starry Plough)",
+    "name": "Kate Burkart Band",
+    "significance": "none"
+   }
+  ],
+  "reason": "Kate Burkart Band plays an in-store at Down Home Music in El Cerrito on Sun 10 Jan. Down Home in-stores can be good roots sets, but I cannot place this band and the listing gives no description.",
+  "researched_at": "2026-12-24T22:43:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No listing description; band's genre and lineage unknown."
   ]
  },
  "ev_c266b8de56d1": {
@@ -30828,6 +31411,32 @@
   "tier": "low",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_cb839827d8d2": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Starry Plough: Irish Céili (\"KAY-LEE\") Dance with live band",
+    "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/"
+   }
+  ],
+  "fingerprint": "48f4d2d64719",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Not named",
+    "name": "House ceili band",
+    "significance": "none"
+   }
+  ],
+  "reason": "An Irish ceili dance with a live band at the Starry Plough in Berkeley on Mon 28 Dec. Traditional music, but a participatory social dance rather than a show to hear.",
+  "researched_at": "2026-12-24T22:43:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Band not named."
   ]
  },
  "ev_cbe942b05693": {
@@ -32798,6 +33407,37 @@
    "Band members other than the singer are not identified."
   ]
  },
+ "ev_d9b1131069c3": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Primus at Fox Theater at 2026-12-31T21:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43441188-primus-at-fox-theater"
+   }
+  ],
+  "fingerprint": "1fe4ee8a14b0",
+  "fit": 40,
+  "performers": [
+   {
+    "known_for": "Les Claypool's Bay Area alt-rock band (background knowledge)",
+    "name": "Primus",
+    "significance": "major"
+   },
+   {
+    "known_for": "Funk bassist, Prince collaborator (background knowledge)",
+    "name": "MonoNeon",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Primus with MonoNeon on New Year's Eve at the Fox Theater in Oakland. (Background knowledge: Les Claypool's band is a foundational Bay Area weird-rock institution, and MonoNeon is a virtuosic funk bassist known for work with Prince.) A big-room holiday show that is countercultural in spirit but far from his roots, jazz or hip-hop core.",
+  "researched_at": "2026-12-24T22:43:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "NYE pricing likely high."
+  ]
+ },
  "ev_d9d9318ed607": {
   "evidence": [
    {
@@ -33335,6 +33975,31 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Exact festival dates and which day each act plays not confirmed; captured listing came via a secondary calendar.",
    "Dance-heavy event; more party than listening room."
+  ]
+ },
+ "ev_dc824bb0d6fd": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Boney James at Yoshi's at 2026-12-29T19:30:00-0800",
+    "url": "https://www.songkick.com/concerts/43422316-boney-james-at-yoshis"
+   }
+  ],
+  "fingerprint": "8835fee7dfe1",
+  "fit": 12,
+  "performers": [
+   {
+    "known_for": "Smooth-jazz saxophonist (background knowledge)",
+    "name": "Boney James",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Boney James at Yoshi's Oakland on Tue 29 Dec. (Background knowledge: a best-selling smooth-jazz saxophonist.) Polished smooth jazz is the opposite of the adventurous improvised jazz he likes.",
+  "researched_at": "2026-12-24T22:43:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_dcd29485ca46": {
@@ -36892,6 +37557,32 @@
    "Genre unknown."
   ]
  },
+ "ev_f4d511e3dab4": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: East Bay Square Dance | free jam at 6:30pm | Hillside Club, Berkeley | https://www.bacds.org/series/square/east-bay/ | https://www.facebook.com/eastbaysquaredance",
+    "url": "https://sites.google.com/site/davbrown2/oldtimesf"
+   }
+  ],
+  "fingerprint": "d2e570a290ad",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "Monthly old-time square dance with live string bands",
+    "name": "East Bay Square Dance (BACDS series)",
+    "significance": "local"
+   }
+  ],
+  "reason": "The monthly East Bay Square Dance at the Hillside Club in Berkeley on Tue 19 Jan, with a free old-time jam at 6:30pm beforehand. A warm participatory night in the local old-time scene, though the band and caller for this date are not named in the listing.",
+  "researched_at": "2026-12-24T22:43:04+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Band and caller for this date are not named in the captured listing."
+  ]
+ },
  "ev_f4fcdea50e8e": {
   "evidence": [
    {
@@ -37354,15 +38045,15 @@
  "ev_f77cedb301c5": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: Shannon Shaw / Will Sprott / / Sid Presley / / Classic Bar Music",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Bottom of the Hill: Shannon Shaw, Will Sprott, DJ Sid Presley, DJ Classic Bar Music",
     "url": "https://dice.fm/event/6ad5763e7139940001d5823b"
    }
   ],
-  "fingerprint": "7fbfaaf5bdf1",
+  "fingerprint": "d3e4ea78d706",
   "fit": 75,
   "performers": [
    {
-    "known_for": "Songwriter, The Mumlers; toured with Peter Stampfel 2026 (taste.yaml)",
+    "known_for": "Seed artist; the Mumlers, Shana Cleveland band, Stampfel tour (background knowledge)",
     "name": "Will Sprott",
     "significance": "notable"
    },
@@ -37370,27 +38061,17 @@
     "known_for": "Shannon and the Clams (background knowledge)",
     "name": "Shannon Shaw",
     "significance": "notable"
-   },
-   {
-    "known_for": "not identified",
-    "name": "Sid Presley",
-    "significance": "none"
-   },
-   {
-    "known_for": "not identified",
-    "name": "Classic Bar Music",
-    "significance": "none"
    }
   ],
-  "reason": "New Year's Eve at Bottom of the Hill: Shannon Shaw, seed artist Will Sprott, Sid Presley and Classic Bar Music. (Background knowledge: Shaw fronts Oakland garage favorites Shannon and the Clams; Sprott, of The Mumlers, toured with Peter Stampfel in 2026 per his taste profile.) A Stampfel-network songwriter on a fun local NYE bill in a small room.",
-  "researched_at": "2026-11-17T22:43:00+00:00",
+  "reason": "New Year's Eve at Bottom of the Hill with Shannon Shaw and seed artist Will Sprott, plus DJs Sid Presley and Classic Bar Music. (Background knowledge: Shaw fronts Oakland garage favorites Shannon and the Clams; Sprott led the Mumlers, plays with Shana Cleveland and toured with Peter Stampfel in 2026.) A small-room NYE with a direct line to his Stampfel network; the DJs are just filler around the live sets.",
+  "researched_at": "2026-12-24T22:43:04+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "strong",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
-   "Billing order and set lengths not captured.",
-   "Sid Presley and Classic Bar Music not recognized."
+   "Whether Sprott plays a full set or sits in is not stated.",
+   "NYE price and sell-out risk unknown."
   ]
  },
  "ev_f77eb4a058cb": {
