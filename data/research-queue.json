@@ -1,8 +1,72 @@
 {
- "backlog": 835,
+ "backlog": 838,
  "count": 40,
- "generated_at": "2026-12-24T22:46:26+00:00",
+ "generated_at": "2026-12-25T19:26:02+00:00",
  "items": [
+  {
+   "city": "Berkeley",
+   "date": "2026-12-30",
+   "description": "with Zydeco, New Orleans Rhythm & Blues and Second Line Music | Doors: 6:30 Early Show: 7PM Louisiana Time Travelers: Tim Eschliman, Bruce Gordon, Ian Lamson and Luis Rodriguez plus special guest Lloyd Meadows ...playing a host of originals and essential Zydeco, New Orleans R&B, jump-blues and Mardi Gras music, formerly called the R&B&Z Band, the house band at Sonoma Speakeasy for many years of Tu",
+   "fingerprint": "e55a13680e7d",
+   "id": "ev_89e468d069e9",
+   "other_urls": [
+    "https://kalx.berkeley.edu/event/events-december-28-january3-2027/",
+    "https://allevents.in/berkeley/louisiana-time-travelers-at-ashkenaz-dec-30-wed-6-30-doors-zydeco-new-orleans-randb/200031369815431"
+   ],
+   "rules_score": 81.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-30T19:00:00-08:00",
+   "title": "Louisiana Time Travelers at Ashkenaz Dec 30, Wed, 6:30 doors Zydeco, New Orleans R&B",
+   "url": "https://tickets.venuepilot.com/e/motordude-zydeco-2026-12-30-ashkenaz-music-dance-community-center-berkeley-945d0c",
+   "venue": "Ashkenaz",
+   "why_rules": [
+    "roots_core: zydeco (+22)",
+    "roots_adjacent: blues (+10)",
+    "theater_core: musical (+14)",
+    "noise_genre: r&b (-22)"
+   ]
+  },
+  {
+   "city": "Berkeley",
+   "date": "2027-02-03",
+   "description": "",
+   "fingerprint": "ccd4104e57ff",
+   "id": "ev_7dd9cd52205e",
+   "other_urls": [],
+   "rules_score": 89.0,
+   "rules_tier": "exceptional",
+   "start": "2027-02-03T00:00:00-08:00",
+   "title": "With a vocal and instrumental blend that has been dubbed \"outstanding\" and \"meticulous\", Low Lily bring original folk music to life.",
+   "url": "https://www.hillsideclub.org/hillsideechoes",
+   "venue": "Hillside Club",
+   "why_rules": [
+    "seed artist: Low Lily (+35)",
+    "roots_adjacent: folk (+10)",
+    "intimate room: Hillside Club (+14)",
+    "booking signal: Hillside Club (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2026-12-31",
+   "description": "Black Cat: Benny Benack III & His NYC All-Star Rat Pack",
+   "fingerprint": "0e607ad1516d",
+   "id": "ev_74edd559f9d4",
+   "other_urls": [
+    "https://blackcatsf.turntabletickets.com/shows/13865/2026-12-31"
+   ],
+   "rules_score": 53.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-31T00:00:00-08:00",
+   "title": "Benny Benack III & His NYC All-Star Rat Pack: A NYE Glam-a-ganza",
+   "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/",
+   "venue": "Black Cat SF",
+   "why_rules": [
+    "intimate room: Black Cat SF (+14)",
+    "listed by a taste-aligned calendar (+12)",
+    "2 independent sources (+4)"
+   ]
+  },
   {
    "city": "San Francisco",
    "date": "2027-01-07",
@@ -183,6 +247,24 @@
    ]
   },
   {
+   "city": "Mill Valley",
+   "date": "2027-01-08",
+   "description": "",
+   "fingerprint": "0851fe1f0981",
+   "id": "ev_007d65516c1d",
+   "other_urls": [],
+   "rules_score": 45.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-08T20:00:00-08:00",
+   "title": "Wreckless Strangers with Effie Zilch",
+   "url": "https://sweetwatermusichall.org/event/wreckless-strangers-with-effie-zilch/sweetwater-music-hall/mill-valley-california/",
+   "venue": "Sweetwater Music Hall",
+   "why_rules": [
+    "intimate room: Sweetwater Music Hall (+14)",
+    "booking signal: Sweetwater Music Hall (+8)"
+   ]
+  },
+  {
    "city": "San Francisco",
    "date": "2027-01-02",
    "description": "Four Tet at Shed a at Pier 48 at 2027-01-02T20:00:00-0800",
@@ -298,23 +380,6 @@
    "why_rules": [
     "intimate room: Old First Church (+14)",
     "listed by a taste-aligned calendar (+6)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2026-12-24",
-   "description": "Thu, Dec 24",
-   "fingerprint": "fc05bf4e864e",
-   "id": "ev_8afcd9d76a0d",
-   "other_urls": [],
-   "rules_score": 37.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-24T00:00:00-08:00",
-   "title": "CLOSED - Merry Christmas",
-   "url": "https://blackcatsf.turntabletickets.com/shows/13611/2026-12-24",
-   "venue": "Black Cat SF",
-   "why_rules": [
-    "intimate room: Black Cat SF (+14)"
    ]
   },
   {
@@ -707,60 +772,6 @@
    "why_rules": [
     "intimate room: Bird & Beckett (+14)",
     "booking signal: Bird & Beckett (+8)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-01-30",
-   "description": "Ty Segall at The Chapel at 2027-01-30T20:30:00-0800",
-   "fingerprint": "6b74b6c09e75",
-   "id": "ev_c93307e1fca4",
-   "other_urls": [],
-   "rules_score": 42.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-30T20:30:00-08:00",
-   "title": "Ty Segall",
-   "url": "https://www.songkick.com/concerts/43465279-ty-segall-at-chapel",
-   "venue": "The Chapel",
-   "why_rules": [
-    "intimate room: The Chapel (+14)",
-    "booking signal: The Chapel (+8)"
-   ]
-  },
-  {
-   "city": "Albany",
-   "date": "2027-02-11",
-   "description": "with genre - indie pop, folk rock | IVY ROOM PRESENTS - LOUIZA's 40TH BIRTHDAY SHOW! | IVY ROOM PRESENTS THURSDAY FEBRUARY 11TH LOUIZA'S 40TH BIRTHDAY SHOW! — EGGCORN LOUIZA MIDHEAVEN — Doors 7pm / Show 7:30 pm ADVANCE TICKETS AVAILABLE — IVY ROOM 860 San Pablo Ave, Albany • 21+ — LOUIZA — Bay Area native LOUIZA is one of indie music's best rising pop singer-songwriters. She's released several alb",
-   "fingerprint": "e33345725f70",
-   "id": "ev_ef34027a21ba",
-   "other_urls": [],
-   "rules_score": 44.0,
-   "rules_tier": "inventory",
-   "start": "2027-02-11T19:30:00-08:00",
-   "title": "EGGCORN + LOUIZA + MIDHEAVEN",
-   "url": "https://tickets.venuepilot.com/e/eggcorn-louiza-midheaven-2027-02-11-ivy-room-albany-dddb8e",
-   "venue": "Ivy Room",
-   "why_rules": [
-    "roots_adjacent: folk (+10)",
-    "intimate room: Ivy Room (+14)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-01-30",
-   "description": "The Arcadian Wild at Café du Nord at 2027-01-30T21:00:00-0800",
-   "fingerprint": "23776021bbcf",
-   "id": "ev_f4c1b50630a5",
-   "other_urls": [],
-   "rules_score": 42.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-30T21:00:00-08:00",
-   "title": "The Arcadian Wild",
-   "url": "https://www.songkick.com/concerts/43452823-arcadian-wild-at-cafe-du-nord",
-   "venue": "Cafe du Nord",
-   "why_rules": [
-    "intimate room: Cafe du Nord (+14)",
-    "booking signal: Cafe du Nord (+8)"
    ]
   }
  ]
