@@ -457,6 +457,32 @@
    "Rhythm section not listed."
   ]
  },
+ "ev_0331367b0a59": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"Lynne Maes, rhythm guitar & vocals; Hank Maninger, lead guitar & vocals; Tim Wagar, bass guitar; Paul Revelli drums You're in for two sets in honky tonk heaven. Mainstays of the Bay Area Americana scene, and the Bird & Beckett bandstand, for nearly a decade, Nashville Honeymoon has traversed country, rockabilly, bluegrass, and pop across four albums, writing songs that uplift the tangled mess of d\"",
+    "url": "https://birdbeckett.com/event/nashville-honeymoon_2027-01-10/"
+   }
+  ],
+  "fingerprint": "42c7b0dac208",
+  "fit": 48,
+  "performers": [
+   {
+    "known_for": "Bay Area honky-tonk/Americana band, four albums (per listing)",
+    "name": "Nashville Honeymoon",
+    "significance": "local"
+   }
+  ],
+  "reason": "Nashville Honeymoon (Lynne Maes, Hank Maninger, Tim Wagar, Paul Revelli) are Bay Area honky-tonk mainstays who have played Bird & Beckett for nearly a decade, here for two sets on Sunday Jan 10. A friendly local country and rockabilly band in a lovely intimate SF room, but nothing about this date stands out.",
+  "researched_at": "2026-12-27T22:43:05+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "The rules flagged 'happy hour'; listing text captured is truncated."
+  ]
+ },
  "ev_03514e12754a": {
   "evidence": [
    {
@@ -1540,6 +1566,32 @@
    "Neither act identified; no description."
   ]
  },
+ "ev_0a7294afe03a": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: title 'Beppe Gambetta', venue 'Hillside Club', date 2027-02-20 (no description captured)",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "c63f4e4b4d50",
+  "fit": 62,
+  "performers": [
+   {
+    "known_for": "Italian flatpicking guitarist bridging bluegrass and Italian folk (background knowledge)",
+    "name": "Beppe Gambetta",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Beppe Gambetta plays the Hillside Club in Berkeley on Sat 20 Feb. (Background knowledge) The Genoese flatpicking guitarist bridges American bluegrass and old-time guitar with Italian folk song and has recorded with Dan Crary, Tony McManus and David Grisman's circle; a master acoustic player in a small Berkeley room.",
+  "researched_at": "2026-12-27T22:43:05+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Calendar line gives only the name; collaborators from background knowledge."
+  ]
+ },
  "ev_0ac28e4e30a8": {
   "evidence": [
    {
@@ -1943,6 +1995,32 @@
    "Ticket price for a benefit not known."
   ]
  },
+ "ev_0e16ae8a85e0": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: title 'Oakland Interfaith Gospel Choir', venue 'Freight & Salvage', date 2027-02-06 (no description captured)",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "d08775b2bb6c",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "Long-running Oakland community gospel choir (background knowledge)",
+    "name": "Oakland Interfaith Gospel Choir",
+    "significance": "local"
+   }
+  ],
+  "reason": "The Oakland Interfaith Gospel Choir plays the Freight on Sat 6 Feb. (Background knowledge) An Oakland institution for over three decades, a large, powerful community gospel choir with a strong live reputation; a warm hometown night rather than a rare one.",
+  "researched_at": "2026-12-27T22:43:05+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Calendar line gives only the name."
+  ]
+ },
  "ev_0e6e6b0f16fd": {
   "evidence": [
    {
@@ -2076,23 +2154,49 @@
     "url": "https://tickets.venuepilot.com/e/the-berkeley-bluegrass-barn-jam-2027-01-26-ashkenaz-music-dance-community-center-berkeley-41fe1e"
    }
   ],
-  "fingerprint": "5c3670016a9e",
+  "fingerprint": "22f4839e1931",
   "fit": 46,
   "performers": [
    {
-    "known_for": "Local bluegrass musician and jam host",
+    "known_for": "Local bluegrass musician and jam host (per listing)",
     "name": "Jasper Manning",
     "significance": "local"
    }
   ],
   "reason": "The Berkeley Bluegrass Barn Jam at Ashkenaz on Tue 26 Jan, hosted by local bluegrass player Jasper Manning, with an 8-9pm showcase set between open jams. The showcase band is not yet announced, so this is a pleasant community bluegrass night close to home rather than a must-see.",
-  "researched_at": "2026-12-18T22:43:44+00:00",
+  "researched_at": "2026-12-27T22:43:05+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "possible",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Showcase band not yet announced; worth rechecking once named."
+  ]
+ },
+ "ev_0ef6a207ab38": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"Parlor Tricks is: Eddie Scher, National resonator guitar; Melina Selverston, sultry vocals; Jeff Bruner, contrabass and Fabio Reis, drums: a self-styled \"industrial ragtime\" band, doing for syncopation what Led Zepplin did for the theremin and what Lady Gaga did for bubbles! Parlor Tricks is the world's first and foremost industrial ragtime band, scratching that hard to reach itch between Fats Wal\"",
+    "url": "https://birdbeckett.com/event/parlor-tricks-play-fats-waller/"
+   }
+  ],
+  "fingerprint": "83a4ff8ab515",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "Bay Area 'industrial ragtime' band (per listing)",
+    "name": "Parlor Tricks",
+    "significance": "local"
+   }
+  ],
+  "reason": "Parlor Tricks, a self-styled 'industrial ragtime' band (Eddie Scher on National resonator guitar, singer Melina Selverston, Jeff Bruner on contrabass, Fabio Reis on drums), play a Fats Waller program at Bird & Beckett on Sat 20 Mar. Quirky, roots-leaning early jazz in one of SF's most intimate rooms; fun rather than essential.",
+  "researched_at": "2026-12-27T22:43:05+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Performers not known to me beyond the listing."
   ]
  },
  "ev_0f1fdda1343e": {
@@ -3435,6 +3539,32 @@
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
+ "ev_1812d54713cf": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"Buy Tickets on Humanitix - Sarah Wilson's Fuse Quintet hosted by The Back Room. The Back Room, 1984 Bonita Ave, Berkeley, CA 94704, USA. Friday January 22nd 2027. Find event information.\"",
+    "url": "https://events.humanitix.com/sarah-wilson-fuse-quintet"
+   }
+  ],
+  "fingerprint": "ae02ef0e9a93",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "Bay Area jazz trumpeter and composer (background knowledge, uncertain)",
+    "name": "Sarah Wilson",
+    "significance": "local"
+   }
+  ],
+  "reason": "Sarah Wilson's Fuse Quintet at The Back Room in Berkeley on Fri 22 Jan. (Background knowledge, uncertain) Sarah Wilson is a Bay Area jazz trumpeter, singer and composer whose music blends jazz with folk and song forms; an intimate Berkeley room for original small-group jazz.",
+  "researched_at": "2026-12-27T22:43:05+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Identity of Sarah Wilson and the quintet lineup from background knowledge only; listing names no players."
+  ]
+ },
  "ev_1817daa5f806": {
   "evidence": [
    {
@@ -3801,12 +3931,12 @@
  "ev_1a5af03d39a6": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: title 'Crunk Witch', venue 'Little Hill Lounge', date 2027-01-24 (no description captured)",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: title 'Crunk Witch, Our Graves, LUST 4 BLOOD', venue 'Little Hill Lounge', date 2027-01-24 (no description captured)",
     "url": "https://littlehillelcerrito.com/events/"
    }
   ],
-  "fingerprint": "94d07701c6cc",
-  "fit": 25,
+  "fingerprint": "c9e1b42ebd0a",
+  "fit": 22,
   "performers": [
    {
     "known_for": "Electro-pop duo (background knowledge, uncertain)",
@@ -3814,8 +3944,8 @@
     "significance": "none"
    }
   ],
-  "reason": "Crunk Witch at Little Hill Lounge in El Cerrito. (Background knowledge, not certain: Crunk Witch is a husband-and-wife electro-pop duo.) Nothing points to his roots, jazz or hip-hop lanes.",
-  "researched_at": "2026-11-21T22:44:11+00:00",
+  "reason": "Crunk Witch, Our Graves and LUST 4 BLOOD at Little Hill Lounge in El Cerrito on Sun 24 Jan. (Background knowledge, not certain) Crunk Witch is an electro-pop duo and the other names read as goth or darkwave acts; nothing points to his roots, jazz or hip-hop lanes.",
+  "researched_at": "2026-12-27T22:43:05+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "low",
@@ -6217,6 +6347,32 @@
    "Recurring weekly listing; guests unnamed."
   ]
  },
+ "ev_29585fe7c771": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: title 'RUGBURN', venue 'Little Hill Lounge', date 2027-02-06 (no description captured)",
+    "url": "https://littlehillelcerrito.com/events/"
+   }
+  ],
+  "fingerprint": "5144661c599b",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Unidentified",
+    "name": "RUGBURN",
+    "significance": "none"
+   }
+  ],
+  "reason": "RUGBURN at Little Hill Lounge in El Cerrito on Sat 6 Feb. I cannot identify the act and no description was captured, so there is nothing to judge fit from.",
+  "researched_at": "2026-12-27T22:43:05+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No description captured; act unidentified. Needs the venue's listing to judge genre."
+  ]
+ },
  "ev_295f3925986e": {
   "evidence": [
    {
@@ -7550,6 +7706,33 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Recurring twice-monthly event."
+  ]
+ },
+ "ev_30c1f74f32d6": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: title 'Jim Malcolm Trio', venue 'Hillside Club', date 2027-02-11 (no description captured)",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "7c7402f2e790",
+  "fit": 52,
+  "performers": [
+   {
+    "known_for": "Scottish singer-songwriter, ex-Old Blind Dogs (background knowledge)",
+    "name": "Jim Malcolm",
+    "significance": "notable"
+   }
+  ],
+  "reason": "The Jim Malcolm Trio at the Hillside Club in Berkeley on Thu 11 Feb. (Background knowledge) Malcolm is a Scottish singer-songwriter and former lead singer of the Old Blind Dogs, known for Scots ballads and Burns songs; real traditional song in a lovely intimate room, though Scottish folk is adjacent to rather than inside his Appalachian core.",
+  "researched_at": "2026-12-27T22:43:05+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Trio lineup not named in the calendar line.",
+   "He also plays the Ugly Mug in Soquel on 9 Feb per the same calendar."
   ]
  },
  "ev_30c809f01b96": {
@@ -9080,6 +9263,33 @@
    "'Play' in title is a false theater match."
   ]
  },
+ "ev_3b5d9f0f7811": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"The Arcadian Wild - Make It Out Alive Tour\"",
+    "url": "http://www.prekindle.com/event/64966-the-arcadian-wild-make-it-out-alive-tour-felton"
+   }
+  ],
+  "fingerprint": "4612df73cf78",
+  "fit": 52,
+  "performers": [
+   {
+    "known_for": "Nashville progressive acoustic string band (background knowledge)",
+    "name": "The Arcadian Wild",
+    "significance": "notable"
+   }
+  ],
+  "reason": "The Arcadian Wild play Felton Music Hall on Fri 29 Jan on their Make It Out Alive Tour. (Background knowledge) A Nashville string band with fiddle, mandolin and guitar doing harmony-rich progressive acoustic folk; a real fit, but Felton is a long drive from Oakland and earlier research found them at Cafe du Nord in SF.",
+  "researched_at": "2026-12-27T22:43:05+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "The rules' 'seed artist: Common' match looks spurious (the word 'common', not the rapper).",
+   "Check whether a Bay Area date on this tour is closer."
+  ]
+ },
  "ev_3c39bef97e28": {
   "evidence": [
    {
@@ -9508,6 +9718,32 @@
   "tier": "low",
   "uncertainties": []
  },
+ "ev_3e786b28ba62": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"Moe's Alley presents Mark Hummel's Allstar Harmonica Blowout! Sunday, February 21, 2027 Doors: 3pm // Show: 4pm $40 in advance // $45 day of the show 21+ * No Refunds | All sales are final * Avoid scams! Only purchase tickets from moesalley.com or ticketweb.com * Tickets requested by email will be delivered 3 days prior to the event * Will Call tickets will be available at the door on the day of t\"",
+    "url": "https://moesalley.com/tm-event/mark-hummels-allstar-harmonica-blowout-2/"
+   }
+  ],
+  "fingerprint": "1f28846a1192",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "Veteran Bay Area blues harmonica player (background knowledge)",
+    "name": "Mark Hummel",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Mark Hummel's Allstar Harmonica Blowout at Moe's Alley in Santa Cruz on Sun 21 Feb, 4pm, $40 advance. (Background knowledge) Hummel is a veteran Bay Area blues harmonica bandleader whose Blowout tours bring several harp players together; a fun roots-adjacent afternoon, but blues harmonica is at the edge of his taste and Santa Cruz is a long drive.",
+  "researched_at": "2026-12-27T22:43:05+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Guest harmonica players not named in the captured text."
+  ]
+ },
  "ev_3e91a4603587": {
   "evidence": [
    {
@@ -9854,6 +10090,32 @@
    "Whether this is a full band reunion or a solo Thao show billed under the old name is unconfirmed.",
    "Performer background is from the researcher's prior knowledge, not verified against a fetched source this run.",
    "Date, venue and lineup not confirmed against a fetched primary page this run."
+  ]
+ },
+ "ev_4111c24e30e2": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"with Zydeco Night (Early Show) | Doors 6:30 | FREE dance Lesson 7pm | Show 7:30pm Save the date, this show is confirmed, more info coming soon! Tickets are available here: https://tickets.venuepilot.com/e/les-amis-zydeco-2027-01-28-ashkenaz-music-dance-community-center-berkeley-9c219e\"",
+    "url": "https://tickets.venuepilot.com/e/les-amis-zydeco-2027-01-28-ashkenaz-music-dance-community-center-berkeley-9c219e"
+   }
+  ],
+  "fingerprint": "2027a0ff6df1",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "Bay Area zydeco dance band (background knowledge, uncertain)",
+    "name": "Les Amis Zydeco",
+    "significance": "local"
+   }
+  ],
+  "reason": "Les Amis Zydeco play an early Zydeco Night at Ashkenaz on Thu 28 Jan, with a free dance lesson at 7 and the show at 7:30. A local zydeco dance band; joyful Louisiana roots music in a classic Berkeley dance hall, more a dance night than a listening show.",
+  "researched_at": "2026-12-27T22:43:05+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Band members not named; identified as local from background knowledge (uncertain)."
   ]
  },
  "ev_417877729e21": {
@@ -24843,6 +25105,26 @@
    "Performers are not named anywhere in the captured text."
   ]
  },
+ "ev_a1e6d6d79e00": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: title 'M 8pm: bluegrass/country jam, The Freight: 2020 Addison St, Berkeley', venue '', date 2027-02-22 (no description captured)",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "7869bdf0d4d7",
+  "fit": 20,
+  "performers": [],
+  "reason": "A Monday 8pm bluegrass/country jam at the Freight in Berkeley on 22 Feb. A participatory pickers' session, not a show.",
+  "researched_at": "2026-12-27T22:43:05+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Recurring jam; listing is a calendar line."
+  ]
+ },
  "ev_a1e7e0a99f9d": {
   "evidence": [
    {
@@ -25449,6 +25731,32 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Special guests unnamed.",
    "Recurring Sunday series."
+  ]
+ },
+ "ev_a495a003b907": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"MaMuse at The Freight at 2027-02-07\"",
+    "url": "https://www.songkick.com/concerts/43554689-mamuse-at-freight"
+   }
+  ],
+  "fingerprint": "110ff649b34a",
+  "fit": 40,
+  "performers": [
+   {
+    "known_for": "Bay Area harmony folk duo (background knowledge)",
+    "name": "MaMuse",
+    "significance": "local"
+   }
+  ],
+  "reason": "MaMuse play the Freight on Sun 7 Feb. (Background knowledge) MaMuse is the Bay Area duo of Sarah Nutting and Karisha Longaker, singing warm, uplifting harmony folk with a spiritual bent; gentle and heartfelt, but far from the old-time, outsider-folk or improvising edge he looks for.",
+  "researched_at": "2026-12-27T22:43:05+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Listing text is only the Songkick title; act identified from background knowledge."
   ]
  },
  "ev_a4b67109084c": {
@@ -27253,6 +27561,43 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "No description captured; genres unknown."
+  ]
+ },
+ "ev_aef9571ccc5f": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: title 'M 7pm: Nora Brown w/S.Coleman & H.L.Thompson, Kuumbwa: 320 Cedar, Santa Cruz', venue '', date 2027-01-11 (no description captured)",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "9e2a2eba41f4",
+  "fit": 82,
+  "performers": [
+   {
+    "known_for": "Old-time banjo player and singer, Jalopy Records (background knowledge)",
+    "name": "Nora Brown",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Brooklyn old-time fiddler (background knowledge)",
+    "name": "Stephanie Coleman",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Named on the calendar line",
+    "name": "Hannah Lee Thompson",
+    "significance": "none"
+   }
+  ],
+  "reason": "Banjo player and ballad singer Nora Brown and fiddler Stephanie Coleman play Kuumbwa Jazz in Santa Cruz on Mon 11 Jan, with Hannah Lee Thompson added. (Background knowledge) Brown is one of the most acclaimed young old-time players (Jalopy Records, Tiny Desk); this is a second listing of a show already researched, and the SF date the night before is the easier one from Oakland.",
+  "researched_at": "2026-12-27T22:43:05+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Same show as an earlier queue item from another source.",
+   "Check the SF date before driving to Santa Cruz."
   ]
  },
  "ev_af0b352e2dbc": {
@@ -29610,6 +29955,26 @@
    "Title appears truncated ('Bonafides Ban')."
   ]
  },
+ "ev_baea9cffa4fe": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: title 'Tablao Flamenco', venue 'The Back Room', date 2027-02-19 (no description captured)",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "84a43dee6ff5",
+  "fit": 40,
+  "performers": [],
+  "reason": "Tablao Flamenco at The Back Room in Berkeley on Fri 19 Feb. A traditional form in a good small room, and his partner likes dance, but no artists are named and flamenco is outside his core lanes.",
+  "researched_at": "2026-12-27T22:43:05+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Performers not named in the calendar line."
+  ]
+ },
  "ev_bb3d8bb69bfb": {
   "evidence": [
    {
@@ -31046,6 +31411,32 @@
    "Location may differ for this date per listing."
   ]
  },
+ "ev_c41d9986c2be": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: title 'Cris Williamson', venue 'Freight & Salvage', date 2027-01-10 (no description captured)",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "0bfb6f2b9be1",
+  "fit": 48,
+  "performers": [
+   {
+    "known_for": "Folk singer-songwriter, women's music pioneer (background knowledge)",
+    "name": "Cris Williamson",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Cris Williamson plays a Sunday 2pm matinee at the Freight on 10 Jan (also livestreamed). (Background knowledge) A women's music pioneer and Olivia Records co-founder; same artist as the Saturday night show, so pick whichever date suits.",
+  "researched_at": "2026-12-27T22:43:05+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Duplicate artist run with the Sat 9 Jan show."
+  ]
+ },
  "ev_c42d35ed177a": {
   "evidence": [
    {
@@ -32037,6 +32428,26 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "The listing URL carries a 2026-02-08 date while the event is dated 2027-02-08; the date may be stale."
+  ]
+ },
+ "ev_c8d9310592bf": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: title 'CLOSED', venue 'Little Hill Lounge', date 2027-01-01 (no description captured)",
+    "url": "https://littlehillelcerrito.com/events/"
+   }
+  ],
+  "fingerprint": "49eca8f79a1f",
+  "fit": 0,
+  "performers": [],
+  "reason": "'CLOSED' at Little Hill Lounge in El Cerrito on New Year's Day is a closure notice, not an event.",
+  "researched_at": "2026-12-27T22:43:05+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No description captured; title suggests the venue is closed that day."
   ]
  },
  "ev_c8e3379b3dbc": {
@@ -33156,6 +33567,32 @@
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
+ "ev_d1b418412a26": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: title 'Cris Williamson', venue 'Freight & Salvage', date 2027-01-09 (no description captured)",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "4bc2c5d16f86",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "Folk singer-songwriter, women's music pioneer (background knowledge)",
+    "name": "Cris Williamson",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Cris Williamson plays the Freight on Sat 9 Jan. (Background knowledge) She co-founded Olivia Records and her 1975 album The Changer and the Changed is a landmark of the women's music movement; a countercultural folk pioneer in an intimate room, though her gentle singer-songwriter style is not his core.",
+  "researched_at": "2026-12-27T22:43:05+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "A second Freight show (Sun 10 Jan, 2pm, with livestream) is also listed."
+  ]
+ },
  "ev_d1fa44c1f1dc": {
   "evidence": [
    {
@@ -33181,6 +33618,26 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Time and price unknown.",
    "Program content inferred from the title and background knowledge."
+  ]
+ },
+ "ev_d2071f67e6fe": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: title 'Love Songs for the Soul', venue 'The Back Room', date 2027-02-13 (no description captured)",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "29c0c2ce64bc",
+  "fit": 35,
+  "performers": [],
+  "reason": "Love Songs for the Soul at The Back Room in Berkeley on Sat 13 Feb. The title reads like a Valentine's program, but no performers or genre are named, so fit cannot be judged.",
+  "researched_at": "2026-12-27T22:43:05+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Performers and genre missing; needs the Back Room listing."
   ]
  },
  "ev_d20c90ab0338": {
@@ -35898,6 +36355,32 @@
    "Listing description is truncated."
   ]
  },
+ "ev_e03c9c289795": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: title 'Muriel Anderson', venue 'Hillside Club', date 2027-01-23 (no description captured)",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "1c3db19ac858",
+  "fit": 46,
+  "performers": [
+   {
+    "known_for": "Fingerstyle and harp-guitar player (background knowledge)",
+    "name": "Muriel Anderson",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Muriel Anderson at the Hillside Club in Berkeley on Sat 23 Jan. (Background knowledge) She is a fingerstyle and harp-guitar virtuoso, the first woman to win the National Fingerpicking Guitar Championship and host of the All Star Guitar Night; superb playing in a small room, though a guitar showcase is not his usual draw.",
+  "researched_at": "2026-12-27T22:43:05+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Performer identified from background knowledge; calendar line gives only the name."
+  ]
+ },
  "ev_e07b442e25ef": {
   "evidence": [
    {
@@ -36727,6 +37210,32 @@
   "tier": "strong",
   "uncertainties": []
  },
+ "ev_e5a7ddc873b6": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: title 'James Keelaghan', venue 'Sweetwater Music Hall', date 2027-03-07 (no description captured)",
+    "url": "https://sweetwatermusichall.org/event/james-keelaghan/sweetwater-music-hall/mill-valley-california/"
+   }
+  ],
+  "fingerprint": "3f2c8b37f7f6",
+  "fit": 46,
+  "performers": [
+   {
+    "known_for": "Canadian folk singer-songwriter (background knowledge)",
+    "name": "James Keelaghan",
+    "significance": "notable"
+   }
+  ],
+  "reason": "James Keelaghan plays Sweetwater Music Hall in Mill Valley on Sun 7 Mar. (Background knowledge) A Juno-winning Canadian folk singer-songwriter known for story songs drawn from history; fine craft, but contemporary singer-songwriter folk is outside his old-time and outsider core, and Mill Valley is a drive.",
+  "researched_at": "2026-12-27T22:43:05+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No description captured; identified from background knowledge."
+  ]
+ },
  "ev_e5eb3f84ece0": {
   "evidence": [
    {
@@ -37113,6 +37622,26 @@
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
+ "ev_e8a0991cd493": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: title 'HOOT! Dedicated songs', venue 'Hillside Club', date 2027-01-12 (no description captured)",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "ddc2f0e9a29a",
+  "fit": 30,
+  "performers": [],
+  "reason": "HOOT! Dedicated songs at the Hillside Club in Berkeley on Tue 12 Jan. (Background knowledge, uncertain) HOOT! appears to be a local folk singalong series, so this is a community song evening rather than a concert; performers are not named.",
+  "researched_at": "2026-12-27T22:43:05+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Format inferred; the same series appears on other January dates at other Berkeley addresses."
+  ]
+ },
  "ev_e8baac679bee": {
   "evidence": [
    {
@@ -37430,6 +37959,32 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "I do not know Blue Blossom beyond the listing's praise.",
    "Price not in captured text."
+  ]
+ },
+ "ev_eae8a460e6dc": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: title 'Janam', venue 'Hillside Club', date 2027-01-28 (no description captured)",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "7bbbdfff5463",
+  "fit": 40,
+  "performers": [
+   {
+    "known_for": "Possibly a Bay Area Balkan/Eastern folk ensemble (background knowledge, uncertain)",
+    "name": "Janam",
+    "significance": "local"
+   }
+  ],
+  "reason": "Janam at the Hillside Club in Berkeley on Thu 28 Jan. (Background knowledge, uncertain) Janam may be a Bay Area ensemble playing Balkan and Eastern Mediterranean folk song, which could be a nice traditional-music night, but I cannot confirm who they are from the calendar line alone.",
+  "researched_at": "2026-12-27T22:43:05+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Act identity and genre unconfirmed; needs the Hillside Club listing."
   ]
  },
  "ev_eb0de3a7d07b": {
@@ -38861,6 +39416,32 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Openers not listed."
+  ]
+ },
+ "ev_f56b9b10ed02": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: \"Brandy Clark: Take Flight World Tour\"",
+    "url": "http://www.prekindle.com/event/98341-brandy-clark-take-flight-world-tour-felton"
+   }
+  ],
+  "fingerprint": "857b5ab10ab3",
+  "fit": 46,
+  "performers": [
+   {
+    "known_for": "Grammy-winning country singer-songwriter (background knowledge)",
+    "name": "Brandy Clark",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Brandy Clark plays Felton Music Hall on Sun 24 Jan on her Take Flight World Tour. (Background knowledge) A Grammy-winning country songwriter who co-wrote the Tony-nominated musical Shucked; smart contemporary country that his musical-loving partner might enjoy, but Felton is far from Oakland.",
+  "researched_at": "2026-12-27T22:43:05+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No description beyond the tour name."
   ]
  },
  "ev_f5b633f9aef7": {
