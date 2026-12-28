@@ -1003,6 +1003,32 @@
    "Format inferred from title."
   ]
  },
+ "ev_05dd1cf154d2": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Rancho Nicasio listing: \"Dinner and A Show with KEYSTONE REVISITED Keystone Revisited was bought together because of the huge demand from fans to hear more music from the originators of the so-called 'Jam Band.' When Merl Saunders and Jerry Garcia got together it was pure magic.\"",
+    "url": "https://ranchonicasio.com/event/keystone-revisited-featuring-the-music-of-jerry-garcia-and-merl-saunders-2/"
+   }
+  ],
+  "fingerprint": "775798c39f89",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Garcia/Saunders tribute band (from listing)",
+    "name": "Keystone Revisited",
+    "significance": "local"
+   }
+  ],
+  "reason": "Keystone Revisited, a dinner-show tribute to the Jerry Garcia and Merl Saunders bands, at Rancho Nicasio on Friday 19 February. It is a tribute act, which he generally skips, though the Garcia/Saunders repertoire is countercultural Bay Area history.",
+  "researched_at": "2026-12-28T22:43:27+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Lineup not captured; if it includes original Saunders/Garcia alumni the fit would rise."
+  ]
+ },
  "ev_0622a565b20b": {
   "evidence": [
    {
@@ -5756,6 +5782,31 @@
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
+ "ev_25343b9d5ba6": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: SFFMC community folk calendar entry: \"Steve Poltz\", 2027-02-04T20:00, venue \"The Freight\", 2020 Addison St, Berkeley.",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "d1dc0be092f3",
+  "fit": 55,
+  "performers": [
+   {
+    "known_for": "Songwriter and raconteur, ex-Rugburns (background knowledge)",
+    "name": "Steve Poltz",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Steve Poltz plays the Freight in Berkeley on Thursday 4 February. (Background knowledge: a beloved live performer, part storyteller, part wild acoustic guitarist, ex-Rugburns, who co-wrote Jewel's \"You Were Meant for Me\" and has lately worked with bluegrass and roots players.) Reliably entertaining, though more singer-songwriter than the traditions he chases most.",
+  "researched_at": "2026-12-28T22:43:27+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_256a7cfabe65": {
   "evidence": [
    {
@@ -6221,6 +6272,36 @@
    "Kuumbwa event page could not be fetched (permission not granted), so date, time, price and touring band are unconfirmed from the primary source.",
    "Touring band for this date unknown; album personnel likely not all touring (inference).",
    "She also has a Nov 20 date at Bankhead Theater, Livermore per a resale listing."
+  ]
+ },
+ "ev_28a4755d3a32": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: SFFMC community folk calendar entry: \"Tuck and Patti\", 2027-01-15T19:00, venue \"The Freight\", 2020 Addison St, Berkeley.",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "a5d40e574e96",
+  "fit": 58,
+  "performers": [
+   {
+    "known_for": "Virtuoso jazz fingerstyle guitarist (background knowledge)",
+    "name": "Tuck Andress",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Jazz/soul vocalist (background knowledge)",
+    "name": "Patti Cathcart",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Tuck and Patti, the Bay Area guitar-and-voice jazz duo, play the Freight on Friday 15 January. (Background knowledge: Tuck Andress is a virtuosic solo jazz guitarist and Patti Cathcart a soulful singer; married duo with a long Windham Hill catalog.) Intimate and warm rather than adventurous improvisation, but a classy local institution in a great room.",
+  "researched_at": "2026-12-28T22:43:27+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_28b7456baa46": {
@@ -9105,6 +9186,31 @@
    "No background knowledge of the band beyond the listing."
   ]
  },
+ "ev_3ac545b770cb": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: SFFMC community folk calendar entry: \"John McCutcheon\", 2027-01-21T19:00, venue \"The Freight\", 2020 Addison St, Berkeley.",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "4fb43789ed26",
+  "fit": 70,
+  "performers": [
+   {
+    "known_for": "Folk singer, hammered dulcimer, Appalachian-rooted (background knowledge)",
+    "name": "John McCutcheon",
+    "significance": "notable"
+   }
+  ],
+  "reason": "John McCutcheon plays the Freight in Berkeley on Thursday 21 January. (Background knowledge: a hammered-dulcimer and multi-instrumental folk veteran who apprenticed with Appalachian tradition bearers in the 1970s, a strong storyteller and labor-song writer with several Grammy nominations.) Real old-time lineage in an ideal room; earnest rather than freaky, but squarely in his roots lane.",
+  "researched_at": "2026-12-28T22:43:27+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_3af054fcf565": {
   "evidence": [
    {
@@ -11820,6 +11926,32 @@
    "Likely Miner Auditorium, larger than his ideal room."
   ]
  },
+ "ev_4ec6331dffca": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: SFFMC community folk calendar entry: \"John McCutcheon\", 2027-01-22T20:00, venue \"Felton Music Hall\", 6275 Hwy 9, Felton.",
+    "url": "http://www.prekindle.com/event/91265-john-mccutcheon-felton"
+   }
+  ],
+  "fingerprint": "3b69348ecda9",
+  "fit": 55,
+  "performers": [
+   {
+    "known_for": "Folk singer, hammered dulcimer, Appalachian-rooted (background knowledge)",
+    "name": "John McCutcheon",
+    "significance": "notable"
+   }
+  ],
+  "reason": "John McCutcheon at Felton Music Hall, the night after his Freight show. (Background knowledge: veteran folk singer and hammered-dulcimer master who learned from Appalachian tradition bearers, with several Grammy nominations.) The Berkeley date on 21 January is the same artist much closer to home.",
+  "researched_at": "2026-12-28T22:43:27+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Felton is far from Oakland; Freight date the night before."
+  ]
+ },
  "ev_4f1fa780a91b": {
   "evidence": [
    {
@@ -12666,6 +12798,33 @@
    "I do not recognize the performer; judged from the listing text only."
   ]
  },
+ "ev_54173a0ce580": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: SFFMC community folk calendar entry: \"W 6:30pm: Greensky Bluegrass, Golden State: 417 Alvarado, Monterey\", 2027-01-20.",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "8a2ad047c9a6",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "Progressive/jam bluegrass band (background knowledge)",
+    "name": "Greensky Bluegrass",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Greensky Bluegrass at the Golden State Theatre in Monterey on Wednesday 20 January. (Background knowledge: Michigan jamgrass band, a seed artist.) The Oakland Fox show on 16 January is the obvious choice; this one only matters if that sells out.",
+  "researched_at": "2026-12-28T22:43:27+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Monterey is about two hours from Oakland.",
+   "Venue parsed from the title; the venue field is empty."
+  ]
+ },
  "ev_543df6664a52": {
   "evidence": [
    {
@@ -13038,6 +13197,31 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "No description, cast or run length in the captured text.",
    "Playwright and company not recognized (background knowledge)."
+  ]
+ },
+ "ev_56579d4b3f3a": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Collector listing: \"MaMuse\" at Felton Music Hall, 2027-02-13; SFFMC capture also lists MaMuse at The Freight, 2027-02-07T19:00.",
+    "url": "http://www.prekindle.com/event/46677-mamuse-felton"
+   }
+  ],
+  "fingerprint": "d52026ca0dc7",
+  "fit": 42,
+  "performers": [
+   {
+    "known_for": "Northern California harmony-folk duo (background knowledge)",
+    "name": "MaMuse",
+    "significance": "local"
+   }
+  ],
+  "reason": "MaMuse, a Northern California women's harmony folk duo, at Felton Music Hall on Saturday 13 February. (Background knowledge: gentle, spiritual harmony-folk songwriting.) Pleasant but not his core, and Felton is far; they also play the Freight on 7 February.",
+  "researched_at": "2026-12-28T22:43:27+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_5666244df3ae": {
@@ -15421,6 +15605,31 @@
    "Their January 2026 Kuumbwa date sold out per earlier research; buy early."
   ]
  },
+ "ev_635169280027": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: SFFMC community folk calendar entry: \"Brandy Clark\" at The Freight (queue date 2027-01-28); capture also lists her at Golden State Monterey on 2027-01-23 and Felton Music Hall on 2027-01-24.",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "302e2d51d968",
+  "fit": 62,
+  "performers": [
+   {
+    "known_for": "Country songwriter; co-wrote the musical Shucked (background knowledge)",
+    "name": "Brandy Clark",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Brandy Clark plays the Freight in Berkeley on Thursday 28 January. (Background knowledge: Grammy-winning country songwriter known for sharp, literate story songs, and co-writer of the Tony-nominated Broadway musical Shucked, which may interest his partner.) Excellent songwriting in a small room, though more Nashville than old-time.",
+  "researched_at": "2026-12-28T22:43:27+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_63b1c75e548f": {
   "evidence": [
    {
@@ -17321,6 +17530,33 @@
    "How much Chambers sings is not stated."
   ]
  },
+ "ev_7019c5334893": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: SFFMC community folk calendar entry: \"Steve Poltz\" listed at Felton Music Hall; queue date 2027-02-06 (collector listing text: \"Steve Poltz\").",
+    "url": "http://www.prekindle.com/event/17224-steve-poltz-felton"
+   }
+  ],
+  "fingerprint": "68d10634b73b",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "Songwriter and raconteur, ex-Rugburns (background knowledge)",
+    "name": "Steve Poltz",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Steve Poltz at Felton Music Hall, two days after his Freight show. (Background knowledge: a famously funny, unpredictable songwriter, ex-Rugburns, co-writer of Jewel's \"You Were Meant for Me\", now Nashville-based with recent roots and bluegrass-leaning records.) Same tour plays Berkeley on 4 February, which is the easier pick.",
+  "researched_at": "2026-12-28T22:43:27+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Felton is far from Oakland; Berkeley date on 4 February is the same tour.",
+   "SFFMC capture also lists Poltz at HopMonk Sebastopol on 5 February; the Felton date is from the prekindle listing."
+  ]
+ },
  "ev_7041a96cd45e": {
   "evidence": [
    {
@@ -19001,6 +19237,36 @@
    "Not a performance."
   ]
  },
+ "ev_78fe876e0793": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: SFFMC community folk calendar entry: \"Fred Tackett & Scott Sharrard\", 2027-02-05T20:00, venue \"The Freight\", 2020 Addison St, Berkeley.",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "79d8c17ebb42",
+  "fit": 52,
+  "performers": [
+   {
+    "known_for": "Little Feat guitarist and mandolinist (background knowledge)",
+    "name": "Fred Tackett",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Little Feat guitarist, ex-Gregg Allman band (background knowledge)",
+    "name": "Scott Sharrard",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Little Feat guitarists Fred Tackett and Scott Sharrard play a duo set at the Freight on Friday 5 February. (Background knowledge: Tackett has been in Little Feat since the late 1980s and played on many classic LA sessions; Sharrard was Gregg Allman's musical director before joining Little Feat.) Tasteful Americana players, more roots-rock than his core traditions.",
+  "researched_at": "2026-12-28T22:43:27+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_79245f3e578d": {
   "evidence": [
    {
@@ -19315,6 +19581,36 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Listing says 'details tba'; title now says quartet while the URL slug says trio; sidemen not named."
+  ]
+ },
+ "ev_7b2ed855c511": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: SFFMC community folk calendar entry: \"Keola Beamer & Henry Kapono\", 2027-01-29T20:00, venue \"The Freight\", 2020 Addison St, Berkeley.",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "f05c8eb167ec",
+  "fit": 62,
+  "performers": [
+   {
+    "known_for": "Hawaiian slack-key guitarist and composer (background knowledge)",
+    "name": "Keola Beamer",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Hawaiian singer-songwriter, Cecilio & Kapono (background knowledge)",
+    "name": "Henry Kapono",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Hawaiian slack-key guitarist Keola Beamer and singer Henry Kapono share the Freight stage on Friday 29 January. (Background knowledge: Beamer is a key figure in the 1970s Hawaiian Renaissance and slack-key tradition; Kapono is half of the classic duo Cecilio & Kapono.) An unusual traditional pairing that fits his love of living folk traditions, if a gentler night.",
+  "researched_at": "2026-12-28T22:43:27+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_7b37e6dfb946": {
@@ -20590,6 +20886,32 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Band members and style not stated in the listing; identification is background knowledge."
+  ]
+ },
+ "ev_81ac82b7b89f": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: SFFMC community folk calendar entry: \"Joseph Tawadros: The Art of the Oud\", 2027-01-30T20:00, venue \"The Freight\", 2020 Addison St, Berkeley.",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "2ddd02c81db8",
+  "fit": 66,
+  "performers": [
+   {
+    "known_for": "Oud virtuoso, ARIA winner (background knowledge)",
+    "name": "Joseph Tawadros",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Oud virtuoso Joseph Tawadros plays the Freight in Berkeley on Saturday 30 January. (Background knowledge: Egyptian-born Australian oud player with multiple ARIA awards who has recorded with jazz greats such as Jack DeJohnette and John Abercrombie.) A world-class instrumentalist with real improvising chops in an intimate room; a good adventurous pick.",
+  "researched_at": "2026-12-28T22:43:27+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Solo or with his brother James on percussion not stated."
   ]
  },
  "ev_81ff9def79ca": {
@@ -22612,6 +22934,41 @@
    "Marin Bluegrass Sessions format and performers not listed."
   ]
  },
+ "ev_8d7fcd88cd5b": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Kuumbwa listing: \"Keith Putney Productions presents The Beatles' \\\"Abbey Road\\\" and the Best of The Rolling Stones' \\\"Hot Rocks.\\\" The all-star cast includes Bernard Fowler (Rolling Stones' touring band); John Jorgenson (Elton John Band and Desert Rose Band); Laurence Juber (Paul McCartney and Wings)...\"",
+    "url": "https://www.kuumbwajazz.org/calendar/the-beatles-abbey-road-live-best-of-the-rolling-stones-hot-rocks/"
+   }
+  ],
+  "fingerprint": "b5842c9769a1",
+  "fit": 15,
+  "performers": [
+   {
+    "known_for": "Rolling Stones touring vocalist (from listing)",
+    "name": "Bernard Fowler",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Guitarist, Desert Rose Band (from listing)",
+    "name": "John Jorgenson",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Guitarist, Wings (from listing)",
+    "name": "Laurence Juber",
+    "significance": "notable"
+   }
+  ],
+  "reason": "A Beatles \"Abbey Road\" and Rolling Stones \"Hot Rocks\" tribute revue at Kuumbwa Jazz in Santa Cruz. Strong session players (Bernard Fowler, John Jorgenson, Laurence Juber), but it is a covers show, which he avoids.",
+  "researched_at": "2026-12-28T22:43:27+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_8da24febc8d4": {
   "evidence": [
    {
@@ -23492,6 +23849,32 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Herak/Bulatkin not recognized; only Binney is known to me.",
    "Set times and ticket price not captured."
+  ]
+ },
+ "ev_952e0f4d0255": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Chapel listing: title \"Pete Floyd\", description \"An Evening With\".",
+    "url": "https://wl.seetickets.us/event/pete-floyd/698706?afflky=TheChapel"
+   }
+  ],
+  "fingerprint": "64313304f1cf",
+  "fit": 40,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Pete Floyd",
+    "significance": "none"
+   }
+  ],
+  "reason": "\"An Evening With\" Pete Floyd at the Chapel in San Francisco on Saturday 23 January. I cannot confidently identify this performer from the name alone and the listing has no description, so fit is unresolved.",
+  "researched_at": "2026-12-28T22:43:27+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Performer identity and genre unknown."
   ]
  },
  "ev_954539cf75b5": {
@@ -24517,6 +24900,33 @@
    "Performer identity and genre not established.",
    "Event is on the day of research.",
    "Primary event page not reachable this run; date, venue and lineup taken from the radar's captured listing text."
+  ]
+ },
+ "ev_9c72150b4218": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: SFFMC community folk calendar entry: \"Greensky Bluegrass\", 2027-01-16T19:30, venue \"Fox\", 1807 Telegraph, Oakland.",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "31088f05fba3",
+  "fit": 74,
+  "performers": [
+   {
+    "known_for": "Progressive/jam bluegrass band from Michigan (background knowledge)",
+    "name": "Greensky Bluegrass",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Greensky Bluegrass, a seed artist, headlines the Fox Theater in Oakland on Saturday 16 January. (Background knowledge: Michigan progressive bluegrass band with dobro, banjo and mandolin and long jam-heavy sets; one of the biggest names in jamgrass.) A large room rather than an intimate one, but it is a seed artist ten minutes from home.",
+  "researched_at": "2026-12-28T22:43:27+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Could be a multi-night run; other nights not captured.",
+   "Opener not listed."
   ]
  },
  "ev_9c780abb7278": {
@@ -26753,6 +27163,31 @@
    "Listing says 9pm, price $33.40; the radar date shows midnight, so exact night (Nov 13 vs 14) should be checked."
   ]
  },
+ "ev_a93510954c99": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: JamBase listing: \"Willy Porter at Hopmonk Tavern Novato on Jan 10, 2027\"; SFFMC capture: \"Willy Porter\", 2027-01-10T15:00, HopMonk, 224 Vintage Way, Novato.",
+    "url": "https://www.jambase.com/show/willy-porter-hopmonk-tavern-novato-20270110"
+   }
+  ],
+  "fingerprint": "1c8b8d6bb0fa",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "Acoustic guitarist and singer-songwriter (background knowledge)",
+    "name": "Willy Porter",
+    "significance": "local"
+   }
+  ],
+  "reason": "Willy Porter plays a Sunday 3pm show at HopMonk Novato on 10 January. (Background knowledge: Wisconsin singer-songwriter known for percussive, virtuosic acoustic guitar.) Solid craft, but not close to his core traditions, and Novato is a drive.",
+  "researched_at": "2026-12-28T22:43:27+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_a9725458c9b2": {
   "evidence": [
    {
@@ -28257,6 +28692,25 @@
    "Event is on 7 Nov 2026, the day of this run."
   ]
  },
+ "ev_b22afd3e3b54": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Ivy Room listing: \"We are closed tonight for a private party.\"",
+    "url": "https://ivyroom.com/"
+   }
+  ],
+  "fingerprint": "95734d6c1590",
+  "fit": 0,
+  "performers": [],
+  "reason": "Not a show: the Ivy Room is closed on 2 January for a private party.",
+  "researched_at": "2026-12-28T22:43:27+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_b27acaec05ab": {
   "evidence": [
    {
@@ -28281,6 +28735,32 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "No description captured."
+  ]
+ },
+ "ev_b281274e431c": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: SFFMC community folk calendar entry: \"Skerryvore\", 2027-02-04T20:00, venue \"Felton Music Hall\", 6275 Hwy 9, Felton.",
+    "url": "http://www.prekindle.com/event/47878-skerryvore-felton"
+   }
+  ],
+  "fingerprint": "176f18c6e0de",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "Scottish Celtic-rock band with bagpipes and fiddle (background knowledge)",
+    "name": "Skerryvore",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Skerryvore at Felton Music Hall in the Santa Cruz mountains, two days after their Freight date. (Background knowledge: Scottish band that blends pipes, fiddle and accordion with rock drive; more Celtic-rock party than traditional session.) The Berkeley show on 2 February is the far easier one for Oakland.",
+  "researched_at": "2026-12-28T22:43:27+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Felton is about 90 minutes from Oakland; same tour plays the Freight on 2 February."
   ]
  },
  "ev_b2904b39647e": {
@@ -30045,6 +30525,31 @@
    "Primary event page not reachable this run; date, venue and lineup taken from the radar's captured listing text."
   ]
  },
+ "ev_bbb87abe90b7": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: SFFMC community folk calendar entry: \"Skerryvore\", 2027-02-02T20:00, venue \"The Freight\", 2020 Addison St, Berkeley.",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "9ead10ae492e",
+  "fit": 52,
+  "performers": [
+   {
+    "known_for": "Scottish Celtic-rock band with bagpipes and fiddle (background knowledge)",
+    "name": "Skerryvore",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Skerryvore, the Scottish pipes-and-fiddle band, plays the Freight in Berkeley on Tuesday 2 February. (Background knowledge: they fuse traditional Scottish tunes with rock arrangements; energetic and polished, but closer to Celtic rock than to a traditional fiddle session.) A fun night if he wants volume, not a must.",
+  "researched_at": "2026-12-28T22:43:27+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_bbcee6f4f3ae": {
   "evidence": [
    {
@@ -31543,6 +32048,37 @@
    "Opener not listed."
   ]
  },
+ "ev_c4d007731e9f": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Bird & Beckett listing: \"Power of Flight / Larry Morales – \\\"Lone Ranger Christian\\\" album debut\", description \"details tba\".",
+    "url": "https://birdbeckett.com/event/power-of-flight-larry-morales-lone-ranger-christian-album-debut/"
+   }
+  ],
+  "fingerprint": "946a82e55e9f",
+  "fit": 45,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Power of Flight",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Larry Morales",
+    "significance": "none"
+   }
+  ],
+  "reason": "An album-debut show at Bird & Beckett for Power of Flight and Larry Morales's \"Lone Ranger Christian\" on Thursday 11 March. I do not recognize the act and the listing says only \"details tba\", so the genre is unresolved; Bird & Beckett usually books jazz and poetry.",
+  "researched_at": "2026-12-28T22:43:27+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Genre, lineup and whether this is jazz are unknown until details are posted."
+  ]
+ },
  "ev_c500b402c10f": {
   "evidence": [
    {
@@ -32123,6 +32659,31 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Event is today (8 Nov), so likely too late regardless."
+  ]
+ },
+ "ev_c81389ef9147": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Bird & Beckett listing: \"In this warm, funny, and deeply honest memoir-and-guide, Dr. Laurie Vázquez Scolari names the \\\"fog machines\\\"...\"",
+    "url": "https://birdbeckett.com/event/laurie-scolari-free-inside-at-work-reclaiming-joy-at-work/"
+   }
+  ],
+  "fingerprint": "001ae9f956af",
+  "fit": 5,
+  "performers": [
+   {
+    "known_for": "Author of a workplace memoir-and-guide (from listing)",
+    "name": "Laurie Vázquez Scolari",
+    "significance": "none"
+   }
+  ],
+  "reason": "A self-help book talk at Bird & Beckett by Dr. Laurie Vázquez Scolari about workplace stress. Not music or theater, so outside his interests.",
+  "researched_at": "2026-12-28T22:43:27+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_c827b8bb62d6": {
@@ -33934,6 +34495,37 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Identity not confirmed from the listing; it is almost certainly not the Beach Boys' Mike Love at this small room."
+  ]
+ },
+ "ev_d3eaca2f81d9": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Little Hill Lounge listing title \"Dadimé, Fester the Stoic\", date 2027-05-01 (no description captured).",
+    "url": "https://littlehillelcerrito.com/events/"
+   }
+  ],
+  "fingerprint": "13c5fcfa880a",
+  "fit": 40,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Dadimé",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Fester the Stoic",
+    "significance": "none"
+   }
+  ],
+  "reason": "Dadimé and Fester the Stoic at Little Hill Lounge in El Cerrito on Saturday 1 May. I do not recognize either act and the listing carries no description, so genre and fit are unresolved.",
+  "researched_at": "2026-12-28T22:43:27+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Genre and lineup unknown; needs a look at the venue page."
   ]
  },
  "ev_d3fb91ef9bd8": {
@@ -37771,6 +38363,32 @@
    "The rules score boosted 'beckett' as a theater term; that match is spurious."
   ]
  },
+ "ev_e96c6460c121": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Songkick listing: \"Winona Fighter at The Independent at 2027-01-31T20:00:00-0800\".",
+    "url": "https://www.songkick.com/concerts/43456065-winona-fighter-at-independent"
+   }
+  ],
+  "fingerprint": "d627743b700e",
+  "fit": 20,
+  "performers": [
+   {
+    "known_for": "Nashville punk band (background knowledge)",
+    "name": "Winona Fighter",
+    "significance": "local"
+   }
+  ],
+  "reason": "Winona Fighter at the Independent in San Francisco on Sunday 31 January. (Background knowledge: a young Nashville punk/pop-punk band.) Loud guitar punk is outside his roots, jazz, hip-hop and theater interests.",
+  "researched_at": "2026-12-28T22:43:27+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Identification of the band from background knowledge only."
+  ]
+ },
  "ev_e97bcf678aa8": {
   "evidence": [
    {
@@ -40250,6 +40868,32 @@
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
+ "ev_f9637ed825b2": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: SFFMC community folk calendar entry: \"Leyla McCalla\", 2027-03-04T20:00, venue \"The Freight\", 2020 Addison St, Berkeley.",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "bf6f681219e6",
+  "fit": 85,
+  "performers": [
+   {
+    "known_for": "Cellist/banjoist/singer; ex-Carolina Chocolate Drops, Our Native Daughters (background knowledge)",
+    "name": "Leyla McCalla",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Leyla McCalla, a seed artist, plays the Freight in Berkeley on Thursday 4 March. (Background knowledge: Haitian-American cellist, banjo player and singer, a former Carolina Chocolate Drops member and part of Our Native Daughters with Rhiannon Giddens, whose records mix Creole, Haitian and old-time traditions.) A deeply rooted, emotionally compelling artist in his favorite intimate room; worth booking early.",
+  "researched_at": "2026-12-28T22:43:27+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Solo or band configuration not stated in the listing."
+  ]
+ },
  "ev_f9f54b16587f": {
   "evidence": [
    {
@@ -40701,6 +41345,31 @@
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_fcd0a428a8e3": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: SFFMC community folk calendar entry: \"Marty O'Reilly\", 2027-02-06T20:30, venue \"The Chapel\", 777 Valencia, SF.",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "a19e2cc686ed",
+  "fit": 48,
+  "performers": [
+   {
+    "known_for": "Santa Cruz blues/roots singer and guitarist (background knowledge)",
+    "name": "Marty O'Reilly",
+    "significance": "local"
+   }
+  ],
+  "reason": "Marty O'Reilly plays the Chapel in San Francisco on Saturday 6 February. (Background knowledge: Santa Cruz singer and slide guitarist, often with his Old Soul Orchestra, mixing delta blues, folk and soul.) A strong local roots performer, but not a must-see.",
+  "researched_at": "2026-12-28T22:43:27+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
