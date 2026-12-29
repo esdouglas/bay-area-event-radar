@@ -777,6 +777,36 @@
    "Shana Morrison (Van Morrison's daughter, background knowledge) role on the bill unclear."
   ]
  },
+ "ev_04bf5f2f588f": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchke | The Lemon Twigs at Moe's Alley at 2026-12-30T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43472032-lemon-twigs-at-moes-alley"
+   }
+  ],
+  "fingerprint": "29829c221047",
+  "fit": 38,
+  "performers": [
+   {
+    "known_for": "Long Island power-pop brothers, 4AD/Captured Tracks (background knowledge)",
+    "name": "The Lemon Twigs",
+    "significance": "notable"
+   },
+   {
+    "known_for": "NYC girl-group revival band produced by the Lemon Twigs (background knowledge, uncertain)",
+    "name": "Tchotchke",
+    "significance": "local"
+   }
+  ],
+  "reason": "The Lemon Twigs play Moe's Alley in Santa Cruz on Wed 30 Dec, presented by folkYEAH! with Tchotchke. (Background knowledge) The D'Addario brothers make ornate 60s and 70s style power-pop; well loved, but pop revivalism and a Santa Cruz trip put it outside his usual targets.",
+  "researched_at": "2026-12-29T22:42:48+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_04ec9e997644": {
   "evidence": [
    {
@@ -3266,6 +3296,32 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Recurring jam, not a performance."
+  ]
+ },
+ "ev_16edf672f7d2": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Rob Marsh & The Martians",
+    "url": "https://littlehillelcerrito.com/events/"
+   }
+  ],
+  "fingerprint": "fff5750e4d60",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Rob Marsh & The Martians",
+    "significance": "none"
+   }
+  ],
+  "reason": "Rob Marsh & The Martians play Little Hill Lounge in El Cerrito on Fri 5 Mar. I do not recognize the band and no description was captured, so there is nothing to judge fit from.",
+  "researched_at": "2026-12-29T22:42:48+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No genre or description captured."
   ]
  },
  "ev_172fe206b447": {
@@ -7792,28 +7848,37 @@
  "ev_30c1f74f32d6": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: title 'Jim Malcolm Trio', venue 'Hillside Club', date 2027-02-11 (no description captured)",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Jim Malcolm returns, performing original and traditional Scottish folk songs with Beth Malcolm and Callum Convoy.",
     "url": "https://www.sffmc.org/community-folk-calendar/"
    }
   ],
-  "fingerprint": "7c7402f2e790",
-  "fit": 52,
+  "fingerprint": "388b9142a26b",
+  "fit": 54,
   "performers": [
    {
     "known_for": "Scottish singer-songwriter, ex-Old Blind Dogs (background knowledge)",
     "name": "Jim Malcolm",
     "significance": "notable"
+   },
+   {
+    "known_for": "Scottish traditional singer (background knowledge, uncertain)",
+    "name": "Beth Malcolm",
+    "significance": "local"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Callum Convoy",
+    "significance": "none"
    }
   ],
-  "reason": "The Jim Malcolm Trio at the Hillside Club in Berkeley on Thu 11 Feb. (Background knowledge) Malcolm is a Scottish singer-songwriter and former lead singer of the Old Blind Dogs, known for Scots ballads and Burns songs; real traditional song in a lovely intimate room, though Scottish folk is adjacent to rather than inside his Appalachian core.",
-  "researched_at": "2026-12-27T22:43:05+00:00",
+  "reason": "Scottish singer Jim Malcolm returns to the Hillside Club in Berkeley on Thu 11 Feb with Beth Malcolm and Callum Convoy, playing original and traditional Scottish folk songs. (Background knowledge) Malcolm is a former lead singer of Old Blind Dogs known for Scots ballads and Burns songs; real traditional song in an intimate room, adjacent to rather than inside his Appalachian core.",
+  "researched_at": "2026-12-29T22:42:48+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
   "tier": "possible",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
-   "Trio lineup not named in the calendar line.",
-   "He also plays the Ugly Mug in Soquel on 9 Feb per the same calendar."
+   "Updated listing now names Beth Malcolm and Callum Convoy; their roles are not described."
   ]
  },
  "ev_30c809f01b96": {
@@ -9110,6 +9175,32 @@
    "Whether he plays solo or with guests is not stated."
   ]
  },
+ "ev_39498e49ed0d": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Setup – San Francisco",
+    "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000FSW7ZMAX"
+   }
+  ],
+  "fingerprint": "dada3d3a2cec",
+  "fit": 10,
+  "performers": [
+   {
+    "known_for": "SF stand-up comedy showcase series (background knowledge)",
+    "name": "The Setup",
+    "significance": "local"
+   }
+  ],
+  "reason": "The Setup at The Lost Church in San Francisco on Sat 2 Jan. (Background knowledge) The Setup is a recurring San Francisco stand-up comedy showcase, which he does not go for.",
+  "researched_at": "2026-12-29T22:42:48+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Identification as a comedy series is background knowledge; the listing carries no description."
+  ]
+ },
  "ev_3a56b2075576": {
   "evidence": [
    {
@@ -9394,6 +9485,26 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "The rules' 'seed artist: Common' match looks spurious (the word 'common', not the rapper).",
    "Check whether a Bay Area date on this tour is closer."
+  ]
+ },
+ "ev_3ba9914261c7": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Marin Bluegrass Sessions at Sweetwater Music Hall | Live mic, open bluegrass jam on the fourth Sunday of the month, in a casual performance-oriented format on the famed Sweetwater Music Hall stage. For Intermediate to Advanced players, with support band backing. Restaurant and bar are open, and free admittance for all ages. Bring your friends and family, so they can see you step up to the mic and shine! Participating musicians get a complimentary f",
+    "url": "https://californiabluegrass.org/event/the-marin-bluegrass-sessions-at-sweetwater-music-hall/2027-06-27/"
+   }
+  ],
+  "fingerprint": "1dc7296d8524",
+  "fit": 28,
+  "performers": [],
+  "reason": "The Marin Bluegrass Sessions: a free fourth-Sunday open-mic bluegrass jam with a support band on the Sweetwater stage in Mill Valley, here Sun 27 June. Participatory, not a featured act.",
+  "researched_at": "2026-12-29T22:42:48+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Recurring jam; no featured performers."
   ]
  },
  "ev_3c39bef97e28": {
@@ -10301,6 +10412,32 @@
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
+ "ev_4221a60d1610": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Klezmatics | The Klezmatics at The Freight on Dec 30, 2026",
+    "url": "https://www.jambase.com/show/the-klezmatics-the-freight-20261230"
+   }
+  ],
+  "fingerprint": "69e6f478e83d",
+  "fit": 80,
+  "performers": [
+   {
+    "known_for": "Grammy-winning klezmer band, Woody Guthrie projects (background knowledge)",
+    "name": "The Klezmatics",
+    "significance": "major"
+   }
+  ],
+  "reason": "The Klezmatics, the Grammy-winning pioneers of modern klezmer, play the Freight in Berkeley on Wed 30 Dec. (Background knowledge) Their Woody Guthrie collaborations (Wonder Wheel, Happy Joyous Hanukkah) and work with Arlo Guthrie and Itzhak Perlman make them a deeply rooted, adventurous traditional band in a perfect room.",
+  "researched_at": "2026-12-29T22:42:48+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Likely a duplicate JamBase listing of the Dec 30 Freight show already researched (ev_f0cae65994e8)."
+  ]
+ },
  "ev_425799833e78": {
   "evidence": [
    {
@@ -10411,6 +10548,38 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Band members and style of Danny C & the Hot Nows unknown.",
    "Participatory dance format; time and price not listed."
+  ]
+ },
+ "ev_4373fff65744": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Showman and Coole performances bridge old-time, bluegrass and folk traditions and give Americana a little grit.",
+    "url": "https://www.hillsideclub.org/hillsideechoes"
+   }
+  ],
+  "fingerprint": "65e0e9bdbec7",
+  "fit": 82,
+  "performers": [
+   {
+    "known_for": "Fiddler, Lonesome Ace Stringband, New Country Rehab (background knowledge)",
+    "name": "John Showman",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Clawhammer banjo and singer, Lonesome Ace Stringband (background knowledge)",
+    "name": "Chris Coole",
+    "significance": "notable"
+   }
+  ],
+  "reason": "John Showman and Chris Coole, the fiddle and clawhammer-banjo pair from Toronto's Lonesome Ace Stringband, play the Hillside Club in Berkeley on Thu 18 Feb. (Background knowledge) Showman is a powerhouse old-time and bluegrass fiddler and Coole one of Canada's finest clawhammer players and singers; a duo set in a small listening room is exactly his kind of old-time night.",
+  "researched_at": "2026-12-29T22:42:48+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Listing text is a one-line blurb; the act is identified only as 'Showman and Coole' (taken to be John Showman and Chris Coole, background knowledge).",
+   "Likely the same Hillside Echoes show already researched under another id (ev_5fba73f09b0d); possible duplicate listing."
   ]
  },
  "ev_437a5f87a310": {
@@ -12098,6 +12267,36 @@
    "Stan Erhart listed by one source; role unclear."
   ]
  },
+ "ev_4fe8113afe93": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: New Monsoon with Bring Joy | New Monsoon at Sweetwater Music Hall on Jan 29, 2027",
+    "url": "https://sweetwatermusichall.org/event/new-monsoon-with-bring-joy/sweetwater-music-hall/mill-valley-california/"
+   }
+  ],
+  "fingerprint": "28157baa137c",
+  "fit": 25,
+  "performers": [
+   {
+    "known_for": "Bay Area jam band (background knowledge)",
+    "name": "New Monsoon",
+    "significance": "local"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Bring Joy",
+    "significance": "none"
+   }
+  ],
+  "reason": "New Monsoon plays Sweetwater Music Hall in Mill Valley on Fri 29 Jan with Bring Joy. (Background knowledge) A Bay Area jam band blending rock, bluegrass and world grooves since the early 2000s; jam-scene rather than the acoustic roots he follows.",
+  "researched_at": "2026-12-29T22:42:48+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_5018baea23ea": {
   "evidence": [
    {
@@ -13471,6 +13670,42 @@
    "Ben Simon not identified; instrument unknown."
   ]
  },
+ "ev_575abd439273": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Maggie Gently, BEAFSTEEK, Sarah Coolidge",
+    "url": "https://littlehillelcerrito.com/events/"
+   }
+  ],
+  "fingerprint": "943783b58047",
+  "fit": 40,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Maggie Gently",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "BEAFSTEEK",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified; also seen on a KALX-listed Stork Club bill",
+    "name": "Sarah Coolidge",
+    "significance": "local"
+   }
+  ],
+  "reason": "Maggie Gently, BEAFSTEEK and Sarah Coolidge share a bill at Little Hill Lounge in El Cerrito on Fri 22 Jan. These are local acts I cannot place and the listing has no description, so fit is unresolved, though the room books plenty of roots-leaning songwriters.",
+  "researched_at": "2026-12-29T22:42:48+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "No genre or description captured for any act."
+  ]
+ },
  "ev_575b273a4f4f": {
   "evidence": [
    {
@@ -14101,6 +14336,37 @@
   "tier": "low",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_5b1d5028b5ef": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: North Mississippi Allstars | North Mississippi Allstars at Sweetwater Music Hall at 2027-01-28T20:00:00-0800",
+    "url": "https://sweetwatermusichall.org/event/north-mississippi-allstars-3/sweetwater-music-hall/mill-valley-california/"
+   }
+  ],
+  "fingerprint": "bd5452e66a56",
+  "fit": 58,
+  "performers": [
+   {
+    "known_for": "Guitarist, North Mississippi Allstars, ex-Black Crowes (background knowledge)",
+    "name": "Luther Dickinson",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Drummer, North Mississippi Allstars (background knowledge)",
+    "name": "Cody Dickinson",
+    "significance": "notable"
+   }
+  ],
+  "reason": "North Mississippi Allstars play Sweetwater Music Hall in Mill Valley on Thu 28 Jan. (Background knowledge) Luther and Cody Dickinson, sons of Memphis producer Jim Dickinson, carry the hill-country blues of R.L. Burnside and Otha Turner into a rocking band; real roots lineage in a smallish room, though louder and more jam-rock than his core.",
+  "researched_at": "2026-12-29T22:42:48+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Lineup and opener not captured."
   ]
  },
  "ev_5b3489bfddff": {
@@ -15037,6 +15303,31 @@
    "'The Big Twang' assumed to be a Hardly Strictly 25th-anniversary book or film; not confirmed."
   ]
  },
+ "ev_5f7d3ac58c1c": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Hooked On Bluegrass with Terry Brewer | It's the perfect way to wrap up your weekend with the finest bluegrass music around. Join Terry Brewer for \"Hooked On Bluegrass\" every Sunday night broadcasted live from California on thebluegrassjamboree.com",
+    "url": "https://californiabluegrass.org/event/hooked-on-bluegrass-with-terry-brewer/2027-02-21/"
+   }
+  ],
+  "fingerprint": "dd640578c4f7",
+  "fit": 3,
+  "performers": [
+   {
+    "known_for": "Bluegrass radio host",
+    "name": "Terry Brewer",
+    "significance": "none"
+   }
+  ],
+  "reason": "'Hooked On Bluegrass' is Terry Brewer's weekly Sunday-night online broadcast on thebluegrassjamboree.com, not a live show he can attend.",
+  "researched_at": "2026-12-29T22:42:48+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_5fba73f09b0d": {
   "evidence": [
    {
@@ -15240,6 +15531,32 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Playwright, cast, run length and whether this is a premiere not captured.",
    "Subject inferred from the title."
+  ]
+ },
+ "ev_613d68116643": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Boney James | Yoshi's: Boney James Live",
+    "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/"
+   }
+  ],
+  "fingerprint": "ffe50f531cae",
+  "fit": 15,
+  "performers": [
+   {
+    "known_for": "Smooth-jazz saxophonist (background knowledge)",
+    "name": "Boney James",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Boney James plays a New Year's Eve show at Yoshi's in Oakland. (Background knowledge) He is a long-running smooth-jazz saxophonist, the opposite of the adventurous improvised jazz he seeks.",
+  "researched_at": "2026-12-29T22:42:48+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Set times and prices not captured."
   ]
  },
  "ev_61404e3d5a8b": {
@@ -17940,6 +18257,26 @@
    "Neither act recognized; genre inferred only from names and venue."
   ]
  },
+ "ev_722103fa33db": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: CLOSED - Sunday the 3rd | Sun, Jan 03",
+    "url": "https://blackcatsf.turntabletickets.com/shows/14462/2027-01-03"
+   }
+  ],
+  "fingerprint": "f1745a17202d",
+  "fit": 0,
+  "performers": [],
+  "reason": "Not an event: Black Cat SF is listed as CLOSED on Sun 3 Jan. Ignore.",
+  "researched_at": "2026-12-29T22:42:48+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Closure notice taken from the listing title."
+  ]
+ },
  "ev_723c5e6290de": {
   "evidence": [
    {
@@ -18397,6 +18734,31 @@
    "Recurring weekly jam, not a concert."
   ]
  },
+ "ev_7486dfdc8651": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Master Class: Ulysses Owens, Jr. – The Art of Understanding Jazz Drumming | Join GRAMMY-winning drummer and educator Ulysses Owens, Jr. for an immersive masterclass: The Art of Understanding Jazz Drumming . In this session, Owens will break down the evolution of jazz drumming into four essential stages: the foundational groove of New Orleans drumming, the driving clarity of swing and bebop as a timekeeping instrument, the shift toward deep musicality as the core foundatio",
+    "url": "https://www.kuumbwajazz.org/calendar/master-class-ulysses-owens-jr-the-art-of-understanding-jazz-drumming/"
+   }
+  ],
+  "fingerprint": "8efd8e0bc425",
+  "fit": 20,
+  "performers": [
+   {
+    "known_for": "Grammy-winning jazz drummer and educator (listing; background knowledge)",
+    "name": "Ulysses Owens Jr.",
+    "significance": "notable"
+   }
+  ],
+  "reason": "A drumming masterclass with Grammy-winning drummer Ulysses Owens Jr. at Kuumbwa in Santa Cruz on Wed 17 Mar. A class, not a performance, and a long drive.",
+  "researched_at": "2026-12-29T22:42:48+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_74dc47628519": {
   "evidence": [
    {
@@ -18803,6 +19165,31 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Appleman and band members not recognized; no bio captured.",
    "Monterey is about 110 miles from Oakland."
+  ]
+ },
+ "ev_76d67bd3bb67": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Lotus | Lotus at The Independent at 2027-02-04",
+    "url": "https://www.songkick.com/concerts/43483093-lotus-at-independent"
+   }
+  ],
+  "fingerprint": "256667d934ae",
+  "fit": 12,
+  "performers": [
+   {
+    "known_for": "Instrumental jam/livetronica band (background knowledge)",
+    "name": "Lotus",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Lotus plays The Independent in SF on Thu 4 Feb. (Background knowledge) An instrumental livetronica jam band; outside his taste.",
+  "researched_at": "2026-12-29T22:42:48+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_76d84009bc2b": {
@@ -21032,6 +21419,32 @@
    "Scott Foster not identified beyond the listing."
   ]
  },
+ "ev_8331d51a2747": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Tommy Luke Trio | $10",
+    "url": "https://littlehillelcerrito.com/events/"
+   }
+  ],
+  "fingerprint": "ca86117a6d42",
+  "fit": 35,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "Tommy Luke Trio",
+    "significance": "none"
+   }
+  ],
+  "reason": "The Tommy Luke Trio plays a $10 night at Little Hill Lounge in El Cerrito on Thu 18 Feb. I do not recognize the act and the listing gives no genre, so fit is unresolved.",
+  "researched_at": "2026-12-29T22:42:48+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Genre unknown: could be jazz, blues or roots; a live page or band link is needed."
+  ]
+ },
  "ev_834f44852e00": {
   "evidence": [
    {
@@ -21149,6 +21562,32 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Performer and genre not identified.",
    "Santa Rosa is about an hour from Oakland."
+  ]
+ },
+ "ev_83baf5d5a53d": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Steely Dead - A Sonic Fusion of the Grateful Dead and Steely Dan | Steely Dead - A Sonic Fusion of the Grateful Dead and Steely Dan",
+    "url": "http://www.prekindle.com/event/33518-steely-dead-a-sonic-fusion-of-the-grateful-dead-and-steely-dan-felton"
+   }
+  ],
+  "fingerprint": "419a6e5a395d",
+  "fit": 5,
+  "performers": [
+   {
+    "known_for": "Tribute band (from listing title)",
+    "name": "Steely Dead",
+    "significance": "none"
+   }
+  ],
+  "reason": "Steely Dead, a Grateful Dead and Steely Dan mashup tribute band, at Felton Music Hall tonight (Tue 29 Dec). A tribute act, out of scope.",
+  "researched_at": "2026-12-29T22:42:48+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Event date is today; may already be past by the time he reads this."
   ]
  },
  "ev_83db4047d567": {
@@ -27069,12 +27508,12 @@
  "ev_a8be9e3cb73e": {
   "evidence": [
    {
-    "finding": "Not fetched (offline run). Listing text captured by the collector: (((folkYEAH!))) Presents",
+    "finding": "Not fetched (offline run). Listing text captured by the collector: CANCELED: Scientist | (((folkYEAH!))) Presents",
     "url": "https://wl.seetickets.us/event/scientist/714434?afflky=TheChapel"
    }
   ],
-  "fingerprint": "ce186fb609c6",
-  "fit": 52,
+  "fingerprint": "9f67345f754d",
+  "fit": 0,
   "performers": [
    {
     "known_for": "Foundational dub mixing engineer (background knowledge)",
@@ -27082,14 +27521,14 @@
     "significance": "foundational"
    }
   ],
-  "reason": "Scientist at The Chapel in SF on Wed 30 Dec, presented by folkYEAH!. (Background knowledge: Hopeton Brown is a foundational Jamaican dub engineer, King Tubby's protege, behind classic early-80s dub records.) Off his core genres, but exactly the kind of foundational figure in a small room he values.",
-  "researched_at": "2026-12-24T22:43:04+00:00",
+  "reason": "Canceled: Scientist's Wed 30 Dec show at The Chapel in SF is now listed as CANCELED. Nothing to attend.",
+  "researched_at": "2026-12-29T22:42:48+00:00",
   "researcher": "Claude daily research task (offline)",
   "ticket_status": "unverified",
-  "tier": "possible",
+  "tier": "low",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
-   "Scientist shows are often a live dub mix with a backing track or sound system rather than a band; format not stated."
+   "Cancellation taken from the listing title; no rescheduled date captured."
   ]
  },
  "ev_a8cfcdb4e6c1": {
@@ -27248,6 +27687,42 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Quattro is not described in the captured text."
+  ]
+ },
+ "ev_a97a8ae51194": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Andre Nickatina, Cutt-e, CBfambizz | Neck of the Woods: Andre Nickatina, Cutt-e, CBfambizz",
+    "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/"
+   }
+  ],
+  "fingerprint": "c0313486be54",
+  "fit": 74,
+  "performers": [
+   {
+    "known_for": "SF independent rap pioneer, formerly Dre Dog (background knowledge)",
+    "name": "Andre Nickatina",
+    "significance": "major"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Cutt-e",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "CBfambizz",
+    "significance": "none"
+   }
+  ],
+  "reason": "Andre Nickatina plays New Year's Eve at Neck of the Woods in SF with Cutt-e and CBfambizz. (Background knowledge) Nickatina, formerly Dre Dog, is a Fillmore-born rap original and a pillar of Bay Area independent hip-hop since the early 1990s; a small club on NYE is a rare intimate setting for him.",
+  "researched_at": "2026-12-29T22:42:48+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "NYE pricing and set times not captured."
   ]
  },
  "ev_a9c731ff6171": {
@@ -29563,6 +30038,26 @@
    "Christmas Eve timing may clash with family plans."
   ]
  },
+ "ev_b70b1349ba45": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Wednesday East Bay Bluegrassers Jam | The long-running East Bay Bluegrassers Jam continues on Wednesday evenings in El Cerrito . All ages and skill levels are welcome. The jam is held every Wednesday, 6-8pm, on the second floor of Rockin' Robbie's Music Store (formerly The Music Works) at 11231 San Pablo Ave, El Cerrito, CA. (Three blocks from the El Cerrito Del Norte BART Station.) Entrance is to the right of the store and up one fli",
+    "url": "https://californiabluegrass.org/event/wednesday-east-bay-bluegrassers-jam/2027-03-24/"
+   }
+  ],
+  "fingerprint": "6c6b05c289a5",
+  "fit": 20,
+  "performers": [],
+  "reason": "The weekly East Bay Bluegrassers jam upstairs at Rockin' Robbie's in El Cerrito, Wednesdays 6-8pm, all ages and levels. A participatory picking circle, not a show.",
+  "researched_at": "2026-12-29T22:42:48+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Recurring jam; no featured performers."
+  ]
+ },
  "ev_b737c76114b4": {
   "evidence": [
    {
@@ -31535,6 +32030,32 @@
   "tier": "possible",
   "uncertainties": [
    "Event has passed."
+  ]
+ },
+ "ev_c178b0715a2b": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Cooler Heads Presents Ashkon",
+    "url": "https://littlehillelcerrito.com/events/"
+   }
+  ],
+  "fingerprint": "2c7bbb289c5f",
+  "fit": 22,
+  "performers": [
+   {
+    "known_for": "Bay Area pop singer (background knowledge)",
+    "name": "Ashkon",
+    "significance": "local"
+   }
+  ],
+  "reason": "Cooler Heads presents Ashkon at Little Hill Lounge in El Cerrito on Fri 26 Feb. (Background knowledge) Ashkon Davaran is a Bay Area pop singer best known for a viral SF Giants anthem; not roots, jazz or hip-hop in the sense he follows.",
+  "researched_at": "2026-12-29T22:42:48+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Identification is background knowledge; listing has no description."
   ]
  },
  "ev_c1afd2e71b65": {
@@ -37335,6 +37856,37 @@
    "Rules 'theater_core: revival, play' hit is a false positive from the bluegrass blurb."
   ]
  },
+ "ev_e2859fc72040": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Bearcat Stringband and Friends at Cato's Alehouse | Come join Robin Fischer and Rowan McCallister and their talented friends every fourth Saturday at the friendliest pub in Oakland! Old Time tunes, drinks, and food – kid friendly too.",
+    "url": "https://californiabluegrass.org/event/bearcat-stringband-and-friends-at-catos-alehouse/2027-06-26/"
+   }
+  ],
+  "fingerprint": "1cbbe39a496d",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "Fiddler and caller, Bearcat Stringband (background knowledge)",
+    "name": "Robin Fischer",
+    "significance": "local"
+   },
+   {
+    "known_for": "Banjo, Bearcat Stringband (background knowledge)",
+    "name": "Rowan McCallister",
+    "significance": "local"
+   }
+  ],
+  "reason": "Bearcat Stringband (Robin Fischer and Rowan McCallister) host old-time tunes with friends every fourth Saturday at Cato's Alehouse in Oakland, here Sat 26 June. A real Oakland old-time band in a neighborhood pub; casual and close to home rather than a show to plan around.",
+  "researched_at": "2026-12-29T22:42:48+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Start time not in the captured text."
+  ]
+ },
  "ev_e30b499c5ea4": {
   "evidence": [
    {
@@ -37470,6 +38022,32 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Album date and style are background knowledge.",
    "Openers unknown."
+  ]
+ },
+ "ev_e3e13a1e8d80": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The Sampaguitas perform Filipino folk songs and originals featuring beautiful 3 part harmonies.",
+    "url": "https://www.hillsideclub.org/hillsideechoes"
+   }
+  ],
+  "fingerprint": "75fb8873b242",
+  "fit": 40,
+  "performers": [
+   {
+    "known_for": "Filipino folk harmony group (from listing blurb); not otherwise identified",
+    "name": "The Sampaguitas",
+    "significance": "none"
+   }
+  ],
+  "reason": "The Sampaguitas play Filipino folk songs and originals with three-part harmony at the Hillside Club in Berkeley on Thu 25 Mar. A pleasant traditional-song evening in a lovely room, but I do not know the group and Filipino folk sits outside his core.",
+  "researched_at": "2026-12-29T22:42:48+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Group not recognized; only the one-line blurb is available."
   ]
  },
  "ev_e3ec8e46580e": {
@@ -40847,6 +41425,56 @@
   "tier": "low",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_f8f8c9835c6d": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Moe's Alley Presents: Ana Popovic w/ The Preacher Boy Trio | Ana Popovic at Moe's Alley at 2027-01-10T19:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43405015-ana-popovic-at-moes-alley"
+   }
+  ],
+  "fingerprint": "28e1342240fe",
+  "fit": 25,
+  "performers": [
+   {
+    "known_for": "Serbian-born blues-rock guitarist (background knowledge)",
+    "name": "Ana Popovic",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Preacher Boy Trio",
+    "significance": "none"
+   }
+  ],
+  "reason": "Blues-rock guitarist Ana Popovic plays Moe's Alley in Santa Cruz on Sun 10 Jan, with the Preacher Boy Trio. (Background knowledge) Popovic is a Serbian-born electric blues guitar showcase act; capable but not his roots, jazz or hip-hop lanes.",
+  "researched_at": "2026-12-29T22:42:48+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_f94776f1a6c7": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Horseshoe Jam | Every Sunday from 4- 7 pm , Age: 21 and over jam- The Lucky Horseshoe Bar (453 Cortland, SF) hosts an intermediate \"performance\" bluegrass jam (on stage, playing into a mic and to a crowd) 4-7 pm. Must be able to lead a vocal or instrumental song.",
+    "url": "https://californiabluegrass.org/event/horseshoe-jam/2027-03-21/"
+   }
+  ],
+  "fingerprint": "d550d487ae82",
+  "fit": 20,
+  "performers": [],
+  "reason": "The weekly Sunday 4-7pm performance bluegrass jam at the Lucky Horseshoe in Bernal Heights, here Sun 21 Mar. A participatory jam where players must lead a song, not a booked show.",
+  "researched_at": "2026-12-29T22:42:48+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Recurring jam; no featured performers."
   ]
  },
  "ev_f961e71e21f9": {
