@@ -176,6 +176,32 @@
    "Tolling's Grammys came with Turtle Island Quartet (background knowledge, not checked against a source this run)."
   ]
  },
+ "ev_011c6503e4c1": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The IV Tour",
+    "url": "https://apeconcerts.com/events/babytron-270208/"
+   }
+  ],
+  "fingerprint": "deb3aff4d3dc",
+  "fit": 18,
+  "performers": [
+   {
+    "known_for": "Michigan rapper, ShittyBoyz (background knowledge)",
+    "name": "BabyTron",
+    "significance": "notable"
+   }
+  ],
+  "reason": "BabyTron, a Michigan rapper from the current internet-era scene, brings 'The IV Tour' to the Independent on Feb 8. Modern trap-adjacent rap rather than the golden-age or Bay underground hip-hop he likes.",
+  "researched_at": "2026-12-30T22:43:11+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Artist description is background knowledge."
+  ]
+ },
  "ev_013c5bf78ce4": {
   "evidence": [
    {
@@ -1673,6 +1699,26 @@
    "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
+ "ev_0af3dfaa0d98": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Come on down and pick a spell. The Wild Eye Pub offers food and drinks. Bring your instrument and play or just hang out and listen. All levels welcome.",
+    "url": "https://californiabluegrass.org/event/bluegrass-jam-at-the-wild-eye-pub/2027-03-25/"
+   }
+  ],
+  "fingerprint": "bc51597965c3",
+  "fit": 12,
+  "performers": [],
+  "reason": "An open, all-levels bluegrass jam at a pub in Grass Valley, about three hours from Oakland. A participation jam rather than a show, and the 'play' theater match is a false positive.",
+  "researched_at": "2026-12-30T22:43:11+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Recurring jam; no featured performers."
+  ]
+ },
  "ev_0b5de0d1b6cb": {
   "evidence": [
    {
@@ -2013,6 +2059,38 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Performers not named.",
    "One of three nights (Dec 4-6)."
+  ]
+ },
+ "ev_0dd86872614a": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (listing text is empty; title only: Vetiver and Nathan Salsburg Berkeley 1/27)",
+    "url": "https://secure.thefreight.org/16382/16383-vetiver-and-nathan-salsburg-270127"
+   }
+  ],
+  "fingerprint": "6e840bd5c7c3",
+  "fit": 85,
+  "performers": [
+   {
+    "known_for": "Andy Cabic's folk band, freak-folk era (background knowledge)",
+    "name": "Vetiver",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Fingerstyle guitarist, Lomax archive, Joan Shelley collaborator (background knowledge)",
+    "name": "Nathan Salsburg",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Vetiver and guitarist Nathan Salsburg share a bill at the Freight & Salvage in Berkeley on Wednesday Jan 27, both seed artists in his profile. (Background knowledge: Vetiver is Andy Cabic's band from the Devendra Banhart freak-folk circle; Salsburg is a fingerpicking guitarist, Alan Lomax archive curator and Joan Shelley collaborator.) A close-to-home, seated folk-revival-lineage night that hits his taste squarely.",
+  "researched_at": "2026-12-30T22:43:11+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Listing text is empty; venue field is mis-parsed ('Show: 8:00 PM') but the ticket URL is The Freight's, titled 'Berkeley 1/27'.",
+   "Whether Salsburg opens solo or plays with Vetiver is unknown."
   ]
  },
  "ev_0e02be932717": {
@@ -2372,6 +2450,26 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Performers not recognized (background knowledge has nothing on them)."
+  ]
+ },
+ "ev_1002467754c2": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Weekly old time jam at Two Rivers Cider in Sacramento's Hollywood Park neighborhood. All levels welcome.",
+    "url": "https://californiabluegrass.org/event/two-rivers-cider-old-time-jam/2027-03-07/"
+   }
+  ],
+  "fingerprint": "7c08d13e0da0",
+  "fit": 10,
+  "performers": [],
+  "reason": "A weekly all-levels old-time jam in Sacramento. A participation jam far from Oakland, not a performance.",
+  "researched_at": "2026-12-30T22:43:11+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Listing says the jam moves to a private home in December and January; location for this date not confirmed."
   ]
  },
  "ev_104185b6b397": {
@@ -3052,6 +3150,36 @@
    "Holiday-themed program; Tolling's improvising may be secondary to arrangements."
   ]
  },
+ "ev_1551605c8154": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: The jam is led by Chris Carney and Janette Duncan, first Sundays at the Church of the Oaks in Cotati, from 3 pm to 5 pm.",
+    "url": "https://californiabluegrass.org/event/north-bay-old-time-music-jam/2027-04-04/"
+   }
+  ],
+  "fingerprint": "240f2dd5b2c2",
+  "fit": 25,
+  "performers": [
+   {
+    "known_for": "Jam leader",
+    "name": "Chris Carney",
+    "significance": "local"
+   },
+   {
+    "known_for": "Jam leader",
+    "name": "Janette Duncan",
+    "significance": "local"
+   }
+  ],
+  "reason": "A first-Sundays old-time session in Cotati led by Chris Carney and Janette Duncan. A community jam in Sonoma County, good for playing along but not a show.",
+  "researched_at": "2026-12-30T22:43:11+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_157ef0c35df6": {
   "evidence": [
    {
@@ -3152,6 +3280,37 @@
   "tier": "possible",
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
+ "ev_15c8e1bbc427": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: We like to PARTY!!!!! Bang The Bay Presents Every First and Third Wednesday At The Ivy Room",
+    "url": "https://tickets.venuepilot.com/e/bang-the-bay-brnr-lowlife-coach-elegant-trash-squeakie-cormac-2027-01-06-ivy-room-albany-d91605"
+   }
+  ],
+  "fingerprint": "5e44978f0be5",
+  "fit": 8,
+  "performers": [
+   {
+    "known_for": "Not identified",
+    "name": "BRNR",
+    "significance": "none"
+   },
+   {
+    "known_for": "Not identified",
+    "name": "Lowlife Coach",
+    "significance": "none"
+   }
+  ],
+  "reason": "Bang The Bay's twice-monthly early party showcase at the Ivy Room with six local bands (BRNR, Lowlife Coach, Elegant Trash, Squeakie, Cormac). A local rock/party night with no roots, jazz or hip-hop signal.",
+  "researched_at": "2026-12-30T22:43:11+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Bands not identified; genre inferred from the listing tone."
   ]
  },
  "ev_1602be292471": {
@@ -7084,6 +7243,32 @@
    "Listing is for the Los Angeles area, not the Bay Area."
   ]
  },
+ "ev_2ccb1e61b312": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Odezenne at The Independent at 2027-02-05T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/42544052-odezenne-at-independent"
+   }
+  ],
+  "fingerprint": "697fdf2db457",
+  "fit": 32,
+  "performers": [
+   {
+    "known_for": "French alt rap/electronic band from Bordeaux (background knowledge)",
+    "name": "Odezenne",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Odezenne at the Independent on Feb 5. (Background knowledge: a Bordeaux band blending French-language rap, spoken word and electronic pop, popular in France.) Not the golden-age or Bay Area underground hip-hop he favors, so a low fit despite the good room.",
+  "researched_at": "2026-12-30T22:43:11+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Act identification is background knowledge; listing has no description."
+  ]
+ },
  "ev_2d2fb622c2d6": {
   "evidence": [
    {
@@ -8248,6 +8433,27 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Santa Cruz is about 90 minutes from Oakland."
+  ]
+ },
+ "ev_33bbf65b78f2": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: opens Feb 5, 2027 (printed start date)",
+    "url": "https://shotgunplayers.org/show/takes-all-kinds/"
+   }
+  ],
+  "fingerprint": "12d6ff8f6853",
+  "fit": 48,
+  "performers": [],
+  "reason": "Shotgun Players opens 'Takes All Kinds' at the Ashby Stage in Berkeley on Feb 5. Shotgun's season is often new work and premieres, which fits his theater taste, but the listing gives only the title and I do not recognize the play, so the writer, cast and whether it is a premiere are unknown.",
+  "researched_at": "2026-12-30T22:43:11+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Playwright, director, cast and synopsis are not in the repo.",
+   "Run length and closing date unknown."
   ]
  },
  "ev_33f482a24be6": {
@@ -10680,6 +10886,33 @@
    "Ensemble lineup unknown",
    "Little independent coverage of Ella Dair found",
    "Date and time only from the queue item; primary page not read"
+  ]
+ },
+ "ev_43d9e3cb201b": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Chris Simpson at Rickshaw Stop at 2027-01-07T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43444089-chris-simpson-at-rickshaw-stop"
+   }
+  ],
+  "fingerprint": "b197b2b55197",
+  "fit": 30,
+  "performers": [
+   {
+    "known_for": "Unconfirmed; possibly the Mineral/The Gloria Record singer (background knowledge)",
+    "name": "Chris Simpson",
+    "significance": "none"
+   }
+  ],
+  "reason": "Chris Simpson at the Rickshaw Stop on Jan 7. The listing has no description, and the name is ambiguous; it may be the Mineral and Gloria Record singer (background knowledge), which would be emo/indie rather than his lanes.",
+  "researched_at": "2026-12-30T22:43:11+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Which Chris Simpson this is cannot be confirmed offline.",
+   "Genre and support acts unknown."
   ]
  },
  "ev_43e4a4153e18": {
@@ -16779,6 +17012,32 @@
    "Not an in-person event."
   ]
  },
+ "ev_68de50dd5c5b": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Personnel tba $25 cover charge (cash at the door, please) / byob.",
+    "url": "https://birdbeckett.com/event/2027-03-26_darlene-langston/"
+   }
+  ],
+  "fingerprint": "5e063cb9dae2",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "Not identified; bandleader",
+    "name": "Darlene Langston",
+    "significance": "none"
+   }
+  ],
+  "reason": "Darlene Langston leads a quartet at Bird & Beckett, the Glen Park bookshop jazz room, on Friday Mar 26 ($25, BYOB). It is exactly the intimate kind of room he likes, but I do not recognize Langston and the personnel are listed as TBA.",
+  "researched_at": "2026-12-30T22:43:11+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Leader's instrument, style and band members unknown."
+  ]
+ },
  "ev_6918ea39b538": {
   "evidence": [
    {
@@ -17246,6 +17505,26 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "'with A Grateful Dead Night' wording may mean a second act or just the theme of the night.",
    "Price not in the captured text."
+  ]
+ },
+ "ev_6c1eed0e5841": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (listing text is empty; title only: BITE 30 Year Anniversary Celebration, Bay City Shakers Record Release Party and SUA)",
+    "url": "https://dice.fm/event/6b0602aa71f0700001634b93"
+   }
+  ],
+  "fingerprint": "a8ade8dca2ce",
+  "fit": 15,
+  "performers": [],
+  "reason": "A Saturday afternoon bill at Kilowatt: BITE's 30-year anniversary, a Bay City Shakers record release and SUA. No description, and I do not recognize the acts; likely local rock or punk, unlikely to fit.",
+  "researched_at": "2026-12-30T22:43:11+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Acts and genres unidentified."
   ]
  },
  "ev_6c48ae12a392": {
@@ -18734,6 +19013,49 @@
    "Recurring weekly jam, not a concert."
   ]
  },
+ "ev_748233f45150": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Fred Frith -a composer and improviser best known for the reinvention of the electric guitar that began 50 years ago-returns here to other instruments in his repertoire, namely electric bass (as heard in Art Bears, the Residents, Naked City, French, Frith, Kaiser, Thompson, and countless film sound tracks), and viola",
+    "url": "https://ivyroom.com/"
+   }
+  ],
+  "fingerprint": "bf9c62b29e87",
+  "fit": 82,
+  "performers": [
+   {
+    "known_for": "Henry Cow, Art Bears, Naked City; guitar improviser and composer",
+    "name": "Fred Frith",
+    "significance": "foundational"
+   },
+   {
+    "known_for": "Bay Area drummer",
+    "name": "Jordan Glenn",
+    "significance": "local"
+   },
+   {
+    "known_for": "Accordionist and ethnomusicologist (background knowledge)",
+    "name": "Marie Abe",
+    "significance": "local"
+   },
+   {
+    "known_for": "Bay Area saxophonist",
+    "name": "Kasey Knudsen",
+    "significance": "local"
+   }
+  ],
+  "reason": "Fred Frith, the guitarist and composer from Henry Cow, Art Bears and Naked City, plays two sets at the Ivy Room on Wednesday Mar 10 with Fremakajo, a new pulse-based band where he plays bass and viola. The listing says he wrote a new set of songs for the group, with drummer Jordan Glenn, Marie Abe and saxophonist Kasey Knudsen, in a partially seated 21+ room.",
+  "researched_at": "2026-12-30T22:43:11+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Henry Cow and Frith's long Mills College tenure are background knowledge.",
+   "Frith plays the Bay Area fairly often, which tempers rarity.",
+   "'a celebration of' penalty in the rules score is a false tribute flag."
+  ]
+ },
  "ev_7486dfdc8651": {
   "evidence": [
    {
@@ -19519,6 +19841,37 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "No performers named.",
    "Recurring weekly night, not a special date."
+  ]
+ },
+ "ev_7847edca269b": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: LSD and the Search for God and Cryogeyser at Great American Music Hall at 2027-01-14T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43417717-lsd-and-the-search-for-god-at-great-american-music-hall"
+   }
+  ],
+  "fingerprint": "cdede754ad0e",
+  "fit": 28,
+  "performers": [
+   {
+    "known_for": "SF shoegaze band (background knowledge)",
+    "name": "LSD and the Search for God",
+    "significance": "local"
+   },
+   {
+    "known_for": "LA shoegaze band (background knowledge)",
+    "name": "Cryogeyser",
+    "significance": "none"
+   }
+  ],
+  "reason": "LSD and the Search for God with Cryogeyser at the Great American Music Hall. (Background knowledge: both are shoegaze/dream-pop bands.) Good room, wrong genre for him.",
+  "researched_at": "2026-12-30T22:43:11+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Genre is background knowledge."
   ]
  },
  "ev_78c7fab49a7a": {
@@ -26483,6 +26836,38 @@
    "Program content not captured."
   ]
  },
+ "ev_a435ec66c690": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Sharing the stage together as founders and front men for the Red Stick Ramblers in the early 2000s, Linzay and Joel helped lead a renaissance in Acadiana to create the blooming scene that exists there today.",
+    "url": "https://tickets.venuepilot.com/e/linzay-young-joel-savoy-2027-02-18-ashkenaz-music-dance-community-center-berkeley-4ce6fa"
+   }
+  ],
+  "fingerprint": "5c0aa3df569c",
+  "fit": 80,
+  "performers": [
+   {
+    "known_for": "Red Stick Ramblers co-founder, Cajun fiddler and singer",
+    "name": "Linzay Young",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Red Stick Ramblers co-founder; Savoy Family Cajun Band fiddler, Valcour Records (background knowledge)",
+    "name": "Joel Savoy",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Linzay Young and Joel Savoy, the Eunice, Louisiana duo who fronted the Red Stick Ramblers, bring Cajun fiddle, accordion and song to Ashkenaz on Thursday Feb 18. The listing credits them with helping lead the Acadiana roots renaissance of the 2000s, and Ashkenaz is the right dance-floor room for it. (Background knowledge: Joel Savoy is the son of Cajun accordion builder Marc Savoy and Ann Savoy, plays fiddle in the Savoy Family Cajun Band and runs Valcour Records, so this is deep lineage, not a revival act.)",
+  "researched_at": "2026-12-30T22:43:11+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "strong",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Savoy family lineage and Valcour Records are background knowledge, not in the listing.",
+   "Likely a dance night; seating not known."
+  ]
+ },
  "ev_a44082cd3a6d": {
   "evidence": [
    {
@@ -27074,6 +27459,31 @@
    "No genre or performer information in the captured text; needs the event page."
   ]
  },
+ "ev_a65b34fd19eb": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: with Grateful Dead Night | 7:30pm Doors | 8pm Show More info on Unbroken Chain TBA",
+    "url": "https://tickets.venuepilot.com/e/unbroken-chain-2027-01-06-ashkenaz-music-dance-community-center-berkeley-e01d7a"
+   }
+  ],
+  "fingerprint": "72613b66f7de",
+  "fit": 12,
+  "performers": [
+   {
+    "known_for": "Grateful Dead tribute band",
+    "name": "Unbroken Chain",
+    "significance": "none"
+   }
+  ],
+  "reason": "Unbroken Chain, an SF Grateful Dead cover band, plays a Dead night at Ashkenaz on Jan 6. Tribute act, so low despite the room.",
+  "researched_at": "2026-12-30T22:43:11+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_a66aee236437": {
   "evidence": [
    {
@@ -27361,6 +27771,26 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Recurring session; may function more as a jam than a show."
+  ]
+ },
+ "ev_a7b6c42ca96b": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (listing text is empty; title only: Bad Decade, Chess and Kim Font)",
+    "url": "https://dice.fm/event/6b2080e8d18f6b0001d789ef"
+   }
+  ],
+  "fingerprint": "bca4ad663cbf",
+  "fit": 20,
+  "performers": [],
+  "reason": "Bad Decade, Chess and Kim Font at Kilowatt on Jan 7. No description and I do not recognize the bands; Kilowatt mostly books punk and indie rock, so a fit is unlikely.",
+  "researched_at": "2026-12-30T22:43:11+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Bands and genre unidentified."
   ]
  },
  "ev_a7ce4959dd2d": {
@@ -27923,6 +28353,26 @@
   "uncertainties": [
    "Date, venue and lineup not checked against a live page (offline run).",
    "Not a performance; only of interest if he wants to play."
+  ]
+ },
+ "ev_abc8ee561ef2": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (listing text is empty; title only: Civic Joy Fucks, Warp, Doom Skrol, Drugs)",
+    "url": "https://dice.fm/event/6b2457ea1ef6ac000161585c"
+   }
+  ],
+  "fingerprint": "4784dec3a6ea",
+  "fit": 12,
+  "performers": [],
+  "reason": "Civic Joy Fucks, Warp, Doom Skrol and Drugs at Kilowatt on Jan 8. No description and unrecognized bands; the names and room point to a punk bill, unlikely to fit.",
+  "researched_at": "2026-12-30T22:43:11+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Bands and genre unidentified."
   ]
  },
  "ev_ac141e39eb3b": {
@@ -30150,6 +30600,33 @@
    "Band members not identified beyond the listing."
   ]
  },
+ "ev_b82bad57bfe0": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Chuck Prophet and the Make Out Quartet is a live collaboration pairing singer-songwriter and guitarist Chuck Prophet ...",
+    "url": "https://moesalley.com/tm-event/folkyeah-presents-chuck-prophet-the-make-out-quartet/"
+   }
+  ],
+  "fingerprint": "a31429a9af78",
+  "fit": 52,
+  "performers": [
+   {
+    "known_for": "SF singer-songwriter, ex-Green on Red (background knowledge)",
+    "name": "Chuck Prophet",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Chuck Prophet, the San Francisco roots-rock songwriter, plays Moe's Alley in Santa Cruz on Thursday Feb 11 with his Make Out Quartet ($30 advance). (Background knowledge: ex-Green on Red, long a Bay Area Americana fixture.) A solid countercultural Americana pick, but the Santa Cruz drive lowers it.",
+  "researched_at": "2026-12-30T22:43:11+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Make Out Quartet lineup and format not in the truncated listing.",
+   "Green on Red history is background knowledge."
+  ]
+ },
  "ev_b8338508a310": {
   "evidence": [
    {
@@ -31808,6 +32285,25 @@
    "Recurring weekly event."
   ]
  },
+ "ev_c04f11296ed7": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: hosts an intermediate \"performance\" bluegrass jam (on stage, playing into a mic and to a crowd) 4-7 pm.",
+    "url": "https://californiabluegrass.org/event/horseshoe-jam/2027-03-28/"
+   }
+  ],
+  "fingerprint": "d3a72bf63463",
+  "fit": 20,
+  "performers": [],
+  "reason": "A weekly intermediate bluegrass performance jam at the Lucky Horseshoe in Bernal Heights. Fun to play in, but a jam rather than a show.",
+  "researched_at": "2026-12-30T22:43:11+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
+  ]
+ },
  "ev_c05b7e4575e4": {
   "evidence": [
    {
@@ -32886,6 +33382,38 @@
    "Neither band identified; quality and style (traditional vs. newgrass) unknown."
   ]
  },
+ "ev_c6a123a2fb9b": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Luciano (DE) at Sweetwater Music Hall on Feb 25, 2027",
+    "url": "https://www.jambase.com/show/luciano-de-sweetwater-music-hall-20270225"
+   }
+  ],
+  "fingerprint": "2fa8767705ce",
+  "fit": 35,
+  "performers": [
+   {
+    "known_for": "Bay Area roots-rock/Americana band (background knowledge)",
+    "name": "Jeffrey Halford and the Healers",
+    "significance": "local"
+   },
+   {
+    "known_for": "German rapper (background knowledge)",
+    "name": "Luciano (DE)",
+    "significance": "notable"
+   }
+  ],
+  "reason": "The sources disagree on this Feb 25 Sweetwater Music Hall date: JamBase lists 'Luciano (DE)', while Sweetwater's own page and Songkick point to Jeffrey Halford and the Healers. (Background knowledge: Halford is a Bay Area roots-rock and Americana songwriter, a modest fit; Luciano is a German rapper unlikely at this room.)",
+  "researched_at": "2026-12-30T22:43:11+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "unknown",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Which act is actually playing is unresolved; likely a bad merge of two listings.",
+   "Mill Valley is a drive from Oakland."
+  ]
+ },
  "ev_c6f0b66f5e3c": {
   "evidence": [
    {
@@ -33762,6 +34290,37 @@
    "Tribute status inferred from the name only."
   ]
  },
+ "ev_cad39d55754e": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: We will celebrate the release of this Petrucciani masterstroke with 'Kuumbwa' – The Story Behind the Album , featuring a conversation between Kuumbwa Co-Founder Tim Jackson, and the album's producer Zev Feldman.",
+    "url": "https://www.kuumbwajazz.org/calendar/master-class-michel-petruccianis-kuumbwa-the-story-behind-the-album/"
+   }
+  ],
+  "fingerprint": "0d487dafbfd4",
+  "fit": 35,
+  "performers": [
+   {
+    "known_for": "Archival jazz producer (background knowledge)",
+    "name": "Zev Feldman",
+    "significance": "notable"
+   },
+   {
+    "known_for": "Kuumbwa co-founder, Monterey Jazz Festival artistic director (background knowledge)",
+    "name": "Tim Jackson",
+    "significance": "notable"
+   }
+  ],
+  "reason": "A talk, not a concert: Kuumbwa co-founder Tim Jackson and producer Zev Feldman discuss the newly released 1987 Kuumbwa recording by Michel Petrucciani, Dave Holland and Eliot Zigmund, with listening samples. Interesting for jazz history, and it streams, but a Santa Cruz weeknight talk is a low priority for an outing.",
+  "researched_at": "2026-12-30T22:43:11+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Feldman's archival-release reputation is background knowledge."
+  ]
+ },
  "ev_cadee8918518": {
   "evidence": [
    {
@@ -34039,6 +34598,33 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Opener not listed.",
    "Career details are background knowledge."
+  ]
+ },
+ "ev_cd07a0af1a48": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Tara Clerkin Trio at Rickshaw Stop at 2027-01-18T20:00:00-0800",
+    "url": "https://www.songkick.com/concerts/43444088-tara-clerkin-trio-at-rickshaw-stop"
+   }
+  ],
+  "fingerprint": "0a6e4f694981",
+  "fit": 50,
+  "performers": [
+   {
+    "known_for": "Bristol experimental chamber-pop trio (background knowledge)",
+    "name": "Tara Clerkin Trio",
+    "significance": "notable"
+   }
+  ],
+  "reason": "Tara Clerkin Trio play the Rickshaw Stop on Monday Jan 18. (Background knowledge: a Bristol, UK trio making hazy, slow, jazz-tinged chamber pop on the World of Echo label, well regarded in UK experimental circles.) Intimate and adventurous, though more dream-pop than improvised jazz or roots.",
+  "researched_at": "2026-12-30T22:43:11+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "Identification and label are background knowledge; listing has no description.",
+   "Support acts unknown."
   ]
  },
  "ev_cdc8a7bfe767": {
@@ -34348,6 +34934,64 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "NYE pricing and the all-star band lineup are not named in the captured text.",
    "Sam Rudin not identified."
+  ]
+ },
+ "ev_cf31b7173ab6": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: (listing text is empty; title only: Ladysmith Black Mambazo)",
+    "url": "https://www.sffmc.org/community-folk-calendar/"
+   }
+  ],
+  "fingerprint": "5a7341475a58",
+  "fit": 60,
+  "performers": [
+   {
+    "known_for": "South African isicathamiya choir; Graceland (background knowledge)",
+    "name": "Ladysmith Black Mambazo",
+    "significance": "major"
+   }
+  ],
+  "reason": "Ladysmith Black Mambazo, the South African isicathamiya vocal group, is listed at the Freight & Salvage for Saturday Feb 13. (Background knowledge: multiple-Grammy winners known worldwide since Paul Simon's Graceland, now led by the sons of founder Joseph Shabalala.) A foundational traditional vocal group in a Berkeley room, though not his core roots or jazz lanes.",
+  "researched_at": "2026-12-30T22:43:11+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "possible",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "The only source is a community folk calendar with no description; time and venue details unconfirmed.",
+   "Group history is background knowledge."
+  ]
+ },
+ "ev_cf3484cd1bba": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: Altar De Fey originated in San Francisco in the early 1980s as part of the emerging musical form that would come to be known as Deathrock.",
+    "url": "https://tickets.venuepilot.com/e/altar-de-fey-scarlet-s-remains-the-gallery-in-retrograde-2027-03-12-ivy-room-albany-6b552c"
+   }
+  ],
+  "fingerprint": "ffecb393917e",
+  "fit": 12,
+  "performers": [
+   {
+    "known_for": "Early-1980s SF deathrock band",
+    "name": "Altar De Fey",
+    "significance": "local"
+   },
+   {
+    "known_for": "LA deathrock band with ex-Christian Death members",
+    "name": "Scarlet's Remains",
+    "significance": "local"
+   }
+  ],
+  "reason": "A deathrock bill at the Ivy Room led by Altar De Fey, an early-1980s San Francisco goth/deathrock band, with LA's Scarlet's Remains. Outside his roots, jazz, hip-hop and theater lanes; the rules score picked up a false 'musical' match.",
+  "researched_at": "2026-12-30T22:43:11+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run).",
+   "The 'musical' theater signal is a keyword false positive."
   ]
  },
  "ev_cf431bc6f5ce": {
@@ -35581,6 +36225,31 @@
    "Date, venue and lineup not checked against a live page (offline run).",
    "Who is in the band is not listed; assumed to be a tribute project from the name (background knowledge).",
    "Show time and price not in the captured text."
+  ]
+ },
+ "ev_d754e662fac3": {
+  "evidence": [
+   {
+    "finding": "Not fetched (offline run). Listing text captured by the collector: LOCAL SHOWCASE - BOWIE BDAY CELEBRATION",
+    "url": "https://tickets.venuepilot.com/e/fangs-on-fur-nox-novacula-guilty-strangers-false-flowers-2027-01-07-ivy-room-albany-65f137"
+   }
+  ],
+  "fingerprint": "61214f14f5f3",
+  "fit": 8,
+  "performers": [
+   {
+    "known_for": "Local band",
+    "name": "Chiara and the Cobras",
+    "significance": "none"
+   }
+  ],
+  "reason": "A local punk and rock showcase at the Ivy Room billed as a Bowie birthday celebration. Local bands in a tribute-themed night, outside his lanes.",
+  "researched_at": "2026-12-30T22:43:11+00:00",
+  "researcher": "Claude daily research task (offline)",
+  "ticket_status": "unverified",
+  "tier": "low",
+  "uncertainties": [
+   "Date, venue and lineup not checked against a live page (offline run)."
   ]
  },
  "ev_d76e760f2374": {
