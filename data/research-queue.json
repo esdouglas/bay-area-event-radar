@@ -1,478 +1,27 @@
 {
- "backlog": 884,
+ "backlog": 860,
  "count": 40,
- "generated_at": "2026-12-31T20:39:29+00:00",
+ "generated_at": "2026-12-31T22:46:05+00:00",
  "items": [
-  {
-   "city": "El Cerrito",
-   "date": "2027-01-05",
-   "description": "weekly blues jam, free",
-   "fingerprint": "a062e8172951",
-   "id": "ev_f81cb4e3ce76",
-   "other_urls": [],
-   "rules_score": 63.0,
-   "rules_tier": "strong",
-   "start": "2027-01-05T19:00:00-08:00",
-   "title": "Bluesday: Sounds of Santana",
-   "url": "https://littlehillelcerrito.com/events/",
-   "venue": "Little Hill Lounge",
-   "why_rules": [
-    "roots_adjacent: blues (+10)",
-    "intimate room: Little Hill Lounge (+14)",
-    "booking signal: Little Hill Lounge (+8)",
-    "listed by a taste-aligned calendar (+8)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-01-22",
-   "description": "The sensitive and sophisticated vocal stylings of Carla Helmbrecht are the perfect complement to the soulful, blues- and swing-influenced style of the Brad Leali ensemble. Not only do they explore classic jazz standards and original materials, but they are able to infuse historical and modern components to their unique arrangements. With a unique style and [...]",
-   "fingerprint": "fafa64b944fa",
-   "id": "ev_37ff432dbd83",
-   "other_urls": [],
-   "rules_score": 62.0,
-   "rules_tier": "strong",
-   "start": "2027-01-22T19:00:00-08:00",
-   "title": "The Brad Leali Jazz Quartet ft. Carla Helmbrecht",
-   "url": "https://keysjazzbistro.com/event/the-brad-leali-jazz-quartet-ft-carla-helmbrecht-10/",
-   "venue": "Keys Jazz Bistro",
-   "why_rules": [
-    "roots_adjacent: blues (+10)",
-    "jazz_core: jazz (+18)",
-    "intimate room: Keys Jazz Bistro (+14)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-01-16",
-   "description": "Cosmo Alleycats presents \"Old Sweet Songs\", a show celebrating enduring melodies, a bygone style of songwriting, and original songs that contend for placement in the Great American Canon. The group, Led by jazz vocalist Emily Day, \"one of the major singers in her field\" (Scott Yanow), endears audiences with their inviting musicality and playful improvisation,[...]",
-   "fingerprint": "c1e630671de0",
-   "id": "ev_1daa88518f48",
-   "other_urls": [],
-   "rules_score": 56.5,
-   "rules_tier": "strong",
-   "start": "2027-01-16T19:00:00-08:00",
-   "title": "\"Emily Day & Cosmo Alleycats\"",
-   "url": "https://keysjazzbistro.com/event/emily-day-cosmo-alleycats-9/",
-   "venue": "Keys Jazz Bistro",
-   "why_rules": [
-    "jazz_core: jazz, improvisation (+22)",
-    "intimate room: Keys Jazz Bistro (+14)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-01-20",
-   "description": "Patrick Wolff is a saxophone and clarinet player with a long history in the jazz scenes of New York City and San Francisco. His playing has been characterized by a focus on lyricism and an embrace of the whole lineage of jazz styles. Drummer Matt WIlson is widely recognized as one of the great drummers and bandleaders in jazz, and [...]",
-   "fingerprint": "af9489c9092f",
-   "id": "ev_746d47eadea4",
-   "other_urls": [],
-   "rules_score": 56.5,
-   "rules_tier": "strong",
-   "start": "2027-01-20T19:00:00-08:00",
-   "title": "Patrick Wolff Quartet feat. Matt Wilson",
-   "url": "https://keysjazzbistro.com/event/patrick-wolff-quartet-feat-matt-wilson-3/",
-   "venue": "Keys Jazz Bistro",
-   "why_rules": [
-    "jazz_core: jazz, saxophone (+22)",
-    "intimate room: Keys Jazz Bistro (+14)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-01-21",
-   "description": "Bay Area multi-instrumentalist Smith Dobson continues the Horns of SF series at Keys Jazz Bistro on the saxophone, with his long-running quartet, featuring Keith Saunders on piano, Eric Markowitz on bass, and Tony Johnson on drums. The quartet will be exploring material from the great American songbook, as well as bebop classics and originals.",
-   "fingerprint": "907725326a91",
-   "id": "ev_24060b8af738",
-   "other_urls": [],
-   "rules_score": 56.5,
-   "rules_tier": "strong",
-   "start": "2027-01-21T19:00:00-08:00",
-   "title": "Smith Dobson Quartet",
-   "url": "https://keysjazzbistro.com/event/smith-dobson-quartet-10/",
-   "venue": "Keys Jazz Bistro",
-   "why_rules": [
-    "jazz_core: jazz, saxophone (+22)",
-    "intimate room: Keys Jazz Bistro (+14)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-01-14",
-   "description": "Especially for jazz guitar enthusiasts: West Coast standard-bearers Jack Tone Riordan and Jeffrey Burr are your hosts for an evening of jazz guitar delights. Fans of Wes Montgomery, Jim Hall, Grant Green, Charlie Christian etc will not want to miss this special homage and celebration of six-string swingdom.",
-   "fingerprint": "a3525b1930c3",
-   "id": "ev_e7881c47e302",
-   "other_urls": [],
-   "rules_score": 55.0,
-   "rules_tier": "strong",
-   "start": "2027-01-14T19:00:00-08:00",
-   "title": "The Guitar Hang",
-   "url": "https://keysjazzbistro.com/event/the-guitar-hang-8/",
-   "venue": "Keys Jazz Bistro",
-   "why_rules": [
-    "jazz_core: jazz (+18)",
-    "intimate room: Keys Jazz Bistro (+14)"
-   ]
-  },
-  {
-   "city": "Santa Rosa",
-   "date": "2027-01-06",
-   "description": "",
-   "fingerprint": "e698cacaa582",
-   "id": "ev_b2b931d19975",
-   "other_urls": [],
-   "rules_score": 59.0,
-   "rules_tier": "strong",
-   "start": "2027-01-06T00:00:00-08:00",
-   "title": "BRNGRL & Redwood Chrome: The Reunion – Santa Rosa",
-   "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000FJH2vMAH",
-   "venue": "The Lost Church",
-   "why_rules": [
-    "legacy: reunion (+14)",
-    "intimate room: The Lost Church (+14)",
-    "booking signal: The Lost Church (+8)"
-   ]
-  },
-  {
-   "city": "Monterey",
-   "date": "2027-01-30",
-   "description": "JESSE APPLEMAN'S WEST COAST STRINGBAND WITH OTTER OPRY AT MONTEREY UNITED METHODIST CHURCH Let's start the year off right! How? By putting a big 🎶 on your calendar for Saturday, January 30th at 3pm , which is when Jesse Appelman's West Coast Stringband will hit the Otter Opry stage full force. The band unites standout musicians from the California bluegrass scene, crafting a sound defined by stron",
-   "fingerprint": "6e14468ed14f",
-   "id": "ev_771a54c39e54",
-   "other_urls": [],
-   "rules_score": 70.5,
-   "rules_tier": "strong",
-   "start": "2027-01-30T15:00:00-08:00",
-   "title": "Jesse Appelman's West Coast Stringband at Otter Opry",
-   "url": "https://californiabluegrass.org/event/jesse-appelmans-west-coast-stringband-at-otter-opry/",
-   "venue": "Monterey United Methodist Church",
-   "why_rules": [
-    "roots_core: old-time, old time, bluegrass, stringband (+38)",
-    "roots_adjacent: country (+10)",
-    "listed by a taste-aligned calendar (+8)",
-    "outside the core Bay Area (-6)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-01-15",
-   "description": "Rhonda Sauce is the kind of artist who reminds you why jazz matters. Hailing from the vibrant city of Oakland, California, Rhonda Sauce has quietly become one of the Bay Area's most versatile and compelling artists— she \"has the special voice, firmly rooted in the jazz greats while still oozing her special unique style\" (Dr. [...]",
-   "fingerprint": "42591a0b8701",
-   "id": "ev_c5a464f3336e",
-   "other_urls": [],
-   "rules_score": 52.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-15T19:00:00-08:00",
-   "title": "The Rhonda Sauce Quartet",
-   "url": "https://keysjazzbistro.com/event/the-rhonda-sauce-quartet/",
-   "venue": "Keys Jazz Bistro",
-   "why_rules": [
-    "jazz_core: jazz (+18)",
-    "intimate room: Keys Jazz Bistro (+14)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-01-16",
-   "description": "Ladies and Gentlemen, introducing Fog City Swing! The bay area's newest and hottest jazz and swing band featuring an electrifying three horn front line, stellar crooning vocals, and a swing till you drop rhythm section. Enjoy an evening of swing, hard bop, and even some classic pop favorites performed only the way they can! This [...]",
-   "fingerprint": "3e761709cd16",
-   "id": "ev_77bcdb0a4ecb",
-   "other_urls": [],
-   "rules_score": 52.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-16T21:00:00-08:00",
-   "title": "Fog City Swing",
-   "url": "https://keysjazzbistro.com/event/fog-city-swing-15/",
-   "venue": "Keys Jazz Bistro",
-   "why_rules": [
-    "jazz_core: jazz (+18)",
-    "intimate room: Keys Jazz Bistro (+14)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-01-17",
-   "description": "Julie Kelly is one of the most acclaimed vocalists on the West Coast jazz scene. The veteran singer just released her ninth album, FREEDOM JAZZ DANCE, an eclectic collection of 11 lesser done tunes including jazz, pop, and Brazilian standards, as well as one original. Freedom Jazz Dance follows her 2014 release Happy to Be. [...]",
-   "fingerprint": "454a969563c2",
-   "id": "ev_581a2f0c85de",
-   "other_urls": [],
-   "rules_score": 52.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-17T19:00:00-08:00",
-   "title": "Julie Kelly",
-   "url": "https://keysjazzbistro.com/event/julie-kelly/",
-   "venue": "Keys Jazz Bistro",
-   "why_rules": [
-    "jazz_core: jazz (+18)",
-    "intimate room: Keys Jazz Bistro (+14)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-01-23",
-   "description": "A true treasure of the Bay Area jazz scene, vocalist Paula West is celebrated for her rich contralto voice and deeply expressive interpretations of song.Her repertoire moves effortlessly from the Great American Songbook to inspired reinventions of music by artists like Bob Dylan, David Bowie, Lou Reed, and Johnny Cash, always delivered with nuance, emotional [...]",
-   "fingerprint": "9711092cd9c6",
-   "id": "ev_986dfd46d3d4",
-   "other_urls": [],
-   "rules_score": 52.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-23T21:00:00-08:00",
-   "title": "Paula West",
-   "url": "https://keysjazzbistro.com/event/paula-west-17/",
-   "venue": "Keys Jazz Bistro",
-   "why_rules": [
-    "jazz_core: jazz (+18)",
-    "intimate room: Keys Jazz Bistro (+14)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-01-22",
-   "description": "Based out of San Francisco, California The Anthony Paule Soul Orchestra, was founded in 2007, by guitarist/songwriter Anthony Paule. Inspired by authentic Soul and Blues recordings of the '60s and '70s, this dramatic horn driven extravagant act took shape. Known for having great, authentic singers, APSO invites newest member, the incomparable vocalist Willy Jordan into[...]",
-   "fingerprint": "60d86cd3e828",
-   "id": "ev_c26322fbcaac",
-   "other_urls": [],
-   "rules_score": 44.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-22T21:00:00-08:00",
-   "title": "The Anthony Paule Soul Orchestra",
-   "url": "https://keysjazzbistro.com/event/the-anthony-paule-soul-orchestra-4/",
-   "venue": "Keys Jazz Bistro",
-   "why_rules": [
-    "roots_adjacent: blues (+10)",
-    "intimate room: Keys Jazz Bistro (+14)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-01-13",
-   "description": "TRANSFORMATION features Adam Klipple's dynamic Hammond organ sound with the groove of Sylvia Cuenca on drums. Both are experienced band leaders and sought out side-people. They come together to perform the music of Freddie Bryant written over the last four decades. His work is rooted in the jazz he heard growing up in New York [...]",
-   "fingerprint": "d4e2ecef47ce",
-   "id": "ev_6811e0aff8e7",
-   "other_urls": [],
-   "rules_score": 42.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-13T19:00:00-08:00",
-   "title": "Freddie Bryant and TRANSFORMATION an ORGAN TRIO",
-   "url": "https://keysjazzbistro.com/event/freddie-bryant-and-transformationan-organ-trio/",
-   "venue": "Keys Jazz Bistro",
-   "why_rules": [
-    "jazz_core: jazz (+18)",
-    "intimacy: trio (+5)",
-    "noise_tribute: the music of (-18)",
-    "intimate room: Keys Jazz Bistro (+14)"
-   ]
-  },
-  {
-   "city": "Colfax",
-   "date": "2027-01-07",
-   "description": "Join us each week for an informal gathering of pickers and singers to share your favorite bluegrass songs and fiddle tunes. We'll provide sweet snacks to enjoy, and everyone is welcome to play or to listen. This is a free event, but kindly RSVP so that will know if we have enough space and snacks for everyone. You can easily do so by clicking here: https://www.craftfolkcollective.com/classes/music",
-   "fingerprint": "94b53b37ec96",
-   "id": "ev_ff088abd5000",
-   "other_urls": [],
-   "rules_score": 53.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-07T18:00:00-08:00",
-   "title": "Craftfolk Bluegrass and Oldtime Jam",
-   "url": "https://californiabluegrass.org/event/craftfolk-bluegrass-and-oldtime-jam/2027-01-07/",
-   "venue": "Craftfolk Collective",
-   "why_rules": [
-    "roots_core: oldtime, bluegrass, fiddle (+33)",
-    "theater_core: play (+14)",
-    "noise_other: classes (-25)",
-    "listed by a taste-aligned calendar (+8)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-01-29",
-   "description": "",
-   "fingerprint": "4091e061a25a",
-   "id": "ev_2c382601852e",
-   "other_urls": [],
-   "rules_score": 40.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-29T20:00:00-08:00",
-   "title": "Circadian String Quartet",
-   "url": "https://www.oldfirstconcerts.org/performance/circadian-string-quartet-friday-january-29-at-8-pm/",
-   "venue": "Old First Church",
-   "why_rules": [
-    "intimate room: Old First Church (+14)",
-    "listed by a taste-aligned calendar (+6)"
-   ]
-  },
-  {
-   "city": "Fort Bragg",
-   "date": "2027-03-07",
-   "description": "Rita Hosking with Sean Feder at Cucina Verona, Fort Bragg. Country-folk songs from the Northern California mountains, with Sean Feder on dobro, banjo and guitar. Sunday, March 7, 2027: dinner from our menu 5:30 PM, music 7:30 PM, on the heated patio. Festival-caliber artists in a room of sixty. $30 a seat; dinner ordered at the table. Tickets: cucinaverona.com/shows/rita-hosking · (707) 964-6844. ",
-   "fingerprint": "e0e620401657",
-   "id": "ev_b3b2ba664962",
-   "other_urls": [],
-   "rules_score": 62.0,
-   "rules_tier": "strong",
-   "start": "2027-03-07T17:30:00-08:00",
-   "title": "Dinner and a Show: Rita Hosking with Sean Feder at Cucina Verona",
-   "url": "https://californiabluegrass.org/event/dinner-and-a-show-rita-hosking-with-sean-feder-at-cucina-verona/",
-   "venue": "Cucina Verona",
-   "why_rules": [
-    "roots_core: banjo, dobro (+28)",
-    "roots_adjacent: folk, country (+12)",
-    "listed by a taste-aligned calendar (+8)",
-    "outside the core Bay Area (-6)"
-   ]
-  },
-  {
-   "city": "Colfax",
-   "date": "2027-01-14",
-   "description": "Join us each week for an informal gathering of pickers and singers to share your favorite bluegrass songs and fiddle tunes. We'll provide sweet snacks to enjoy, and everyone is welcome to play or to listen. This is a free event, but kindly RSVP so that will know if we have enough space and snacks for everyone. You can easily do so by clicking here: https://www.craftfolkcollective.com/classes/music",
-   "fingerprint": "17e70eae7247",
-   "id": "ev_ad2af4e24ace",
-   "other_urls": [],
-   "rules_score": 53.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-14T18:00:00-08:00",
-   "title": "Craftfolk Bluegrass and Oldtime Jam",
-   "url": "https://californiabluegrass.org/event/craftfolk-bluegrass-and-oldtime-jam/2027-01-14/",
-   "venue": "Craftfolk Collective",
-   "why_rules": [
-    "roots_core: oldtime, bluegrass, fiddle (+33)",
-    "theater_core: play (+14)",
-    "noise_other: classes (-25)",
-    "listed by a taste-aligned calendar (+8)"
-   ]
-  },
-  {
-   "city": "Colfax",
-   "date": "2027-01-21",
-   "description": "Join us each week for an informal gathering of pickers and singers to share your favorite bluegrass songs and fiddle tunes. We'll provide sweet snacks to enjoy, and everyone is welcome to play or to listen. This is a free event, but kindly RSVP so that will know if we have enough space and snacks for everyone. You can easily do so by clicking here: https://www.craftfolkcollective.com/classes/music",
-   "fingerprint": "93f44c6a3f6a",
-   "id": "ev_f40a910e3a6c",
-   "other_urls": [],
-   "rules_score": 50.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-21T18:00:00-08:00",
-   "title": "Craftfolk Bluegrass and Oldtime Jam",
-   "url": "https://californiabluegrass.org/event/craftfolk-bluegrass-and-oldtime-jam/2027-01-21/",
-   "venue": "Craftfolk Collective",
-   "why_rules": [
-    "roots_core: oldtime, bluegrass, fiddle (+33)",
-    "theater_core: play (+14)",
-    "noise_other: classes (-25)",
-    "listed by a taste-aligned calendar (+8)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2027-01-14",
-   "description": "with Magoo | Winter Tour 2027",
-   "fingerprint": "c86a64e0ad1f",
-   "id": "ev_c1ba17f0eefd",
-   "other_urls": [],
-   "rules_score": 60.0,
-   "rules_tier": "strong",
-   "start": "2027-01-14T19:30:00-08:00",
-   "title": "Greensky Bluegrass",
-   "url": "https://apeconcerts.com/events/greensky-bluegrass-270114/",
-   "venue": "The Bellwether",
-   "why_rules": [
-    "seed artist: Greensky Bluegrass (+15)",
-    "roots_core: bluegrass (+22)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-02-21",
-   "description": "Destroyer at Café du Nord at 2027-02-21T19:00:00-0800",
-   "fingerprint": "22e3af7965a3",
-   "id": "ev_b26d96484129",
-   "other_urls": [
-    "https://cafedunord.com/shows/2027-02-21-vortxz"
-   ],
-   "rules_score": 46.0,
-   "rules_tier": "inventory",
-   "start": "2027-02-21T19:00:00-08:00",
-   "title": "Destroyer",
-   "url": "https://www.songkick.com/concerts/43561548-destroyer-at-cafe-du-nord",
-   "venue": "Cafe du Nord",
-   "why_rules": [
-    "intimate room: Cafe du Nord (+14)",
-    "booking signal: Cafe du Nord (+8)",
-    "2 independent sources (+4)"
-   ]
-  },
-  {
-   "city": "Colfax",
-   "date": "2027-01-28",
-   "description": "Join us each week for an informal gathering of pickers and singers to share your favorite bluegrass songs and fiddle tunes. We'll provide sweet snacks to enjoy, and everyone is welcome to play or to listen. This is a free event, but kindly RSVP so that will know if we have enough space and snacks for everyone. You can easily do so by clicking here: https://www.craftfolkcollective.com/classes/music",
-   "fingerprint": "58f2db3045f0",
-   "id": "ev_f01f355f1873",
-   "other_urls": [],
-   "rules_score": 50.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-28T18:00:00-08:00",
-   "title": "Craftfolk Bluegrass and Oldtime Jam",
-   "url": "https://californiabluegrass.org/event/craftfolk-bluegrass-and-oldtime-jam/2027-01-28/",
-   "venue": "Craftfolk Collective",
-   "why_rules": [
-    "roots_core: oldtime, bluegrass, fiddle (+33)",
-    "theater_core: play (+14)",
-    "noise_other: classes (-25)",
-    "listed by a taste-aligned calendar (+8)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-01-01",
-   "description": "Fri, Jan 01",
-   "fingerprint": "291e5e418a0c",
-   "id": "ev_2a8556ce59e6",
-   "other_urls": [],
-   "rules_score": 37.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-01T19:00:00-08:00",
-   "title": "Benny Benack III & His NYC All-Star Rat Pack - Extended Stay!",
-   "url": "https://blackcatsf.turntabletickets.com/shows/14342/2027-01-01",
-   "venue": "Black Cat SF",
-   "why_rules": [
-    "intimate room: Black Cat SF (+14)"
-   ]
-  },
   {
    "city": "San Francisco",
    "date": "2027-01-02",
-   "description": "Sat, Jan 02",
-   "fingerprint": "f32bcbe43567",
-   "id": "ev_aefa44a81c89",
-   "other_urls": [],
-   "rules_score": 37.0,
+   "description": "Four Tet at Shed a at Pier 48 at 2027-01-02T20:00:00-0800",
+   "fingerprint": "df8ac5002960",
+   "id": "ev_f091438a9299",
+   "other_urls": [
+    "https://kalx.berkeley.edu/event/events-december-28-january3-2027/",
+    "https://allevents.in/san-francisco/four-tet-club-darc-season-2-nye-week-ages-21/210003060646707"
+   ],
+   "rules_score": 43.0,
    "rules_tier": "inventory",
-   "start": "2027-01-02T19:00:00-08:00",
-   "title": "Benny Benack III & His NYC All-Star Rat Pack - Extended Stay!",
-   "url": "https://blackcatsf.turntabletickets.com/shows/14342/2027-01-02",
-   "venue": "Black Cat SF",
+   "start": "2027-01-02T20:00:00-08:00",
+   "title": "Four Tet - Club Darc Season 2 NYE Week - Ages 21+",
+   "url": "https://www.songkick.com/concerts/43496735-four-tet-at-shed-a-at-pier-48",
+   "venue": "Shed a at Pier 48",
    "why_rules": [
-    "intimate room: Black Cat SF (+14)"
-   ]
-  },
-  {
-   "city": "Colfax",
-   "date": "2027-02-04",
-   "description": "Join us each week for an informal gathering of pickers and singers to share your favorite bluegrass songs and fiddle tunes. We'll provide sweet snacks to enjoy, and everyone is welcome to play or to listen. This is a free event, but kindly RSVP so that will know if we have enough space and snacks for everyone. You can easily do so by clicking here: https://www.craftfolkcollective.com/classes/music",
-   "fingerprint": "8d64a803c754",
-   "id": "ev_9b30ae4a1c02",
-   "other_urls": [],
-   "rules_score": 50.0,
-   "rules_tier": "inventory",
-   "start": "2027-02-04T18:00:00-08:00",
-   "title": "Craftfolk Bluegrass and Oldtime Jam",
-   "url": "https://californiabluegrass.org/event/craftfolk-bluegrass-and-oldtime-jam/2027-02-04/",
-   "venue": "Craftfolk Collective",
-   "why_rules": [
-    "roots_core: oldtime, bluegrass, fiddle (+33)",
-    "theater_core: play (+14)",
-    "noise_other: classes (-25)",
-    "listed by a taste-aligned calendar (+8)"
+    "listed by a taste-aligned calendar (+12)",
+    "3 independent sources (+8)"
    ]
   },
   {
@@ -767,6 +316,468 @@
    "why_rules": [
     "roots_core: bluegrass (+22)",
     "listed by a taste-aligned calendar (+8)"
+   ]
+  },
+  {
+   "city": "Colfax",
+   "date": "2027-02-11",
+   "description": "Join us each week for an informal gathering of pickers and singers to share your favorite bluegrass songs and fiddle tunes. We'll provide sweet snacks to enjoy, and everyone is welcome to play or to listen. This is a free event, but kindly RSVP so that will know if we have enough space and snacks for everyone. You can easily do so by clicking here: https://www.craftfolkcollective.com/classes/music",
+   "fingerprint": "e30e11b4570c",
+   "id": "ev_91c176fbac29",
+   "other_urls": [],
+   "rules_score": 50.0,
+   "rules_tier": "inventory",
+   "start": "2027-02-11T18:00:00-08:00",
+   "title": "Craftfolk Bluegrass and Oldtime Jam",
+   "url": "https://californiabluegrass.org/event/craftfolk-bluegrass-and-oldtime-jam/2027-02-11/",
+   "venue": "Craftfolk Collective",
+   "why_rules": [
+    "roots_core: oldtime, bluegrass, fiddle (+33)",
+    "theater_core: play (+14)",
+    "noise_other: classes (-25)",
+    "listed by a taste-aligned calendar (+8)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2026-12-31",
+   "description": "The Lost Church: The Set Up Comedy Show",
+   "fingerprint": "732a61af7055",
+   "id": "ev_a5c7f14b2fe0",
+   "other_urls": [],
+   "rules_score": 32.0,
+   "rules_tier": "inventory",
+   "start": "2026-12-31T00:00:00-08:00",
+   "title": "The Set Up Comedy Show",
+   "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/",
+   "venue": "The Lost Church",
+   "why_rules": [
+    "noise_other: comedy (-25)",
+    "intimate room: The Lost Church (+14)",
+    "booking signal: The Lost Church (+8)",
+    "listed by a taste-aligned calendar (+12)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2027-03-01",
+   "description": "Monthly open bluegrass pick in Thousand Oaks, CA organized by Whole Hog .",
+   "fingerprint": "25091ae1dc94",
+   "id": "ev_c98a0a1f2599",
+   "other_urls": [],
+   "rules_score": 50.0,
+   "rules_tier": "inventory",
+   "start": "2027-03-01T19:00:00-08:00",
+   "title": "Ham Jam Bluegrass Session",
+   "url": "https://californiabluegrass.org/event/ham-jam-bluegrass-session/2027-03-01/",
+   "venue": "",
+   "why_rules": [
+    "roots_core: bluegrass (+22)",
+    "listed by a taste-aligned calendar (+8)",
+    "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2027-01-30",
+   "description": "",
+   "fingerprint": "526048fe0d57",
+   "id": "ev_d10fb1910183",
+   "other_urls": [],
+   "rules_score": 60.0,
+   "rules_tier": "strong",
+   "start": "2027-01-30T17:00:00-08:00",
+   "title": "Vetiver & Nathan Salsburg Big Sur 1/30",
+   "url": "https://www.eventbrite.com/e/2005308153669?aff=oddtdtcreator",
+   "venue": "All Sales Final",
+   "why_rules": [
+    "seed artist: Nathan Salsburg (+25)",
+    "2 seed artists on the bill (+5)",
+    "listed by a taste-aligned calendar (+10)",
+    "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-01-13",
+   "description": "",
+   "fingerprint": "6d1d6d24a393",
+   "id": "ev_16c6b2405f72",
+   "other_urls": [],
+   "rules_score": 37.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-13T19:00:00-08:00",
+   "title": "Box Cutter, Kiori and Down Stairs",
+   "url": "https://dice.fm/event/6b2ae02eafc3640001deee22",
+   "venue": "Kilowatt",
+   "why_rules": [
+    "intimate room: Kilowatt (+14)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-01-13",
+   "description": "Wyatt Smith at Rickshaw Stop at 2027-01-13T19:45:00-0800",
+   "fingerprint": "3cadf05d4fb3",
+   "id": "ev_23e11c4a7d35",
+   "other_urls": [],
+   "rules_score": 37.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-13T19:45:00-08:00",
+   "title": "Wyatt Smith",
+   "url": "https://www.songkick.com/concerts/43571956-wyatt-smith-at-rickshaw-stop",
+   "venue": "Rickshaw Stop",
+   "why_rules": [
+    "intimate room: Rickshaw Stop (+14)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-03-14",
+   "description": "Celebrating Colemine Record's 25th Anniversary | Please note – there is a delivery delay set for 2 weeks prior to show.",
+   "fingerprint": "9236a1fe8408",
+   "id": "ev_3c3cda2111ee",
+   "other_urls": [
+    "https://apeconcerts.com/events/parlor-greens-270314/",
+    "https://www.songkick.com/concerts/43563593-parlor-greens-at-independent"
+   ],
+   "rules_score": 47.0,
+   "rules_tier": "inventory",
+   "start": "2027-03-14T20:00:00-07:00",
+   "title": "Colemine Revue",
+   "url": "https://www.theindependentsf.com/tm-event/colemine-revue/",
+   "venue": "The Independent",
+   "why_rules": [
+    "intimacy: parlor (+5)",
+    "intimate room: The Independent (+14)",
+    "3 independent sources (+8)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2027-02-18",
+   "description": "",
+   "fingerprint": "345c66797192",
+   "id": "ev_52f30d92bc25",
+   "other_urls": [],
+   "rules_score": 48.0,
+   "rules_tier": "inventory",
+   "start": "2027-02-18T19:30:00-08:00",
+   "title": "Noel Paul Stookey",
+   "url": "https://www.sffmc.org/community-folk-calendar/",
+   "venue": "Freight & Salvage",
+   "why_rules": [
+    "intimate room: Freight & Salvage (+14)",
+    "booking signal: Freight & Salvage (+8)",
+    "listed by a taste-aligned calendar (+14)",
+    "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-02-12",
+   "description": "Lael Neale at The Chapel at 2027-02-12T20:30:00-0800",
+   "fingerprint": "da2932d0a55d",
+   "id": "ev_73fb37f21bcc",
+   "other_urls": [],
+   "rules_score": 42.0,
+   "rules_tier": "inventory",
+   "start": "2027-02-12T20:30:00-08:00",
+   "title": "Lael Neale",
+   "url": "https://www.songkick.com/concerts/43464111-lael-neale-at-chapel",
+   "venue": "The Chapel",
+   "why_rules": [
+    "intimate room: The Chapel (+14)",
+    "booking signal: The Chapel (+8)"
+   ]
+  },
+  {
+   "city": "Sonoma",
+   "date": "2027-03-08",
+   "description": "At the Sonoma Community Center 6:30 – 8:30pm on the 2nd and 4th Monday of each month. 276 E. Napa St. room 210, Sonoma All bluegrass instruments and levels are welcome to come and pick! (Formerly called the Reel Roadhouse jam.)",
+   "fingerprint": "6dc72812d54e",
+   "id": "ev_7c07a4c7b20a",
+   "other_urls": [],
+   "rules_score": 54.0,
+   "rules_tier": "inventory",
+   "start": "2027-03-08T18:30:00-08:00",
+   "title": "Sonoma Town Bluegrass Jam",
+   "url": "https://californiabluegrass.org/event/sonoma-town-bluegrass-jam-formerly-the-reel-roadhouse-jamnew-time-and-place/2027-03-08/",
+   "venue": "Sonoma Community Center",
+   "why_rules": [
+    "roots_core: bluegrass (+22)",
+    "listed by a taste-aligned calendar (+8)",
+    "2 independent sources (+4)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-01-19",
+   "description": "True Widow at Great American Music Hall at 2027-01-19T20:00:00-0800",
+   "fingerprint": "4efd157e6448",
+   "id": "ev_8e420dacdee2",
+   "other_urls": [
+    "https://wl.seetickets.us/event/true-widow/707017?afflky=GreatAmericanMusicHall"
+   ],
+   "rules_score": 38.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-19T20:00:00-08:00",
+   "title": "True Widow",
+   "url": "https://www.songkick.com/concerts/43445741-true-widow-at-great-american-music-hall",
+   "venue": "Great American Music Hall",
+   "why_rules": [
+    "intimate room: Great American Music Hall (+14)",
+    "2 independent sources (+4)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-02-12",
+   "description": "Ely Oaks at The Independent at 2027-02-12T21:00:00-0800",
+   "fingerprint": "e2c2a5e51c93",
+   "id": "ev_a598e9edb034",
+   "other_urls": [
+    "https://www.theindependentsf.com/tm-event/ely-oaks/",
+    "https://apeconcerts.com/events/ely-oaks-270212/"
+   ],
+   "rules_score": 42.0,
+   "rules_tier": "inventory",
+   "start": "2027-02-12T21:00:00-08:00",
+   "title": "Ely Oaks",
+   "url": "https://www.songkick.com/concerts/43428816-ely-oaks-at-independent",
+   "venue": "The Independent",
+   "why_rules": [
+    "intimate room: The Independent (+14)",
+    "3 independent sources (+8)"
+   ]
+  },
+  {
+   "city": "Sacramento",
+   "date": "2027-03-14",
+   "description": "Weekly old time jam at Two Rivers Cider in Sacramento's Hollywood Park neighborhood. All levels welcome. Occasional bluegrass songs are called. The jam is moving to a private home during the month of December and January. Interested attendees can email the jam host for the address in December and January. The time on Sunday night, is the same. Please contact us at nfbrilliant@gmail.com",
+   "fingerprint": "37a9f6359295",
+   "id": "ev_d7ba9107399a",
+   "other_urls": [],
+   "rules_score": 55.0,
+   "rules_tier": "strong",
+   "start": "2027-03-14T18:00:00-07:00",
+   "title": "Two Rivers Cider Old Time Jam",
+   "url": "https://californiabluegrass.org/event/two-rivers-cider-old-time-jam/2027-03-14/",
+   "venue": "Two Rivers Cider",
+   "why_rules": [
+    "roots_core: old-time, old time, bluegrass (+33)",
+    "listed by a taste-aligned calendar (+8)",
+    "outside the core Bay Area (-6)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-01-14",
+   "description": "Dick Stusso at Rickshaw Stop at 2027-01-14T19:45:00-0800",
+   "fingerprint": "965204a37b95",
+   "id": "ev_0469ef1b3c85",
+   "other_urls": [],
+   "rules_score": 37.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-14T19:45:00-08:00",
+   "title": "Dick Stusso",
+   "url": "https://www.songkick.com/concerts/43571957-dick-stusso-at-rickshaw-stop",
+   "venue": "Rickshaw Stop",
+   "why_rules": [
+    "intimate room: Rickshaw Stop (+14)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2027-01-02",
+   "description": "9 Lives Warehouse, Oakland: Torena, Watch Your Fall, Iron Front, Apocryment, Darkness Everywhere",
+   "fingerprint": "c515b40bc245",
+   "id": "ev_55fa000a0ec6",
+   "other_urls": [],
+   "rules_score": 35.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-02T00:00:00-08:00",
+   "title": "Torena, Watch Your Fall, Iron Front, Apocryment, Darkness Everywhere",
+   "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/",
+   "venue": "9 Lives Warehouse, Oakland",
+   "why_rules": [
+    "listed by a taste-aligned calendar (+12)",
+    "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "Covina",
+   "date": "2027-02-13",
+   "description": "Jams are held at the Fret House 1pm to 3pm on: Saturday, March 14 Saturday, May 9th Then starting in July, 2026 every second Saturday of the month.",
+   "fingerprint": "9306a114e95f",
+   "id": "ev_9b7270889e18",
+   "other_urls": [],
+   "rules_score": 50.0,
+   "rules_tier": "inventory",
+   "start": "2027-02-13T13:00:00-08:00",
+   "title": "The Fret House Bluegrass Jam Sessions 2.0",
+   "url": "https://californiabluegrass.org/event/the-fret-house-bluegrass-jam-sessions-2-0/2027-02-13/",
+   "venue": "The Fret House",
+   "why_rules": [
+    "roots_core: bluegrass (+22)",
+    "listed by a taste-aligned calendar (+8)",
+    "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-01-20",
+   "description": "Escape from the ZOO at Kilowatt at 2027-01-20T20:00:00-0800",
+   "fingerprint": "36751dc39def",
+   "id": "ev_e6687be4b4ba",
+   "other_urls": [
+    "https://dice.fm/event/6ae8e0bd346df80001bf7e29"
+   ],
+   "rules_score": 38.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-20T20:00:00-08:00",
+   "title": "Escape From The Zoo and Hemmed Up",
+   "url": "https://www.songkick.com/concerts/43501272-escape-from-the-zoo-at-kilowatt",
+   "venue": "Kilowatt",
+   "why_rules": [
+    "intimate room: Kilowatt (+14)",
+    "2 independent sources (+4)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-01-20",
+   "description": "plum in the pit tour | Please note – there is a delivery delay set for 2 weeks prior to show. Artist Presale: 11/18 @ 10:00AM PST",
+   "fingerprint": "e221ad227982",
+   "id": "ev_f42c001106d8",
+   "other_urls": [
+    "https://apeconcerts.com/events/josh-conway-270120/"
+   ],
+   "rules_score": 38.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-20T20:00:00-08:00",
+   "title": "josh conway",
+   "url": "https://www.theindependentsf.com/tm-event/josh-conway/",
+   "venue": "The Independent",
+   "why_rules": [
+    "intimate room: The Independent (+14)",
+    "2 independent sources (+4)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2027-02-19",
+   "description": "",
+   "fingerprint": "4c9ad68bd06a",
+   "id": "ev_f62bbadbc1d5",
+   "other_urls": [],
+   "rules_score": 48.0,
+   "rules_tier": "inventory",
+   "start": "2027-02-19T20:00:00-08:00",
+   "title": "The High Kings",
+   "url": "https://www.sffmc.org/community-folk-calendar/",
+   "venue": "Freight & Salvage",
+   "why_rules": [
+    "intimate room: Freight & Salvage (+14)",
+    "booking signal: Freight & Salvage (+8)",
+    "listed by a taste-aligned calendar (+14)",
+    "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-04-03",
+   "description": "Som Dela (Portuguese for \"Her Music\") is an ensemble dedicated to Brazilian music by women composers, including Léa Freire, Luisa Mitre, Luciana Rabello, Chiquinha Gonzaga, Kerry Politzer, and our own band members. Featuring: Irene Sazer, violin; Jane Lenoir, flute; Rebecca Hass, piano; Michaelle Goerlitz, percussion. https://www.somdela.com/about $20 cover charge (cash at the door, please) / byob",
+   "fingerprint": "4858378a231f",
+   "id": "ev_47f84a1fbdb9",
+   "other_urls": [],
+   "rules_score": 42.0,
+   "rules_tier": "inventory",
+   "start": "2027-04-03T19:30:00-07:00",
+   "title": "Som Dela",
+   "url": "https://birdbeckett.com/event/som-dela/",
+   "venue": "Bird & Beckett",
+   "why_rules": [
+    "intimate room: Bird & Beckett (+14)",
+    "booking signal: Bird & Beckett (+8)"
+   ]
+  },
+  {
+   "city": "Mill Valley",
+   "date": "2027-01-15",
+   "description": "",
+   "fingerprint": "3b346b6aaec9",
+   "id": "ev_6b91ea875786",
+   "other_urls": [],
+   "rules_score": 42.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-15T19:00:00-08:00",
+   "title": "Break the Noise Youth Concert",
+   "url": "https://sweetwatermusichall.org/event/break-the-noise-youth-concert/sweetwater-music-hall/mill-valley-california/",
+   "venue": "Sweetwater Music Hall",
+   "why_rules": [
+    "intimate room: Sweetwater Music Hall (+14)",
+    "booking signal: Sweetwater Music Hall (+8)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2027-02-20",
+   "description": "",
+   "fingerprint": "9347ab570631",
+   "id": "ev_7c3ae1107cd7",
+   "other_urls": [],
+   "rules_score": 48.0,
+   "rules_tier": "inventory",
+   "start": "2027-02-20T20:00:00-08:00",
+   "title": "The High Kings",
+   "url": "https://www.sffmc.org/community-folk-calendar/",
+   "venue": "Freight & Salvage",
+   "why_rules": [
+    "intimate room: Freight & Salvage (+14)",
+    "booking signal: Freight & Salvage (+8)",
+    "listed by a taste-aligned calendar (+14)",
+    "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-02-14",
+   "description": "Ikkimel at The Independent at 2027-02-14T20:00:00-0800",
+   "fingerprint": "95dd2c6e228c",
+   "id": "ev_e0ad8fe014e2",
+   "other_urls": [
+    "https://www.theindependentsf.com/tm-event/ikkimel/",
+    "https://apeconcerts.com/events/ikkimel-270214/"
+   ],
+   "rules_score": 42.0,
+   "rules_tier": "inventory",
+   "start": "2027-02-14T20:00:00-08:00",
+   "title": "Ikkimel",
+   "url": "https://www.songkick.com/concerts/43421603-ikkimel-at-independent",
+   "venue": "The Independent",
+   "why_rules": [
+    "intimate room: The Independent (+14)",
+    "3 independent sources (+8)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2027-01-03",
+   "description": "The DeLuxe: 3pm Rumi Abe Trio; 6:30pm Night School",
+   "fingerprint": "49ab6a95a5eb",
+   "id": "ev_f543d249e2ab",
+   "other_urls": [],
+   "rules_score": 40.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-03T00:00:00-08:00",
+   "title": "3pm Rumi Abe Trio; 6:30pm Night School",
+   "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/",
+   "venue": "The DeLuxe",
+   "why_rules": [
+    "intimacy: trio (+5)",
+    "listed by a taste-aligned calendar (+12)",
+    "location unresolved (no penalty)"
    ]
   }
  ]
