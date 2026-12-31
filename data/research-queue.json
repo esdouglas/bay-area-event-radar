@@ -1,8 +1,28 @@
 {
- "backlog": 893,
+ "backlog": 884,
  "count": 40,
- "generated_at": "2026-12-31T00:05:16+00:00",
+ "generated_at": "2026-12-31T20:39:29+00:00",
  "items": [
+  {
+   "city": "El Cerrito",
+   "date": "2027-01-05",
+   "description": "weekly blues jam, free",
+   "fingerprint": "a062e8172951",
+   "id": "ev_f81cb4e3ce76",
+   "other_urls": [],
+   "rules_score": 63.0,
+   "rules_tier": "strong",
+   "start": "2027-01-05T19:00:00-08:00",
+   "title": "Bluesday: Sounds of Santana",
+   "url": "https://littlehillelcerrito.com/events/",
+   "venue": "Little Hill Lounge",
+   "why_rules": [
+    "roots_adjacent: blues (+10)",
+    "intimate room: Little Hill Lounge (+14)",
+    "booking signal: Little Hill Lounge (+8)",
+    "listed by a taste-aligned calendar (+8)"
+   ]
+  },
   {
    "city": "San Francisco",
    "date": "2027-01-22",
@@ -77,6 +97,24 @@
    ]
   },
   {
+   "city": "San Francisco",
+   "date": "2027-01-14",
+   "description": "Especially for jazz guitar enthusiasts: West Coast standard-bearers Jack Tone Riordan and Jeffrey Burr are your hosts for an evening of jazz guitar delights. Fans of Wes Montgomery, Jim Hall, Grant Green, Charlie Christian etc will not want to miss this special homage and celebration of six-string swingdom.",
+   "fingerprint": "a3525b1930c3",
+   "id": "ev_e7881c47e302",
+   "other_urls": [],
+   "rules_score": 55.0,
+   "rules_tier": "strong",
+   "start": "2027-01-14T19:00:00-08:00",
+   "title": "The Guitar Hang",
+   "url": "https://keysjazzbistro.com/event/the-guitar-hang-8/",
+   "venue": "Keys Jazz Bistro",
+   "why_rules": [
+    "jazz_core: jazz (+18)",
+    "intimate room: Keys Jazz Bistro (+14)"
+   ]
+  },
+  {
    "city": "Santa Rosa",
    "date": "2027-01-06",
    "description": "",
@@ -93,24 +131,6 @@
     "legacy: reunion (+14)",
     "intimate room: The Lost Church (+14)",
     "booking signal: The Lost Church (+8)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-01-14",
-   "description": "Especially for jazz guitar enthusiasts: West Coast standard-bearers Jack Tone Riordan and Jeffrey Burr are your hosts for an evening of jazz guitar delights. Fans of Wes Montgomery, Jim Hall, Grant Green, Charlie Christian etc will not want to miss this special homage and celebration of six-string swingdom.",
-   "fingerprint": "a3525b1930c3",
-   "id": "ev_e7881c47e302",
-   "other_urls": [],
-   "rules_score": 52.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-14T19:00:00-08:00",
-   "title": "The Guitar Hang",
-   "url": "https://keysjazzbistro.com/event/the-guitar-hang-8/",
-   "venue": "Keys Jazz Bistro",
-   "why_rules": [
-    "jazz_core: jazz (+18)",
-    "intimate room: Keys Jazz Bistro (+14)"
    ]
   },
   {
@@ -308,7 +328,7 @@
    "fingerprint": "17e70eae7247",
    "id": "ev_ad2af4e24ace",
    "other_urls": [],
-   "rules_score": 50.0,
+   "rules_score": 53.0,
    "rules_tier": "inventory",
    "start": "2027-01-14T18:00:00-08:00",
    "title": "Craftfolk Bluegrass and Oldtime Jam",
@@ -339,6 +359,25 @@
     "theater_core: play (+14)",
     "noise_other: classes (-25)",
     "listed by a taste-aligned calendar (+8)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2027-01-14",
+   "description": "with Magoo | Winter Tour 2027",
+   "fingerprint": "c86a64e0ad1f",
+   "id": "ev_c1ba17f0eefd",
+   "other_urls": [],
+   "rules_score": 60.0,
+   "rules_tier": "strong",
+   "start": "2027-01-14T19:30:00-08:00",
+   "title": "Greensky Bluegrass",
+   "url": "https://apeconcerts.com/events/greensky-bluegrass-270114/",
+   "venue": "The Bellwether",
+   "why_rules": [
+    "seed artist: Greensky Bluegrass (+15)",
+    "roots_core: bluegrass (+22)",
+    "location unresolved (no penalty)"
    ]
   },
   {
@@ -475,6 +514,23 @@
   },
   {
    "city": "San Francisco",
+   "date": "2027-01-10",
+   "description": "",
+   "fingerprint": "7f6cf155435b",
+   "id": "ev_4ff5527bbab8",
+   "other_urls": [],
+   "rules_score": 37.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-10T19:00:00-08:00",
+   "title": "Spongebath, Electric Machine Gun Tits and Ajar",
+   "url": "https://dice.fm/event/6b12e3d782f23b000116e57e",
+   "venue": "Kilowatt",
+   "why_rules": [
+    "intimate room: Kilowatt (+14)"
+   ]
+  },
+  {
+   "city": "San Francisco",
    "date": "2027-02-09",
    "description": "Third Night Added By Popular Demand! | Please note – there is a delivery delay set for 2 weeks prior to show.",
    "fingerprint": "70dce2555882",
@@ -550,64 +606,6 @@
    ]
   },
   {
-   "city": "",
-   "date": "2027-05-04",
-   "description": "Every 1st Tuesday from 6:00 PM there is jamming outside Round Table pizza while waiting for the FREE concert. At 7:00 PM there is an opening band playing inside until the headliner band starts at 8:00 PM. NCBFC Concert and jam is held at Round Table Pizza , 1161 E. Washington Ave, Corner Ash & Washington Streets, Escondido, CA 92025. All ages from beginner to advanced players welcome.",
-   "fingerprint": "6fd9bb70a325",
-   "id": "ev_05eb1ab723c0",
-   "other_urls": [],
-   "rules_score": 60.0,
-   "rules_tier": "strong",
-   "start": "2027-05-04T18:00:00-07:00",
-   "title": "North County Bluegrass and Folk Club 1st Tuesday RT jam and FREE concert",
-   "url": "https://californiabluegrass.org/event/north-county-bluegrass-and-folk-club-1st-tuesday-rt-jam-and-free-concert/2027-05-04/",
-   "venue": "",
-   "why_rules": [
-    "roots_core: bluegrass (+22)",
-    "roots_adjacent: folk (+10)",
-    "listed by a taste-aligned calendar (+8)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2027-06-01",
-   "description": "Every 1st Tuesday from 6:00 PM there is jamming outside Round Table pizza while waiting for the FREE concert. At 7:00 PM there is an opening band playing inside until the headliner band starts at 8:00 PM. NCBFC Concert and jam is held at Round Table Pizza , 1161 E. Washington Ave, Corner Ash & Washington Streets, Escondido, CA 92025. All ages from beginner to advanced players welcome.",
-   "fingerprint": "78a79770e0e9",
-   "id": "ev_1e08c046bd65",
-   "other_urls": [],
-   "rules_score": 60.0,
-   "rules_tier": "strong",
-   "start": "2027-06-01T18:00:00-07:00",
-   "title": "North County Bluegrass and Folk Club 1st Tuesday RT jam and FREE concert",
-   "url": "https://californiabluegrass.org/event/north-county-bluegrass-and-folk-club-1st-tuesday-rt-jam-and-free-concert/2027-06-01/",
-   "venue": "",
-   "why_rules": [
-    "roots_core: bluegrass (+22)",
-    "roots_adjacent: folk (+10)",
-    "listed by a taste-aligned calendar (+8)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-30",
-   "description": "Fox Theater: Primus, Secret Chiefs 3",
-   "fingerprint": "81aeaa0104ad",
-   "id": "ev_360d36ed6a01",
-   "other_urls": [],
-   "rules_score": 35.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-30T00:00:00-08:00",
-   "title": "Primus, Secret Chiefs 3",
-   "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/",
-   "venue": "Fox Theater Oakland",
-   "why_rules": [
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
    "city": "Menlo Park",
    "date": "2027-02-04",
    "description": "Fred Tackett at The Guild Theatre on Feb 4, 2027",
@@ -672,25 +670,6 @@
   },
   {
    "city": "",
-   "date": "2026-12-30",
-   "description": "Mr. Tipple's: Hannah Mayer Trio",
-   "fingerprint": "a25a47a0c377",
-   "id": "ev_b2ed95ea213d",
-   "other_urls": [],
-   "rules_score": 40.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-30T00:00:00-08:00",
-   "title": "Hannah Mayer Trio",
-   "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/",
-   "venue": "Mr. Tipple's",
-   "why_rules": [
-    "intimacy: trio (+5)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "",
    "date": "2027-02-04",
    "description": "",
    "fingerprint": "1863889ae295",
@@ -707,6 +686,46 @@
     "listed by a taste-aligned calendar (+14)",
     "location unresolved (no penalty)",
     "heuristic text extraction, unverified (-8)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2027-05-04",
+   "description": "Every 1st Tuesday from 6:00 PM there is jamming outside Round Table pizza while waiting for the FREE concert. At 7:00 PM there is an opening band playing inside until the headliner band starts at 8:00 PM. NCBFC Concert and jam is held at Round Table Pizza , 1161 E. Washington Ave, Corner Ash & Washington Streets, Escondido, CA 92025. All ages from beginner to advanced players welcome.",
+   "fingerprint": "6fd9bb70a325",
+   "id": "ev_05eb1ab723c0",
+   "other_urls": [],
+   "rules_score": 60.0,
+   "rules_tier": "strong",
+   "start": "2027-05-04T18:00:00-07:00",
+   "title": "North County Bluegrass and Folk Club 1st Tuesday RT jam and FREE concert",
+   "url": "https://californiabluegrass.org/event/north-county-bluegrass-and-folk-club-1st-tuesday-rt-jam-and-free-concert/2027-05-04/",
+   "venue": "",
+   "why_rules": [
+    "roots_core: bluegrass (+22)",
+    "roots_adjacent: folk (+10)",
+    "listed by a taste-aligned calendar (+8)",
+    "location unresolved (no penalty)"
+   ]
+  },
+  {
+   "city": "",
+   "date": "2027-06-01",
+   "description": "Every 1st Tuesday from 6:00 PM there is jamming outside Round Table pizza while waiting for the FREE concert. At 7:00 PM there is an opening band playing inside until the headliner band starts at 8:00 PM. NCBFC Concert and jam is held at Round Table Pizza , 1161 E. Washington Ave, Corner Ash & Washington Streets, Escondido, CA 92025. All ages from beginner to advanced players welcome.",
+   "fingerprint": "78a79770e0e9",
+   "id": "ev_1e08c046bd65",
+   "other_urls": [],
+   "rules_score": 60.0,
+   "rules_tier": "strong",
+   "start": "2027-06-01T18:00:00-07:00",
+   "title": "North County Bluegrass and Folk Club 1st Tuesday RT jam and FREE concert",
+   "url": "https://californiabluegrass.org/event/north-county-bluegrass-and-folk-club-1st-tuesday-rt-jam-and-free-concert/2027-06-01/",
+   "venue": "",
+   "why_rules": [
+    "roots_core: bluegrass (+22)",
+    "roots_adjacent: folk (+10)",
+    "listed by a taste-aligned calendar (+8)",
+    "location unresolved (no penalty)"
    ]
   },
   {
@@ -747,26 +766,6 @@
    "venue": "Rockin Robbies – El Cerrito",
    "why_rules": [
     "roots_core: bluegrass (+22)",
-    "listed by a taste-aligned calendar (+8)"
-   ]
-  },
-  {
-   "city": "Colfax",
-   "date": "2027-02-11",
-   "description": "Join us each week for an informal gathering of pickers and singers to share your favorite bluegrass songs and fiddle tunes. We'll provide sweet snacks to enjoy, and everyone is welcome to play or to listen. This is a free event, but kindly RSVP so that will know if we have enough space and snacks for everyone. You can easily do so by clicking here: https://www.craftfolkcollective.com/classes/music",
-   "fingerprint": "e30e11b4570c",
-   "id": "ev_91c176fbac29",
-   "other_urls": [],
-   "rules_score": 50.0,
-   "rules_tier": "inventory",
-   "start": "2027-02-11T18:00:00-08:00",
-   "title": "Craftfolk Bluegrass and Oldtime Jam",
-   "url": "https://californiabluegrass.org/event/craftfolk-bluegrass-and-oldtime-jam/2027-02-11/",
-   "venue": "Craftfolk Collective",
-   "why_rules": [
-    "roots_core: oldtime, bluegrass, fiddle (+33)",
-    "theater_core: play (+14)",
-    "noise_other: classes (-25)",
     "listed by a taste-aligned calendar (+8)"
    ]
   }
