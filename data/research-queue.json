@@ -1,7 +1,7 @@
 {
- "backlog": 892,
+ "backlog": 907,
  "count": 40,
- "generated_at": "2026-12-29T22:46:31+00:00",
+ "generated_at": "2026-12-31T00:01:45+00:00",
  "items": [
   {
    "city": "Berkeley",
@@ -20,6 +20,276 @@
     "roots_core: cajun, zydeco (+28)",
     "intimacy: duo (+5)",
     "intimate room: Ashkenaz (+14)"
+   ]
+  },
+  {
+   "city": "Santa Rosa",
+   "date": "2027-01-06",
+   "description": "",
+   "fingerprint": "e698cacaa582",
+   "id": "ev_b2b931d19975",
+   "other_urls": [],
+   "rules_score": 59.0,
+   "rules_tier": "strong",
+   "start": "2027-01-06T00:00:00-08:00",
+   "title": "BRNGRL & Redwood Chrome: The Reunion – Santa Rosa",
+   "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000FJH2vMAH",
+   "venue": "The Lost Church",
+   "why_rules": [
+    "legacy: reunion (+14)",
+    "intimate room: The Lost Church (+14)",
+    "booking signal: The Lost Church (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-01-14",
+   "description": "Especially for jazz guitar enthusiasts: West Coast standard-bearers Jack Tone Riordan and Jeffrey Burr are your hosts for an evening of jazz guitar delights. Fans of Wes Montgomery, Jim Hall, Grant Green, Charlie Christian etc will not want to miss this special homage and celebration of six-string swingdom.",
+   "fingerprint": "a3525b1930c3",
+   "id": "ev_e7881c47e302",
+   "other_urls": [],
+   "rules_score": 52.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-14T19:00:00-08:00",
+   "title": "The Guitar Hang",
+   "url": "https://keysjazzbistro.com/event/the-guitar-hang-8/",
+   "venue": "Keys Jazz Bistro",
+   "why_rules": [
+    "jazz_core: jazz (+18)",
+    "intimate room: Keys Jazz Bistro (+14)"
+   ]
+  },
+  {
+   "city": "Monterey",
+   "date": "2027-01-30",
+   "description": "JESSE APPLEMAN'S WEST COAST STRINGBAND WITH OTTER OPRY AT MONTEREY UNITED METHODIST CHURCH Let's start the year off right! How? By putting a big 🎶 on your calendar for Saturday, January 30th at 3pm , which is when Jesse Appelman's West Coast Stringband will hit the Otter Opry stage full force. The band unites standout musicians from the California bluegrass scene, crafting a sound defined by stron",
+   "fingerprint": "6e14468ed14f",
+   "id": "ev_771a54c39e54",
+   "other_urls": [],
+   "rules_score": 70.5,
+   "rules_tier": "strong",
+   "start": "2027-01-30T15:00:00-08:00",
+   "title": "Jesse Appelman's West Coast Stringband at Otter Opry",
+   "url": "https://californiabluegrass.org/event/jesse-appelmans-west-coast-stringband-at-otter-opry/",
+   "venue": "Monterey United Methodist Church",
+   "why_rules": [
+    "roots_core: old-time, old time, bluegrass, stringband (+38)",
+    "roots_adjacent: country (+10)",
+    "listed by a taste-aligned calendar (+8)",
+    "outside the core Bay Area (-6)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-01-13",
+   "description": "TRANSFORMATION features Adam Klipple's dynamic Hammond organ sound with the groove of Sylvia Cuenca on drums. Both are experienced band leaders and sought out side-people. They come together to perform the music of Freddie Bryant written over the last four decades. His work is rooted in the jazz he heard growing up in New York [...]",
+   "fingerprint": "d4e2ecef47ce",
+   "id": "ev_6811e0aff8e7",
+   "other_urls": [],
+   "rules_score": 42.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-13T19:00:00-08:00",
+   "title": "Freddie Bryant and TRANSFORMATION an ORGAN TRIO",
+   "url": "https://keysjazzbistro.com/event/freddie-bryant-and-transformationan-organ-trio/",
+   "venue": "Keys Jazz Bistro",
+   "why_rules": [
+    "jazz_core: jazz (+18)",
+    "intimacy: trio (+5)",
+    "noise_tribute: the music of (-18)",
+    "intimate room: Keys Jazz Bistro (+14)"
+   ]
+  },
+  {
+   "city": "Colfax",
+   "date": "2027-01-07",
+   "description": "Join us each week for an informal gathering of pickers and singers to share your favorite bluegrass songs and fiddle tunes. We'll provide sweet snacks to enjoy, and everyone is welcome to play or to listen. This is a free event, but kindly RSVP so that will know if we have enough space and snacks for everyone. You can easily do so by clicking here: https://www.craftfolkcollective.com/classes/music",
+   "fingerprint": "94b53b37ec96",
+   "id": "ev_ff088abd5000",
+   "other_urls": [],
+   "rules_score": 53.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-07T18:00:00-08:00",
+   "title": "Craftfolk Bluegrass and Oldtime Jam",
+   "url": "https://californiabluegrass.org/event/craftfolk-bluegrass-and-oldtime-jam/2027-01-07/",
+   "venue": "Craftfolk Collective",
+   "why_rules": [
+    "roots_core: oldtime, bluegrass, fiddle (+33)",
+    "theater_core: play (+14)",
+    "noise_other: classes (-25)",
+    "listed by a taste-aligned calendar (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-01-29",
+   "description": "",
+   "fingerprint": "4091e061a25a",
+   "id": "ev_2c382601852e",
+   "other_urls": [],
+   "rules_score": 40.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-29T20:00:00-08:00",
+   "title": "Circadian String Quartet",
+   "url": "https://www.oldfirstconcerts.org/performance/circadian-string-quartet-friday-january-29-at-8-pm/",
+   "venue": "Old First Church",
+   "why_rules": [
+    "intimate room: Old First Church (+14)",
+    "listed by a taste-aligned calendar (+6)"
+   ]
+  },
+  {
+   "city": "Fort Bragg",
+   "date": "2027-03-07",
+   "description": "Rita Hosking with Sean Feder at Cucina Verona, Fort Bragg. Country-folk songs from the Northern California mountains, with Sean Feder on dobro, banjo and guitar. Sunday, March 7, 2027: dinner from our menu 5:30 PM, music 7:30 PM, on the heated patio. Festival-caliber artists in a room of sixty. $30 a seat; dinner ordered at the table. Tickets: cucinaverona.com/shows/rita-hosking · (707) 964-6844. ",
+   "fingerprint": "e0e620401657",
+   "id": "ev_b3b2ba664962",
+   "other_urls": [],
+   "rules_score": 62.0,
+   "rules_tier": "strong",
+   "start": "2027-03-07T17:30:00-08:00",
+   "title": "Dinner and a Show: Rita Hosking with Sean Feder at Cucina Verona",
+   "url": "https://californiabluegrass.org/event/dinner-and-a-show-rita-hosking-with-sean-feder-at-cucina-verona/",
+   "venue": "Cucina Verona",
+   "why_rules": [
+    "roots_core: banjo, dobro (+28)",
+    "roots_adjacent: folk, country (+12)",
+    "listed by a taste-aligned calendar (+8)",
+    "outside the core Bay Area (-6)"
+   ]
+  },
+  {
+   "city": "Colfax",
+   "date": "2027-01-14",
+   "description": "Join us each week for an informal gathering of pickers and singers to share your favorite bluegrass songs and fiddle tunes. We'll provide sweet snacks to enjoy, and everyone is welcome to play or to listen. This is a free event, but kindly RSVP so that will know if we have enough space and snacks for everyone. You can easily do so by clicking here: https://www.craftfolkcollective.com/classes/music",
+   "fingerprint": "17e70eae7247",
+   "id": "ev_ad2af4e24ace",
+   "other_urls": [],
+   "rules_score": 50.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-14T18:00:00-08:00",
+   "title": "Craftfolk Bluegrass and Oldtime Jam",
+   "url": "https://californiabluegrass.org/event/craftfolk-bluegrass-and-oldtime-jam/2027-01-14/",
+   "venue": "Craftfolk Collective",
+   "why_rules": [
+    "roots_core: oldtime, bluegrass, fiddle (+33)",
+    "theater_core: play (+14)",
+    "noise_other: classes (-25)",
+    "listed by a taste-aligned calendar (+8)"
+   ]
+  },
+  {
+   "city": "Colfax",
+   "date": "2027-01-21",
+   "description": "Join us each week for an informal gathering of pickers and singers to share your favorite bluegrass songs and fiddle tunes. We'll provide sweet snacks to enjoy, and everyone is welcome to play or to listen. This is a free event, but kindly RSVP so that will know if we have enough space and snacks for everyone. You can easily do so by clicking here: https://www.craftfolkcollective.com/classes/music",
+   "fingerprint": "93f44c6a3f6a",
+   "id": "ev_f40a910e3a6c",
+   "other_urls": [],
+   "rules_score": 50.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-21T18:00:00-08:00",
+   "title": "Craftfolk Bluegrass and Oldtime Jam",
+   "url": "https://californiabluegrass.org/event/craftfolk-bluegrass-and-oldtime-jam/2027-01-21/",
+   "venue": "Craftfolk Collective",
+   "why_rules": [
+    "roots_core: oldtime, bluegrass, fiddle (+33)",
+    "theater_core: play (+14)",
+    "noise_other: classes (-25)",
+    "listed by a taste-aligned calendar (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-02-21",
+   "description": "Destroyer at Café du Nord at 2027-02-21T19:00:00-0800",
+   "fingerprint": "22e3af7965a3",
+   "id": "ev_b26d96484129",
+   "other_urls": [
+    "https://cafedunord.com/shows/2027-02-21-vortxz"
+   ],
+   "rules_score": 46.0,
+   "rules_tier": "inventory",
+   "start": "2027-02-21T19:00:00-08:00",
+   "title": "Destroyer",
+   "url": "https://www.songkick.com/concerts/43561548-destroyer-at-cafe-du-nord",
+   "venue": "Cafe du Nord",
+   "why_rules": [
+    "intimate room: Cafe du Nord (+14)",
+    "booking signal: Cafe du Nord (+8)",
+    "2 independent sources (+4)"
+   ]
+  },
+  {
+   "city": "Colfax",
+   "date": "2027-01-28",
+   "description": "Join us each week for an informal gathering of pickers and singers to share your favorite bluegrass songs and fiddle tunes. We'll provide sweet snacks to enjoy, and everyone is welcome to play or to listen. This is a free event, but kindly RSVP so that will know if we have enough space and snacks for everyone. You can easily do so by clicking here: https://www.craftfolkcollective.com/classes/music",
+   "fingerprint": "58f2db3045f0",
+   "id": "ev_f01f355f1873",
+   "other_urls": [],
+   "rules_score": 50.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-28T18:00:00-08:00",
+   "title": "Craftfolk Bluegrass and Oldtime Jam",
+   "url": "https://californiabluegrass.org/event/craftfolk-bluegrass-and-oldtime-jam/2027-01-28/",
+   "venue": "Craftfolk Collective",
+   "why_rules": [
+    "roots_core: oldtime, bluegrass, fiddle (+33)",
+    "theater_core: play (+14)",
+    "noise_other: classes (-25)",
+    "listed by a taste-aligned calendar (+8)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-01-01",
+   "description": "Fri, Jan 01",
+   "fingerprint": "291e5e418a0c",
+   "id": "ev_2a8556ce59e6",
+   "other_urls": [],
+   "rules_score": 37.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-01T19:00:00-08:00",
+   "title": "Benny Benack III & His NYC All-Star Rat Pack - Extended Stay!",
+   "url": "https://blackcatsf.turntabletickets.com/shows/14342/2027-01-01",
+   "venue": "Black Cat SF",
+   "why_rules": [
+    "intimate room: Black Cat SF (+14)"
+   ]
+  },
+  {
+   "city": "San Francisco",
+   "date": "2027-01-02",
+   "description": "Sat, Jan 02",
+   "fingerprint": "f32bcbe43567",
+   "id": "ev_aefa44a81c89",
+   "other_urls": [],
+   "rules_score": 37.0,
+   "rules_tier": "inventory",
+   "start": "2027-01-02T19:00:00-08:00",
+   "title": "Benny Benack III & His NYC All-Star Rat Pack - Extended Stay!",
+   "url": "https://blackcatsf.turntabletickets.com/shows/14342/2027-01-02",
+   "venue": "Black Cat SF",
+   "why_rules": [
+    "intimate room: Black Cat SF (+14)"
+   ]
+  },
+  {
+   "city": "Colfax",
+   "date": "2027-02-04",
+   "description": "Join us each week for an informal gathering of pickers and singers to share your favorite bluegrass songs and fiddle tunes. We'll provide sweet snacks to enjoy, and everyone is welcome to play or to listen. This is a free event, but kindly RSVP so that will know if we have enough space and snacks for everyone. You can easily do so by clicking here: https://www.craftfolkcollective.com/classes/music",
+   "fingerprint": "8d64a803c754",
+   "id": "ev_9b30ae4a1c02",
+   "other_urls": [],
+   "rules_score": 50.0,
+   "rules_tier": "inventory",
+   "start": "2027-02-04T18:00:00-08:00",
+   "title": "Craftfolk Bluegrass and Oldtime Jam",
+   "url": "https://californiabluegrass.org/event/craftfolk-bluegrass-and-oldtime-jam/2027-02-04/",
+   "venue": "Craftfolk Collective",
+   "why_rules": [
+    "roots_core: oldtime, bluegrass, fiddle (+33)",
+    "theater_core: play (+14)",
+    "noise_other: classes (-25)",
+    "listed by a taste-aligned calendar (+8)"
    ]
   },
   {
@@ -489,283 +759,6 @@
    "why_rules": [
     "intimate room: Rancho Nicasio (+14)",
     "booking signal: Rancho Nicasio (+8)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2027-05-04",
-   "description": "Every 1st Tuesday from 6:00 PM there is jamming outside Round Table pizza while waiting for the FREE concert. At 7:00 PM there is an opening band playing inside until the headliner band starts at 8:00 PM. NCBFC Concert and jam is held at Round Table Pizza , 1161 E. Washington Ave, Corner Ash & Washington Streets, Escondido, CA 92025. All ages from beginner to advanced players welcome.",
-   "fingerprint": "6fd9bb70a325",
-   "id": "ev_05eb1ab723c0",
-   "other_urls": [],
-   "rules_score": 60.0,
-   "rules_tier": "strong",
-   "start": "2027-05-04T18:00:00-07:00",
-   "title": "North County Bluegrass and Folk Club 1st Tuesday RT jam and FREE concert",
-   "url": "https://californiabluegrass.org/event/north-county-bluegrass-and-folk-club-1st-tuesday-rt-jam-and-free-concert/2027-05-04/",
-   "venue": "",
-   "why_rules": [
-    "roots_core: bluegrass (+22)",
-    "roots_adjacent: folk (+10)",
-    "listed by a taste-aligned calendar (+8)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2027-06-01",
-   "description": "Every 1st Tuesday from 6:00 PM there is jamming outside Round Table pizza while waiting for the FREE concert. At 7:00 PM there is an opening band playing inside until the headliner band starts at 8:00 PM. NCBFC Concert and jam is held at Round Table Pizza , 1161 E. Washington Ave, Corner Ash & Washington Streets, Escondido, CA 92025. All ages from beginner to advanced players welcome.",
-   "fingerprint": "78a79770e0e9",
-   "id": "ev_1e08c046bd65",
-   "other_urls": [],
-   "rules_score": 60.0,
-   "rules_tier": "strong",
-   "start": "2027-06-01T18:00:00-07:00",
-   "title": "North County Bluegrass and Folk Club 1st Tuesday RT jam and FREE concert",
-   "url": "https://californiabluegrass.org/event/north-county-bluegrass-and-folk-club-1st-tuesday-rt-jam-and-free-concert/2027-06-01/",
-   "venue": "",
-   "why_rules": [
-    "roots_core: bluegrass (+22)",
-    "roots_adjacent: folk (+10)",
-    "listed by a taste-aligned calendar (+8)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-02-09",
-   "description": "Third Night Added By Popular Demand! | Please note – there is a delivery delay set for 2 weeks prior to show.",
-   "fingerprint": "70dce2555882",
-   "id": "ev_5958804ddbe5",
-   "other_urls": [
-    "https://apeconcerts.com/events/two-gallants-270209/",
-    "https://www.songkick.com/concerts/43494136-two-gallants-at-independent"
-   ],
-   "rules_score": 42.0,
-   "rules_tier": "inventory",
-   "start": "2027-02-09T20:00:00-08:00",
-   "title": "Two Gallants",
-   "url": "https://www.theindependentsf.com/tm-event/two-gallants-3/",
-   "venue": "The Independent",
-   "why_rules": [
-    "intimate room: The Independent (+14)",
-    "3 independent sources (+8)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-01-10",
-   "description": "",
-   "fingerprint": "12909b946841",
-   "id": "ev_a27f80474661",
-   "other_urls": [],
-   "rules_score": 37.0,
-   "rules_tier": "inventory",
-   "start": "2027-01-10T13:00:00-08:00",
-   "title": "Wall of Fog, Warm Spell and Light Blue Light",
-   "url": "https://dice.fm/event/6b2adeadafc3640001a13ced",
-   "venue": "Kilowatt",
-   "why_rules": [
-    "intimate room: Kilowatt (+14)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2027-02-03",
-   "description": "",
-   "fingerprint": "99c69435f7f4",
-   "id": "ev_d91a4c195a39",
-   "other_urls": [],
-   "rules_score": 61.0,
-   "rules_tier": "strong",
-   "start": "2027-02-03T00:00:00-08:00",
-   "title": "W 7:30pm: Low Lily, Hillside Club: 2286 Cedar, Berkeley",
-   "url": "https://www.sffmc.org/community-folk-calendar/",
-   "venue": "",
-   "why_rules": [
-    "seed artist: Low Lily (+35)",
-    "listed by a taste-aligned calendar (+14)",
-    "location unresolved (no penalty)",
-    "heuristic text extraction, unverified (-8)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-02-09",
-   "description": "Rebirth Brass Band at The Chapel at 2027-02-09T20:00:00-0800",
-   "fingerprint": "c882504163b7",
-   "id": "ev_e531c76b82f7",
-   "other_urls": [],
-   "rules_score": 42.0,
-   "rules_tier": "inventory",
-   "start": "2027-02-09T20:00:00-08:00",
-   "title": "Rebirth Brass Band",
-   "url": "https://www.songkick.com/concerts/43364226-rebirth-brass-band-at-chapel",
-   "venue": "The Chapel",
-   "why_rules": [
-    "intimate room: The Chapel (+14)",
-    "booking signal: The Chapel (+8)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-30",
-   "description": "Fox Theater: Primus, Secret Chiefs 3",
-   "fingerprint": "81aeaa0104ad",
-   "id": "ev_360d36ed6a01",
-   "other_urls": [],
-   "rules_score": 35.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-30T00:00:00-08:00",
-   "title": "Primus, Secret Chiefs 3",
-   "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/",
-   "venue": "Fox Theater Oakland",
-   "why_rules": [
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "Menlo Park",
-   "date": "2027-02-04",
-   "description": "Fred Tackett at The Guild Theatre on Feb 4, 2027",
-   "fingerprint": "e39bba95b8aa",
-   "id": "ev_4774b312daf2",
-   "other_urls": [
-    "https://www.guildtheatre.com/shows/fred-tackett-and-scott-sharrard-of-little-feat-04-feb",
-    "https://www.songkick.com/concerts/43527645-fred-tackett-at-guild-theatre",
-    "https://www.sffmc.org/community-folk-calendar/"
-   ],
-   "rules_score": 46.0,
-   "rules_tier": "inventory",
-   "start": "2027-02-04T20:00:00-08:00",
-   "title": "Fred Tackett & Scott Sharrard from Little Feat",
-   "url": "https://www.jambase.com/show/fred-tackett-the-guild-theatre-20270204",
-   "venue": "Guild Theatre",
-   "why_rules": [
-    "listed by a taste-aligned calendar (+14)",
-    "4 independent sources (+12)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-02-10",
-   "description": "Two Gallants at The Independent at 2027-02-10T20:00:00-0800",
-   "fingerprint": "39efb2f20a3e",
-   "id": "ev_a51f3d2710b1",
-   "other_urls": [
-    "https://www.theindependentsf.com/tm-event/two-gallants-two-day-pass/",
-    "https://www.theindependentsf.com/tm-event/two-gallants/",
-    "https://apeconcerts.com/events/two-gallants-270210/"
-   ],
-   "rules_score": 42.0,
-   "rules_tier": "inventory",
-   "start": "2027-02-10T20:00:00-08:00",
-   "title": "Two Gallants: Two-Day Pass",
-   "url": "https://www.songkick.com/concerts/43487630-two-gallants-at-independent",
-   "venue": "The Independent",
-   "why_rules": [
-    "intimate room: The Independent (+14)",
-    "3 independent sources (+8)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2027-02-28",
-   "description": "It's the perfect way to wrap up your weekend with the finest bluegrass music around. Join Terry Brewer for \"Hooked On Bluegrass\" every Sunday night broadcasted live from California on thebluegrassjamboree.com",
-   "fingerprint": "2e67acd60718",
-   "id": "ev_abc45af46f4f",
-   "other_urls": [],
-   "rules_score": 50.0,
-   "rules_tier": "inventory",
-   "start": "2027-02-28T18:00:00-08:00",
-   "title": "Hooked On Bluegrass with Terry Brewer",
-   "url": "https://californiabluegrass.org/event/hooked-on-bluegrass-with-terry-brewer/2027-02-28/",
-   "venue": "The Bluegrass Jamboree",
-   "why_rules": [
-    "roots_core: bluegrass (+22)",
-    "listed by a taste-aligned calendar (+8)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2026-12-30",
-   "description": "Mr. Tipple's: Hannah Mayer Trio",
-   "fingerprint": "a25a47a0c377",
-   "id": "ev_b2ed95ea213d",
-   "other_urls": [],
-   "rules_score": 40.0,
-   "rules_tier": "inventory",
-   "start": "2026-12-30T00:00:00-08:00",
-   "title": "Hannah Mayer Trio",
-   "url": "https://kalx.berkeley.edu/event/events-december-28-january3-2027/",
-   "venue": "Mr. Tipple's",
-   "why_rules": [
-    "intimacy: trio (+5)",
-    "listed by a taste-aligned calendar (+12)",
-    "location unresolved (no penalty)"
-   ]
-  },
-  {
-   "city": "",
-   "date": "2027-02-04",
-   "description": "",
-   "fingerprint": "1863889ae295",
-   "id": "ev_d5ef2d5974da",
-   "other_urls": [],
-   "rules_score": 61.0,
-   "rules_tier": "strong",
-   "start": "2027-02-04T19:00:00-08:00",
-   "title": "Low Lily",
-   "url": "https://www.sffmc.org/community-folk-calendar/",
-   "venue": "Ugly Mug",
-   "why_rules": [
-    "seed artist: Low Lily (+35)",
-    "listed by a taste-aligned calendar (+14)",
-    "location unresolved (no penalty)",
-    "heuristic text extraction, unverified (-8)"
-   ]
-  },
-  {
-   "city": "San Francisco",
-   "date": "2027-02-11",
-   "description": "Two Gallants at The Independent at 2027-02-11T20:00:00-0800",
-   "fingerprint": "b8cfaa4cf428",
-   "id": "ev_5387b9904c94",
-   "other_urls": [
-    "https://www.theindependentsf.com/tm-event/two-gallants-2/",
-    "https://apeconcerts.com/events/two-gallants-270211/"
-   ],
-   "rules_score": 42.0,
-   "rules_tier": "inventory",
-   "start": "2027-02-11T20:00:00-08:00",
-   "title": "Two Gallants",
-   "url": "https://www.songkick.com/concerts/43487643-two-gallants-at-independent",
-   "venue": "The Independent",
-   "why_rules": [
-    "intimate room: The Independent (+14)",
-    "3 independent sources (+8)"
-   ]
-  },
-  {
-   "city": "El Cerrito",
-   "date": "2027-03-31",
-   "description": "The long-running East Bay Bluegrassers Jam continues on Wednesday evenings in El Cerrito . All ages and skill levels are welcome. The jam is held every Wednesday, 6-8pm, on the second floor of Rockin' Robbie's Music Store (formerly The Music Works) at 11231 San Pablo Ave, El Cerrito, CA. (Three blocks from the El Cerrito Del Norte BART Station.) Entrance is to the right of the store and up one fli",
-   "fingerprint": "f25f603f2d5c",
-   "id": "ev_5a0fe6b45ce6",
-   "other_urls": [
-    "https://californiabluegrass.org/event/wednesday-east-bay-bluegrassers-jam-2/2027-03-31/"
-   ],
-   "rules_score": 50.0,
-   "rules_tier": "inventory",
-   "start": "2027-03-31T18:00:00-07:00",
-   "title": "Wednesday East Bay Bluegrassers Jam",
-   "url": "https://californiabluegrass.org/event/wednesday-east-bay-bluegrassers-jam/2027-03-31/",
-   "venue": "Rockin Robbies – El Cerrito",
-   "why_rules": [
-    "roots_core: bluegrass (+22)",
-    "listed by a taste-aligned calendar (+8)"
    ]
   }
  ]
